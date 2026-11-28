@@ -41,7 +41,7 @@ TOOL_ARGS='{"op":"collect","timeout":1800}' python3 tools/hh-ru-apply/hh_ru_appl
 TOOL_ARGS='{"op":"audit"}' python3 tools/hh-ru-apply/hh_ru_apply.py
 ```
 
-- Output `result.topics`: applications of the last 2 days from the negotiations `topicList` — `vacancyId`, `chatId`, `creationTime`, `hasResponseLetter`. `result.missing`: vacancyIds without a letter.
+- Output `result.topics`: applications of the last 7 days from the negotiations `topicList` — `vacancyId`, `chatId`, `creationTime`, `hasResponseLetter`. `result.missing`: vacancyIds without a letter.
 - Uses `tools/hh-ru-apply/audit_letters.py`, which drives the browser session. Runtime ~30–90 s.
 - `{"error":"chrome_unreachable: ..."}` means the browser session is down — report it, never bypass.
 

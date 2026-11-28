@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit helper: list today's/yesterday's hh.ru applications with hasResponseLetter.
+"""Audit helper: list hh.ru applications of the last 7 days with hasResponseLetter.
 
 Read-only. Prints JSON to stdout:
 {"topics":[{"vacancyId","chatId","creationTime","hasResponseLetter"}], "missing":[vacancyId...]}
@@ -49,11 +49,18 @@ def main():
             if not tl:
                 break
             topics.extend(tl)
-        cutoff = (datetime.now() - timedelta(days=2)).strftime("%Y-%m-%d")
+        now = datetime.now().astimezone()
+        cutoff = now - timedelta(days=7)
         fresh = []
         for t in topics:
             ct = str(t.get("creationTime") or "")
-            if ct[:10] >= cutoff:
+            try:
+                created = datetime.fromisoformat(ct)
+                if created.tzinfo is None:
+                    created = created.astimezone()
+            except ValueError:
+                continue
+            if created >= cutoff:
                 fresh.append(
                     {
                         "vacancyId": str(t.get("vacancyId") or ""),
