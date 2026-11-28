@@ -1,0 +1,147 @@
+[
+ {
+  "id": 138879304,
+  "name": "Инженер-тестировщик (сессионный антифрод)",
+  "company": "Фаззи Лоджик Лабс",
+  "companyId": 2583967,
+  "compensation": {
+   "from": null,
+   "to": 190000,
+   "currency": "RUR",
+   "gross": true,
+   "noCompensation": null
+  },
+  "area": "Москва",
+  "regionId": 1,
+  "publicationTimeIso": "2026-11-17T12:51:04.119+03:00",
+  "workExperience": "between1And3",
+  "employmentForm": "FULL",
+  "workFormats": [
+   "REMOTE"
+  ],
+  "keySkills": [
+   "Postman",
+   "SoapUI",
+   "JS CD",
+   "SDK",
+   "Jira",
+   "TestIT",
+   "TestRail",
+   "PostgreSQL",
+   "Clickhouse",
+   "REST",
+   "SOAP",
+   "API",
+   "Kafka",
+   "антифрод"
+  ],
+  "address": null,
+  "description": "О проекте: Мы делаем систему сессионного антифрода для банков. Она собирает отпечаток устройства и данные о поведении пользователя в интернет-банке, распознаёт ботов и мошенников и решает, пропустить операцию или остановить её. Внутри: JS SDK на стороне банка, прокси-сервисы, движок правил и веб-интерфейс для офицера безопасности. Нужен человек, который будет руками проверять, что вся эта цепочка работает как задумано. Тестовое задание: После ознакомления с вакансией, пожалуйста, опишите в сопроводительном письме в нескольких предложениях, как вы планируете тестировать API, принимающее XML-запросы и возвращающее JSON-ответы. Укажите используемые инструменты и основные аспекты, на которые обратите внимание в процессе тестирования. Ваш ответ просим приложить к сопроводительному письму. Отклик без тестового задания не рассматривается. Обязанности: Тестировать интеграцию компонентов: событие из SDK должно пройти через прокси до движка правил и вернуться с решением. Сценарии гонять руками и через Postman или SoapUI. Проверять работу JS SDK и веб-интерфейса в браузере: смотреть запросы и ошибки через DevTools (Network, Console). Сверять сделанное с требованиями и заводить дефекты в Jira так, чтобы разработчик воспроизвёл проблему с первого раза. Писать тест-кейсы и вести регресс в системе управления тестированием (TestIT, TestRail или аналог): наполнять регрессионный набор, фиксировать прогоны, готовить отчёт по результатам. Разворачивать и настраивать систему на тестовом стенде: править конфиги, перезапускать сервисы. Читать логи сервисов и находить по ним, где именно сломалось. Писать запросы в PostgreSQL и ClickHouse, вызывать REST- и SOAP-API, смотреть сообщения в Kafka через Offset Explorer или kcat. Локализовать проблемы интеграции: определять, в каком звене событие потерялось или испортилось. Готовить релизную поставку: собирать комплект, проверять скрипты установки, писать инструкцию, после развёртывания прогонять smoke-тесты. Требования: Высшее оконченное желательно техническое или инженерно-экономическое образование. Опыт ручного тестирования backend или интеграций от 2 лет. Понимание, как общаются клиент и сервер: HTTP, REST/JSON, SOAP/XML. Уверенная работа с Postman или SoapUI. Опыт работы с системой управления тест-кейсами: TestIT, TestRail, Zephyr или аналог. Умение пользоваться DevTools браузера: посмотреть запрос, ответ, ошибки в консоли. SQL без подсказок: join и group by пишете сами. Привычка к Linux-консоли: найти нужное в логах через grep и tail, перезапустить сервис, поправить конфиг. Опыт ведения дефектов и задач в Jira. Тест-дизайн: границы, классы эквивалентности, позитивные и негативные сценарии. Тест-кейсы и багрепорты, понятные без созвона. Будет плюсом: Понимание, что такое отпечаток устройства (device fingerprint) и поведенческий анализ пользователя. Опыт тестирования встраиваемых JS SDK или скриптов на чужих сайтах. Понимание, как устроены JWT-токены. Опыт с антифрод-, антибот- или ДБО-системами. Kafka: умеете посмотреть топик и вычитать сообщения. ClickHouse. Опыт подготовки поставок заказчику. Условия: Официальное трудоустройство по ТК РФ; Стабильная заработная плата; График работы 5/2, 40-часовая рабочая неделя; ДМС после прохождения испытательного срока; Онлайн-платформа по обучению от материнской компании; Полная занятость; Удаленная работа. Тестовое задание: После ознакомления с вакансией, пожалуйста, опишите в нескольких предложениях, как вы планируете тестировать API, принимающее XML-запросы и возвращающее JSON-ответы. Укажите используемые инструменты и основные аспекты, на которые обратите внимание в процессе тестирования. Ваш ответ просим приложить к сопроводительному письму. Отклик без тестового задания не рассматривается.",
+  "url": "https://hh.ru/vacancy/138879304",
+  "query": "тестировщик",
+  "area_name_search": "Вся Россия",
+  "letter": "Здравствуйте! Владимир Елагин, QA-инженер, 5 лет опыта, удалённо, финтех-домен (Сбербанк). По тестовому заданию: API с XML-запросом и JSON-ответом я бы проверял через Postman/SoapUI — валидные и граничные XML (битая разметка, кодировки, пустые и максимальные значения), схему JSON-ответа, коды ошибок и таймауты; данные сверял бы в PostgreSQL/ClickHouse, асинхронные события — по Kafka. Ручное и API-тестирование, REST/SOAP, Jira/TestIT. Буду рад антифрод-системе для банков. С уважением, Владимир Елагин, +7 993 535-82-20",
+  "letter_words": 68
+ },
+ {
+  "id": 131665795,
+  "name": "QA инженер (automation)",
+  "company": "БАЗИС",
+  "companyId": 2947917,
+  "compensation": {
+   "from": null,
+   "to": null,
+   "currency": null,
+   "gross": null,
+   "noCompensation": true
+  },
+  "area": "Москва",
+  "regionId": 1,
+  "publicationTimeIso": "2026-11-15T17:30:35.229+03:00",
+  "workExperience": "between3And6",
+  "employmentForm": "FULL",
+  "workFormats": [
+   "REMOTE"
+  ],
+  "keySkills": [],
+  "address": null,
+  "description": "О продукте и команде: Basis Virtual Protect - Система резервного копирования и восстановления кластеров Kubernetes и виртуальных машин Чем нужно заниматься: - Участие в разработке и актуализации имеющихся автотестов платформы, её компонентов и API; - Проведение регрессионного тестирования платформы, её компонентов и API на регулярной основе; - Участие в проведении функционального и нефункционального тестирования платформы, её компонентов и API; - Участие в разработке вспомогательных средств для обеспечения нужд команды QA; - Взаимодействие с командой разработки (разбор и заведение багов, приемка результатов исправленных командой разработки багов); - Умение работать с аналитическими документами по разрабатываемому функционалу платформы, её компонентов и API; - Умение руководствоваться установленными контрактами и предвиденным поведением разрабатываемого функционала платформы, её компонентов и API, согласно документации; - Участие в планировании задач команды QA и её внутренних процессах. Что для нас важно: - Опыт разработки на языке python и его популярных фреймворках от 1-го года; - Понимание процессов QA и тестирования в команде; - Готовность разрабатывать и поддерживать автотесты, проводить разбор результатов регресионного тестирования; - Опыт организации и проведения нефункционального тестирования; - Умение работать в Jira и Test Management System. - Опыт тестирования REST API; - Опыт работы с ОС Linux; - Опыт работы с Kubernetes. Желательно: - Понимание работы систем виртуализации; - Опыт работы с системами автоматизации; - Владение Selenium, Playwright; - Опыт работы с Testy TMS; - Понимание синтаксиса и базовых принципов программирования на языке go. Что мы предлагаем: Трудоустройство согласно ТК РФ; Конкурентная заработная плата по итогам собеседования; Премии каждый квартал; График работы 5/2 пн-пт, гибкое начало дня; Социальный пакет (ДМС, оплата мобильной связи); Обучение внутри компании и на внешних курсах; Корпоративная программа лояльности.",
+  "url": "https://hh.ru/vacancy/131665795",
+  "query": "QA",
+  "area_name_search": "Вся Россия",
+  "letter": "Здравствуйте! Владимир Елагин, QA-инженер, 5 лет опыта, удалённо. Интересна автоматизация тестирования инфраструктурных платформ. Опыт: Kubernetes, Docker, Linux, Git, SQL, REST API, CI/CD; ручное и автоматизированное тестирование, регрессионные прогоны, локализация и разбор дефектов. Тестировал надёжность релизов и интеграций в финтехе (Сбербанк) и продуктовых командах (Ростелеком). Basis Virtual Protect (резервное копирование кластеров Kubernetes и ВМ) — близкая мне область. Готов развивать автотесты платформы и API. С уважением, Владимир Елагин, +7 993 535-82-20",
+  "letter_words": 70
+ },
+ {
+  "id": 139549256,
+  "name": "Инженер по тестированию",
+  "company": "MediaSniper",
+  "companyId": 3305220,
+  "compensation": {
+   "from": null,
+   "to": null,
+   "currency": null,
+   "gross": null,
+   "noCompensation": true
+  },
+  "area": "Волгоград",
+  "regionId": 1511,
+  "publicationTimeIso": "2026-11-19T20:32:46.875+03:00",
+  "workExperience": "between1And3",
+  "employmentForm": "FULL",
+  "workFormats": [
+   "ON_SITE",
+   "REMOTE"
+  ],
+  "keySkills": [
+   "Работа с большим объемом информации",
+   "Git",
+   "Тестирование",
+   "A/B тесты"
+  ],
+  "address": null,
+  "description": "Задачи: Разработка и проведение ручного, функционального, регрессионного тестирования Отслеживание релизов и соблюдение всех регламентов для задач, которые в них попадают Документирование процессов тестирования Разработка автотестов Проверка соответствия реализации макетам Figma Анализ логов и диагностика проблем Требования: Умение локализовать дефект, определить, на какой стороне ошибка (front/back/сервер) Навыки владения инструментами QA: DevTools, Postman и т.д. Опыт тестирования API Опыт написания тестовой документации Знание архитектур клиент-серверных приложений, знание принципов взаимодействия по REST Знание методик тестирования и умение применять их на практике Опыт работы с Git Самостоятельность и способность находить не только ошибки, но и потенциальные проблемы в требованиях Условия: Официальное трудоустройство - трудовой договор Фиксированный оклад Полис ДМС после испытательного срока Возможна полная удаленка Работа в аккредитованной IT-компании При отклике указываете уровень желаемой заработной платы!",
+  "url": "https://hh.ru/vacancy/139549256",
+  "query": "тестировщик",
+  "area_name_search": "Вся Россия",
+  "letter": "Здравствуйте! Владимир Елагин, QA-инженер, 5 лет опыта, удалённо. Ручное, функциональное и регрессионное тестирование, API (Postman, REST, Swagger), анализ логов и клиент-серверной архитектуры, тестовая документация. Разрабатываю автотесты на Java (Selenium, REST Assured, JUnit), проверяю соответствие макетам, локализую дефекты (front/back/сервер). Опыт в финтехе (Сбербанк) и продуктовых командах (Ростелеком), релизное сопровождение. Буду рад продуктам MediaSniper. С уважением, Владимир Елагин, +7 993 535-82-20",
+  "letter_words": 59
+ },
+ {
+  "id": 138601952,
+  "name": "Automation QA Middle Engineer",
+  "company": "Itransition",
+  "companyId": 204511,
+  "compensation": {
+   "from": null,
+   "to": null,
+   "currency": null,
+   "gross": null,
+   "noCompensation": true
+  },
+  "area": "Астана",
+  "regionId": null,
+  "publicationTimeIso": "2026-11-14T19:28:30.923+03:00",
+  "workExperience": "between3And6",
+  "employmentForm": "FULL",
+  "workFormats": [
+   "REMOTE"
+  ],
+  "keySkills": [
+   "Selenium",
+   "Appium",
+   "GameBench",
+   "TestComplete",
+   "Scrum",
+   "Java",
+   "Agile"
+  ],
+  "address": null,
+  "description": "We are partnering with a pioneering industry leader in the gaming and systems development sector. Our Customer designs and delivers premium game content, award-winning systems, and state-of-the-art gaming hardware, providing world-class gaming experiences globally. The project involves working across a distributed portfolio of applications, focusing on implementing quality engineering best practices, improving QA efficiency, and extending automated test coverage. The Role: We are seeking a detail-oriented Mid Automation Test Engineer to join our team to work directly on our Customer’s gaming project. Reporting to the Lead Automation Engineer / Test Automation Manager, you will help build, maintain, and improve the automated framework across the Customer's portfolio of applications. In this role, you will focus on quality engineering best practices, learn from cross-functional teams, develop automated test suites, and support the integration of automation processes into CI/CD pipelines. Key Responsibilities: Automation Development &amp; Maintenance: Design, write, and maintain automated test cases using industry-leading frameworks and tools. Defect Analysis &amp; Investigation: Analyze test results, identify defects, investigate test failures efficiently, and provide detailed reports and timely feedback to technology teams and stakeholders. Code Reviews &amp; Best Practices: Participate in regular code reviews and adopt best practices in coding, automation design, and quality engineering. CI/CD &amp; Agile Ceremonies: Support the integration of automation suites into CI/CD processes and actively participate in agile ceremonies (sprint planning, stand-ups, retrospectives). Cross-Functional Collaboration: Collaborate with development and QA teams to clarify project requirements, ensure adequate test coverage, and contribute to team documentation and knowledge bases. Skills / Experience: Automation Experience: Practical experience automating tests with tools such as Selenium, Appium, GameBench, TestComplete, or similar. Programming &amp; Scripting: Essential programming and scripting skills (Java). Agile Methodologies: Clear understanding of Agile/Scrum methodologies and iterative software development lifecycle. QA Tools: Basic experience with test management and bug tracking tools (e.g., Jira, TestRail). Soft Skills: Strong problem-solving ability, analytical thinking, and effective communication skills. Education: Bachelor’s degree in a technical discipline or equivalent practical experience. Nice to Haves: Certifications: Certifications in software testing or automation (e.g., ISTQB). CI/CD Practices: Familiarity with CI/CD practices and pipeline tools. Multi-Project Environments: Exposure to working in cross-team, multi-project work environments. We can offer: Projects for such clients as PayPal, Wargaming, Xerox, Philips, adidas and Toyota Competitive compensation that depends on your qualification and skills Career development system with clear skill qualifications Flexible working hours aligned to your schedule Options to work remotely Compensation of medical costs English courses online Corporate parties and events for employees and their children Internal conferences, workshops and meetups for learning and experience sharing Gym membership compensation, corporate sport competitions (cybersport included) 5 days of paid sick leave per year with no obligation to submit a sick-leave certificate",
+  "url": "https://hh.ru/vacancy/138601952",
+  "query": "QA",
+  "area_name_search": "Вся Россия",
+  "letter": "Здравствуйте! Владимир Елагин, QA-инженер, 5 лет опыта, удалённо. Автоматизация на Java: Selenium, REST Assured, JUnit; ручное и API-тестирование, CI/CD. Опыт построения и поддержки автотестов, расширения покрытия, разбора «плавающих» падений. В Сбербанке и Ростелекоме выстраивал QA-процессы, сокращал регрессионный прогон на 25%. Готов к задачам автоматизации в геймдеве/системной разработке, быстро вникаю в домен. Отчётность перед Lead Automation Engineer — комфортный формат. С уважением, Владимир Елагин, +7 993 535-82-20",
+  "letter_words": 66
+ }
+]

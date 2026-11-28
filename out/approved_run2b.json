@@ -1,0 +1,104 @@
+[
+ {
+  "id": 137578424,
+  "name": "Fullstack тестировщик (Kotlin)",
+  "company": "Честный знак.рф",
+  "companyId": 3156389,
+  "compensation": {
+   "from": null,
+   "to": null,
+   "currency": null,
+   "gross": null,
+   "noCompensation": true
+  },
+  "area": "Москва",
+  "regionId": 1,
+  "publicationTimeIso": "2026-11-20T11:23:56.126+03:00",
+  "workExperience": "between3And6",
+  "employmentForm": "FULL",
+  "workFormats": [
+   "REMOTE"
+  ],
+  "keySkills": [
+   "Kotlin",
+   "Java",
+   "MongoDB",
+   "Написание автотестов"
+  ],
+  "address": null,
+  "description": "О компании: Мы создаем единую систему цифровой маркировки и прослеживания товаров в России и странах ЕАЭС. Наша система позволяет снизить уровень контрафакта и гарантировать подлинность товаров, производимых в стране или ввозимых в нее. Честный Знак - одна из самых высоконагруженных платформ, которой нет аналогов: — микросервисная архитектура на Kubernetes с Istio в нашей собственной инфраструктуре; — петабайты живых данных, с которыми круглосуточно работают наши сервисы и клиенты через API; — миллиарды транзакций в день и десятки тысяч запросов в секунду; — аналитика в реальном времени на потоках событий и масштабная батчевая аналитика по ночам; — мобильное приложение с 27+ миллионов установок; — десятки релизов в продакшн каждый день, feature flags, инфраструктура как код. Под капотом - Kafka, Cassandra, Spark, Airflow, Iceberg, ClickHouse, GitLab CI/CD, Helm, Prometheus, Grafana. Мы не боимся сложных задач и запускаем в продакшн смелые инженерные идеи! О команде: Мы ищем сотрудника в команду разработки государственной системы мониторинга движения лекарственных препаратов, которая занимается разработкой сложной системы прослеживания от промышленного производства и импорта до продажи и применения лекарства конечному потребителю. В рамках нашей работы мы: Создаем внешний API, обеспечивающий интеграцию с клиентами и партнерами. Реализуем взаимодействие с ключевыми государственными информационными системами. Проектируем и развиваем бизнес-логику процессов маркировки, делая их надежными и эффективными. Технологический стек: Java, Kotlin, React, TypeScript, MongoDB, Temporal, S3, Hbase, Postgresql, Kafka, Elasticsearch, K8S, TestContainers, GitLab, Kubernetes, Prometheus, Grafana, CI/CD. Чем предстоит заниматься: Функциональное, регрессионное тестирование backend’а и frontend’a. Интеграционное и End2End тестирование со смежными системами. Автоматизация тестовых сценариев, расширение пакета авто-тестов на Kotlin. Развитие фреймворка тестирования. Взаимодействие с аналитиками, разработчиками, devOps’ами для достижения лучших результатов по обеспечению качества. От успешного кандидата мы ожидаем: Опыт в авто-тестировании от 3-х лет. Отличное владение техниками тест-дизайна. Опыт в тестировании клиент-серверных приложений. Владение языком программирования на высоком уровне (Java/Kotlin/C#/Go). Умение писать запросы к БД на хорошем уровне. Опыт разработки тестового фреймворка. Будет плюсом: Опыт работы с брокерами сообщений. Опыт работы с CI/CD системами. Опыт работы с нереляционными БД. Почему именно мы: Возможности для развития Участие в митапах и конференциях: делимся знаниями и учимся у других. Внутренние корпоративные тренинги. Buddy-поддержка: путеводитель в корпоративную жизнь компании. Заботимся о сотрудниках Здоровье: ДМС (включая стоматологию) после испытательного срока, компенсация больничных до оклада (10 рабочих дней в год), полис путешественника, корпоративные психологи. Материальная помощь в сложных жизненных ситуациях. Кафетерий льгот: не только на спорт и обучение, но и ИТ-сервисы, расширение ДМС для семьи. Удобство и комфорт Оформление по ТК РФ в аккредитованной ИТ-компании. Работай удаленно из любой точки России или в гибридном формате в центре Москвы/Петербурга (рядом с метро). Гибкое начало рабочего дня. Выдаем рабочую технику: ноутбук, монитор, гарнитура - всё для продуктивной работы. Жизнь в компании Открытая культура общения. Спорт: футбол, волейбол, йога - вариантов много, выбирай или создай свое комьюнити! Воркшопы, праздники для детей, книжный клуб - скучно не будет. Стильный мерч, который хочется носить. Реферальная программа: приводи друзей и получай бонусы. Если ты хочешь расти профессионально, работать с классными людьми и при этом чувствовать заботу - ждем в нашей команде!",
+  "url": "https://hh.ru/vacancy/137578424",
+  "query": "тестировщик",
+  "area_name_search": "Вся Россия",
+  "letter": "Здравствуйте! Владимир Елагин, QA-инженер, 5 лет опыта, удалённо. Интересна высоконагруженная платформа Честный Знак. Опыт в финтехе (Сбербанк: банковские микросервисы, Kafka, транзакции) и продуктовых командах (Ростелеком). Стек близок: JVM (Java/Kotlin), REST API, SQL/PostgreSQL, Docker, Kubernetes, CI/CD, Git. Тестировал микросервисную архитектуру, интеграции и релизы, работал с логами (Kibana). Полный цикл: ручное, API и автотесты. Буду рад масштабной системе маркировки. С уважением, Владимир Елагин, +7 993 535-82-20, @mirk44",
+  "letter_words": 65
+ },
+ {
+  "id": 138604608,
+  "name": "QA Engineer (гипервизор / Linux / виртуализация)",
+  "company": "БАЗИС",
+  "companyId": 2947917,
+  "compensation": {
+   "from": null,
+   "to": null,
+   "currency": null,
+   "gross": null,
+   "noCompensation": true
+  },
+  "area": "Москва",
+  "regionId": 1,
+  "publicationTimeIso": "2026-11-16T14:21:11.408+03:00",
+  "workExperience": "between3And6",
+  "employmentForm": "FULL",
+  "workFormats": [
+   "REMOTE"
+  ],
+  "keySkills": [
+   "Kubernetes",
+   "Git",
+   "Linux",
+   "Нагрузочное тестирование",
+   "SQL",
+   "Автоматизированное тестирование",
+   "Python",
+   "Bash",
+   "Виртуализация"
+  ],
+  "address": null,
+  "description": "BASIS — один из ведущих российских разработчиков программных продуктов для оказания облачных услуг и платформы динамической инфраструктуры. Мы помогаем отечественным компаниям в замещении покидающих рынок зарубежных сервисов. Чем предстоит заниматься: 1. Ручное и автоматизированное тестирование гипервизора vCore: - разработка, поддержка и выполнение тестовых сценариев для проверки функциональности гипервизора, включая управление виртуальными машинами (KVM/QEMU) и контейнерами (CRI-O, Kubernetes). - тестирование жизненного цикла виртуальных машин и контейнеров. 2. Тестирование пакетной базы и системы обновлений: - Проверка корректности установки, обновления и удаления пакетов дистрибутива гипервизора. - Тестирование механизмов контроля целостности пакетов и бинарных файлов. - Валидация процедур обновления системы до новых версий (мажорных и минорных). 3. Тестирование безопасности и анализ уязвимостей: - Сканирование ядра и пакетной базы с использованием специализированных инструментов. - Проверка соответствия системы требованиям информационной безопасности. 4. Разработка и поддержка тестовой инфраструктуры: - Создание и сопровождение тестовых стендов на базе физических серверов и виртуальных машин. - Автоматизация развертывания тестовых сред с использованием Ansible, Terraform. - Интеграция тестов в CI/CD пайплайны (Jenkins, GitLab CI). 5. Тестирование производительности и устойчивости. 6. Оформление тестовой документации, взаимодействие с разработчиками. Что для нас важно: ​​Высшее техническое образование. Опыт в тестирование: от 5 лет, приоритетно — системное ПО, гипервизоры, ядро Linux, облачные платформы. Linux: Fedora, RHEL, Альт Линукс, Астра Линукс; низкоуровневые компоненты (ядро, драйверы, systemd, libvirt, QEMU, Open vSwitch). Виртуализация и контейнеры: KVM, Xen, VMware ESXi; Docker, Podman, CRI-O, Kubernetes. Автоматизация: Python, Bash, C; pytest, unittest; REST API и системные тесты; Jenkins, GitLab CI. Что мы предлагаем: Полная удаленка или гибридный график (на выбор) Работу над архитектурой сложного и востребованного продукта. Возможность влиять на выбор технологий и архитектуру платформы с операционной точки зрения. Современный технологический стек и задачи, связанные с высокими нагрузками. Трудоустройство согласно ТК РФ в IT-компании со всеми соответствующими бонусами. Заработная плата состоит из оклада и квартальной премии. График работы 5/2 пн-пт, гибкое начало дня, удаленка. Социальный пакет (ДМС, оплата мобильной связи). Обучение внутри компании и на внешних курсах. Корпоративная программа лояльности (профессиональное обучение, фитнес-активности, обучение языкам и тд).",
+  "url": "https://hh.ru/vacancy/138604608",
+  "query": "QA",
+  "area_name_search": "Вся Россия",
+  "letter": "Здравствуйте! Владимир Елагин, QA-инженер, 5 лет опыта, удалённо. Интересны инфраструктурные продукты: виртуализация, облачные платформы. Опыт: Linux, Docker, Kubernetes, Git, SQL, ручное и автоматизированное тестирование, REST API, CI/CD. Тестировал надёжность релизов и интеграций в финтехе (Сбербанк) и продуктовых командах (Ростелеком), работал с логами (Kibana). Внимателен к жизненным циклам, обновлениям и пакетным базам. Готов развивать качество платформы BASIS. С уважением, Владимир Елагин, +7 993 535-82-20, @mirk44",
+  "letter_words": 64
+ },
+ {
+  "id": 139481674,
+  "name": "QA Team Lead",
+  "company": "Некло",
+  "companyId": 1215532,
+  "compensation": {
+   "from": null,
+   "to": null,
+   "currency": null,
+   "gross": null,
+   "noCompensation": true
+  },
+  "area": "Минск",
+  "regionId": null,
+  "publicationTimeIso": "2026-11-19T16:11:47.057+03:00",
+  "workExperience": "moreThan6",
+  "employmentForm": "FULL",
+  "workFormats": [
+   "REMOTE"
+  ],
+  "keySkills": [],
+  "address": null,
+  "description": "NEKLO is a software development company that provides full-cycle software engineering. We deliver innovative custom application development services, mobile app development services, high-load e-commerce solutions, as well as website testing and support to businesses and enterprises all over the globe. We are seeking an experienced QA Team Lead to manage and mentor a team of 15+ QA professionals. This role combines strong technical expertise in manual testing with leadership skills to drive quality assurance processes and team performance. Requirements Experience: 6+ years in manual software testing 2+ years in QA Team Lead or similar leadership role Proven track record managing teams of 7+ QA professionals Experience setting up QA processes and working with Agile/Waterfall methodologies Technical Skills: Deep understanding of QA methodologies, tools, and processes Strong experience in web application testing Solid understanding of testing documentation: test plans, test cases, checklists Proficiency with test management tools (Qase, TestRail, Zephyr, qTest) Experience with bug tracking systems (JIRA, Bugzilla) Familiarity with API testing tools (Postman, SoapUI) Understanding of SQL for data validation Leadership &amp; Soft Skills: Excellent people management and mentoring abilities Strong analytical, problem-solving, and decision-making skills Outstanding communication and interpersonal skills Strong organizational skills and attention to detail Ability to work under pressure and meet deadlines Nice to have: Experience with mobile and desktop testing ISTQB certification Exposure to automation testing frameworks Knowledge of performance/security testing and CI/CD pipelines Language Requirements: English proficiency at B2 level or higher Responsibilities Team Leadership &amp; Management: Lead, mentor, and manage a team of 15+ manual QA engineers Conduct performance reviews, provide feedback, and support professional development Allocate resources and assign testing tasks based on priorities Foster collaboration, knowledge sharing, and maintain team morale Quality Assurance Strategy &amp; Process Optimization: Define testing strategy and test plans for web applications (and partially mobile/Chrome extensions) Optimize and improve QA processes to enhance efficiency Ensure quality standards throughout the testing life cycle Establish quality metrics and KPIs; drive continuous improvement Ensure comprehensive test coverage across all products Testing &amp; Documentation: Perform manual testing of new features to maintain hands-on expertise Monitor and improve testing documentation (test cases, checklists, etc.) Review and approve test plans, test cases, and test scenarios Oversee test execution across multiple projects Coordinate regression, smoke, integration, and UAT testing Manage defect triage meetings and prioritize bug fixes Cross-Functional Collaboration: Collaborate closely with development, product, and design teams Participate in requirement analysis and provide QA perspective Act as the primary point of contact for QA-related matters Delivery &amp; Reporting: Ensure timely delivery of high-quality releases Provide regular status updates on testing progress and quality metrics Prepare comprehensive test reports and present findings to stakeholders *Вакансия является планируемой к созданию и замещению (перспективной).",
+  "url": "https://hh.ru/vacancy/139481674",
+  "query": "QA",
+  "area_name_search": "Вся Россия",
+  "letter": "Здравствуйте! Владимир Елагин, ведущий специалист по тестированию, 5 лет опыта, удалённо. В Ростелекоме выстраивал процессы тестирования и критерии качества, планировал работы, менторил коллег, отвечал за качество высоконагруженных систем (CRM, UAT, Camunda). Опыт в финтехе (Сбербанк: WAY4, Kafka, микросервисы). Ручное и автоматизированное тестирование, Java, SQL, REST API, CI/CD. Управление командой и развитие QA-практик — моя текущая зона. Буду рад роли QA Team Lead в Neklo. С уважением, Владимир Елагин, +7 993 535-82-20, @mirk44",
+  "letter_words": 72
+ }
+]

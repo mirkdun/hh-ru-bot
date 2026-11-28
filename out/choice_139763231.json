@@ -1,0 +1,19 @@
+{
+ "url": "https://hh.ru/applicant/vacancy_response?vacancyId=139763231&resumeHash=be85e523ff0f84f85d0039ed1f6f5238573166",
+ "totalNames": 1,
+ "groups": [
+  {
+   "name": "task_299361368",
+   "type": "radio",
+   "count": 5,
+   "q": "Есть ли у вас опыт в авто тестировании (от 1 года)? Да, на C#. Да, на Java. Да, на Python. Да, с другими языками. Нет.",
+   "opts": [
+    "Да, на C#.",
+    "Да, на Java.",
+    "Да, на Python.",
+    "Да, с другими языками.",
+    "Нет."
+   ]
+  }
+ ]
+}

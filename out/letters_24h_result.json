@@ -1,0 +1,38 @@
+{
+ "5807598563": {
+  "vacancyId": "135721205",
+  "status": "ok"
+ },
+ "5807598828": {
+  "vacancyId": "138972461",
+  "status": "ok"
+ },
+ "5807599145": {
+  "vacancyId": "138962594",
+  "status": "ok"
+ },
+ "5807600045": {
+  "vacancyId": "139673001",
+  "status": "ok"
+ },
+ "5807602728": {
+  "vacancyId": "139531174",
+  "status": "ok"
+ },
+ "5807603337": {
+  "vacancyId": "139544165",
+  "status": "uncertain",
+  "check": {
+   "btnGone": false,
+   "hasLetter": false
+  }
+ },
+ "5807608095": {
+  "vacancyId": "131665795",
+  "status": "ok"
+ },
+ "5807610740": {
+  "vacancyId": "138721365",
+  "status": "ok"
+ }
+}

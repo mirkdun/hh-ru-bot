@@ -1,0 +1,8 @@
+{
+ "138603919": {
+  "error": "Page.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"button[data-qa=\\\"vacancy-response-letter-toggle\\\"]\")\n"
+ },
+ "129947738": {
+  "error": "Page.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"button[data-qa=\\\"vacancy-response-letter-toggle\\\"]\")\n"
+ }
+}

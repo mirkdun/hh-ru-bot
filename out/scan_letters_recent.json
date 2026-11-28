@@ -1,0 +1,270 @@
+{
+ "missing": [
+  {
+   "chatId": 5829274045,
+   "vacancyId": "139849189",
+   "lastActivity": "2026-11-28T11:53:47.566+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5829273669,
+   "vacancyId": "139926463",
+   "lastActivity": "2026-11-28T11:52:45.277+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5829269873,
+   "vacancyId": "139786852",
+   "lastActivity": "2026-11-28T11:52:38.176+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 4841586791,
+   "vacancyId": "126533052",
+   "lastActivity": "2026-11-28T11:52:37.408+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5807603337,
+   "vacancyId": "139544165",
+   "lastActivity": "2026-11-28T11:52:25.986+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 4924009590,
+   "vacancyId": "127636093",
+   "lastActivity": "2026-11-28T11:52:20.392+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5829268802,
+   "vacancyId": "139846340",
+   "lastActivity": "2026-11-28T11:52:18.969+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 4840457266,
+   "vacancyId": "126515401",
+   "lastActivity": "2026-11-28T11:52:05.110+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5151932373,
+   "vacancyId": "128174473",
+   "lastActivity": "2026-11-28T11:51:52.548+03:00",
+   "has_letter": false
+  }
+ ],
+ "checked": [
+  {
+   "chatId": 5249150576,
+   "vacancyId": "131689631",
+   "lastActivity": "2026-11-28T11:53:57.093+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5829274045,
+   "vacancyId": "139849189",
+   "lastActivity": "2026-11-28T11:53:47.566+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5807602728,
+   "vacancyId": "139531174",
+   "lastActivity": "2026-11-28T11:53:47.566+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5306713800,
+   "vacancyId": "132671801",
+   "lastActivity": "2026-11-28T11:53:46.488+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 4922527020,
+   "vacancyId": "127834122",
+   "lastActivity": "2026-11-28T11:53:46.488+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5800956036,
+   "vacancyId": "139131833",
+   "lastActivity": "2026-11-28T11:53:32.561+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5808765025,
+   "vacancyId": "138595925",
+   "lastActivity": "2026-11-28T11:53:25.252+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 4904670460,
+   "vacancyId": "127517959",
+   "lastActivity": "2026-11-28T11:53:10.965+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5807608095,
+   "vacancyId": "131665795",
+   "lastActivity": "2026-11-28T11:52:58.301+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5807323871,
+   "vacancyId": "132327563",
+   "lastActivity": "2026-11-28T11:52:54.568+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5829273669,
+   "vacancyId": "139926463",
+   "lastActivity": "2026-11-28T11:52:45.277+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5824559336,
+   "vacancyId": "139827896",
+   "lastActivity": "2026-11-28T11:52:44.520+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5158681305,
+   "vacancyId": "130933685",
+   "lastActivity": "2026-11-28T11:52:42.158+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5306539705,
+   "vacancyId": "132398456",
+   "lastActivity": "2026-11-28T11:52:41.701+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 4891704610,
+   "vacancyId": "127250173",
+   "lastActivity": "2026-11-28T11:52:39.257+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5800951545,
+   "vacancyId": "139536721",
+   "lastActivity": "2026-11-28T11:52:38.226+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5829269873,
+   "vacancyId": "139786852",
+   "lastActivity": "2026-11-28T11:52:38.176+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 4869726487,
+   "vacancyId": "126959550",
+   "lastActivity": "2026-11-28T11:52:38.176+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 4859676304,
+   "vacancyId": "126813145",
+   "lastActivity": "2026-11-28T11:52:38.176+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5058252560,
+   "vacancyId": "129871026",
+   "lastActivity": "2026-11-28T11:52:37.560+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 4841586791,
+   "vacancyId": "126533052",
+   "lastActivity": "2026-11-28T11:52:37.408+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5176945047,
+   "vacancyId": "131124394",
+   "lastActivity": "2026-11-28T11:52:37.343+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5800940830,
+   "vacancyId": "138598704",
+   "lastActivity": "2026-11-28T11:52:33.108+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5808743628,
+   "vacancyId": "139686772",
+   "lastActivity": "2026-11-28T11:52:30.533+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5314726510,
+   "vacancyId": "132791738",
+   "lastActivity": "2026-11-28T11:52:30.447+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5807603337,
+   "vacancyId": "139544165",
+   "lastActivity": "2026-11-28T11:52:25.986+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 4924009590,
+   "vacancyId": "127636093",
+   "lastActivity": "2026-11-28T11:52:20.392+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5315146480,
+   "vacancyId": "132810964",
+   "lastActivity": "2026-11-28T11:52:20.179+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5829268802,
+   "vacancyId": "139846340",
+   "lastActivity": "2026-11-28T11:52:18.969+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5288257448,
+   "vacancyId": "132392063",
+   "lastActivity": "2026-11-28T11:52:17.621+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5306538833,
+   "vacancyId": "132673980",
+   "lastActivity": "2026-11-28T11:52:17.263+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 5262494077,
+   "vacancyId": "131329011",
+   "lastActivity": "2026-11-28T11:52:15.974+03:00",
+   "has_letter": true
+  },
+  {
+   "chatId": 4840457266,
+   "vacancyId": "126515401",
+   "lastActivity": "2026-11-28T11:52:05.110+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5151932373,
+   "vacancyId": "128174473",
+   "lastActivity": "2026-11-28T11:51:52.548+03:00",
+   "has_letter": false
+  },
+  {
+   "chatId": 5139841284,
+   "vacancyId": "130740822",
+   "lastActivity": "2026-11-28T11:51:42.287+03:00",
+   "has_letter": true
+  }
+ ]
+}
