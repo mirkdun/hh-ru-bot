@@ -1,0 +1,30 @@
+{
+ "url": "https://hh.ru/applicant/vacancy_response?vacancyId=138440212&resumeHash=be85e523ff0f84f85d0039ed1f6f5238573166",
+ "totalNames": 2,
+ "groups": [
+  {
+   "name": "task_410157126",
+   "type": "radio",
+   "count": 3,
+   "q": "Ваш основный язык для автоматизации? Python Java Другое",
+   "opts": [
+    "Python",
+    "Java",
+    "Другое"
+   ]
+  },
+  {
+   "name": "task_410157132",
+   "type": "radio",
+   "count": 5,
+   "q": "Работали ли вы с OpenShift и Kafka ? Да, со всеми инструментами Да, с Kafka Да, с OpenShift Нет Свой вариант",
+   "opts": [
+    "Да, со всеми инструментами",
+    "Да, с Kafka",
+    "Да, с OpenShift",
+    "Нет",
+    "Свой вариант"
+   ]
+  }
+ ]
+}

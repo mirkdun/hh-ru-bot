@@ -1,0 +1,34 @@
+{
+ "138603919": {
+  "p1": [
+   "3 - Java Script Object Notation",
+   "4 - все вышеперечисленное",
+   "2 - ssh"
+  ],
+  "p2": [
+   "3 - Java Script Object Notation",
+   "4 - все вышеперечисленное",
+   "2 - ssh"
+  ],
+  "verify": {
+   "captcha": false,
+   "already": true,
+   "url": "https://hh.ru/vacancy/138603919"
+  }
+ },
+ "129947738": {
+  "p1": [
+   "Да, конечно",
+   "Более 3-х лет"
+  ],
+  "p2": [
+   "Да, конечно",
+   "Более 3-х лет"
+  ],
+  "verify": {
+   "captcha": false,
+   "already": true,
+   "url": "https://hh.ru/vacancy/129947738"
+  }
+ }
+}

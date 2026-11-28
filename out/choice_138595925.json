@@ -1,0 +1,42 @@
+{
+ "url": "https://hh.ru/applicant/vacancy_response?vacancyId=138595925&resumeHash=be85e523ff0f84f85d0039ed1f6f5238573166",
+ "totalNames": 3,
+ "groups": [
+  {
+   "name": "task_350913867",
+   "type": "checkbox",
+   "count": 4,
+   "q": "Как расшифровывается аббревиатура \"JSON\"? 1 - Java Server Open Notification 2 - Java Strange Object Notation 3 - Java Script Object Notation 4 - Junk Saved On Network",
+   "opts": [
+    "1 - Java Server Open Notification",
+    "2 - Java Strange Object Notation",
+    "3 - Java Script Object Notation",
+    "4 - Junk Saved On Network"
+   ]
+  },
+  {
+   "name": "task_350913872",
+   "type": "checkbox",
+   "count": 4,
+   "q": "Какие из перечисленных ниже ролей может выполнять Nginx? 1 - load balancer 2 - reverse proxy 3 - web cache 4 - все вышеперечисленное",
+   "opts": [
+    "1 - load balancer",
+    "2 - reverse proxy",
+    "3 - web cache",
+    "4 - все вышеперечисленное"
+   ]
+  },
+  {
+   "name": "task_350913877",
+   "type": "checkbox",
+   "count": 4,
+   "q": "Какой из перечисленных ниже команд можно выполнить безопасное удаленное подключение к Linux-хосту? 1 - rdp 2 - ssh 3 - zsh 4 - scp",
+   "opts": [
+    "1 - rdp",
+    "2 - ssh",
+    "3 - zsh",
+    "4 - scp"
+   ]
+  }
+ ]
+}

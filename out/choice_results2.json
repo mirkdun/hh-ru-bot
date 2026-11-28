@@ -1,0 +1,8 @@
+{
+ "138603919": {
+  "error": "Page.wait_for_selector: Timeout 25000ms exceeded.\nCall log:\n  - waiting for locator(\"button[data-qa=\\\"vacancy-response-letter-toggle\\\"]\") to be visible\n"
+ },
+ "129947738": {
+  "error": "Page.wait_for_selector: Timeout 25000ms exceeded.\nCall log:\n  - waiting for locator(\"button[data-qa=\\\"vacancy-response-letter-toggle\\\"]\") to be visible\n"
+ }
+}

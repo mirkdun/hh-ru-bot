@@ -1,0 +1,13 @@
+{
+ "btn": true,
+ "ta": true,
+ "ta_state": {
+  "disabled": false,
+  "readOnly": false,
+  "visible": true
+ },
+ "after": {
+  "hasLetter": true,
+  "btnGone": false
+ }
+}
