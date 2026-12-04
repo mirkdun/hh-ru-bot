@@ -1,7 +1,5 @@
 """Logged-in Habr Career browser operations over the existing Chrome CDP session."""
 import json
-import random
-import time
 
 CDP_URL = "http://localhost:29229"
 HABR_HOME = "https://career.habr.com/vacancies"
@@ -139,7 +137,7 @@ def response_strategy(session, vacancy_id):
     return session.api("GET", f"{API_FRONTEND_V1}/vacancies/{vacancy_id}/responses_strategy")
 
 
-def respond_vacancy(session, vacancy_id, letter, pause_after=(4, 8)):
+def respond_vacancy(session, vacancy_id, letter):
     """Create a Habr Career response and patch its cover letter.
 
     The platform UI itself uses a two-step flow: first create the response, then add
@@ -196,10 +194,6 @@ def respond_vacancy(session, vacancy_id, letter, pause_after=(4, 8)):
             "responseId": response_id,
         }
 
-    if isinstance(pause_after, (list, tuple)):
-        time.sleep(random.uniform(float(pause_after[0]), float(pause_after[1])))
-    else:
-        time.sleep(float(pause_after))
     return {"status": "ok", "detail": "sent with cover letter", "responseId": response_id, "strategy": strategy_data}
 
 

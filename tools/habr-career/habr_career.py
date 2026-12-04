@@ -14,7 +14,9 @@ Ops:
 """
 import json
 import os
+import random
 import sys
+import time
 import urllib.request
 from datetime import datetime
 
@@ -352,10 +354,11 @@ def op_respond(args):
             if out["sent"] >= mx:
                 break
             vid = str(item["id"])
-            if vid in done:
+            already_done = vid in done
+            if already_done:
                 result = {"status": "already", "detail": "local/audit dedupe"}
             else:
-                result = respond_vacancy(session, vid, item["letter"], pause_after=pause_after)
+                result = respond_vacancy(session, vid, item["letter"])
             row = {
                 "vacancyId": vid,
                 "title": item.get("name"),
@@ -379,6 +382,11 @@ def op_respond(args):
                 consecutive_errors += 2
             else:
                 consecutive_errors += 1
+            if not already_done:
+                if isinstance(pause_after, (list, tuple)) and len(pause_after) >= 2:
+                    time.sleep(random.uniform(float(pause_after[0]), float(pause_after[1])))
+                else:
+                    time.sleep(float(pause_after))
             if consecutive_errors >= 3:
                 out["stopped"] = "three consecutive errors/blocks; anti-bot safety stop"
                 break
