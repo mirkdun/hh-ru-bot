@@ -64,6 +64,12 @@ _FOREIGN_STACKS = [
     (r"\b1c\b|\b1с\b|1с:", "1C"),
 ]
 
+_QA_ROLE_PATTERN = (
+    r"\baqa\b|\bqa\b|quality assurance|тестиров|тестировани|автотест|autotest|"
+    r"test automation|automation qa|qa automation|test engineer|sdet"
+)
+
+
 _MISMATCH_TITLE_PATTERNS = [
     r"(?i)game|unity|unreal|геймдев",
     r"(?i)penetration|pentest|пентест|security\s+test",
@@ -108,13 +114,13 @@ def profile_fit(vacancy):
             "reasons": ["primary non-Java stack in title: " + ", ".join(foreign_in_title)],
         }
 
-    qa_in_title = re.search(r"\bqa\b|quality assurance|тестиров|тестировани|test engineer|sdet", title_low, re.IGNORECASE)
+    qa_in_title = re.search(_QA_ROLE_PATTERN, title_low, re.IGNORECASE)
+    qa_role = re.search(_QA_ROLE_PATTERN, role_low, re.IGNORECASE)
     developer_title = re.search(r"developer|разработчик|программист", title_low, re.IGNORECASE)
-    if developer_title and not qa_in_title:
+    if developer_title and not qa_role:
         return {"decision": "reject", "score": -9, "reasons": ["developer role, not QA"]}
 
     score = 0
-    qa_role = re.search(r"\bqa\b|quality assurance|тестиров|тестировани|test engineer|sdet", role_low, re.IGNORECASE)
     if qa_role:
         score += 1
         reasons.append("QA/testing role")

@@ -61,6 +61,23 @@ class PlatformRulesTest(unittest.TestCase):
         vacancy = {"name": "AQA Java Engineer (Mobile)", "description": "Java API"}
         self.assertEqual(profile_fit(vacancy)["decision"], "reject")
 
+    def test_aqa_java_role_is_approved(self):
+        vacancy = {
+            "name": "Senior AQA Java Engineer",
+            "description": "Java REST API PostgreSQL",
+            "keySkills": ["Java"],
+        }
+        self.assertEqual(profile_fit(vacancy)["decision"], "approve")
+
+    def test_autotest_developer_in_testing_division_is_not_rejected(self):
+        vacancy = {
+            "name": "Разработчик автотестов на Java",
+            "description": "Java REST API PostgreSQL",
+            "keySkills": ["Java"],
+            "divisions": ["Тестирование"],
+        }
+        self.assertEqual(profile_fit(vacancy)["decision"], "approve")
+
     def test_java_developer_is_rejected(self):
         vacancy = {
             "name": "Java Developer",
