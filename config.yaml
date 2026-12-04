@@ -27,7 +27,7 @@ platforms:
   habr_career:
     search:
       remote: true
-      order: "published_at"
+      order: "date"
       max_pages_per_query: 2
       detail_pause_seconds: 0.35
       search_pause_seconds: 0.25

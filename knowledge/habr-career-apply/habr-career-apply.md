@@ -42,7 +42,7 @@ Arguments:
 
 Behavior:
 
-1. Searches public Habr Career pages with `remote=true` and `sort=published_at`.
+1. Searches public Habr Career pages with `remote=true` and `sort=date`.
 2. Parses the embedded `application/json` state; no browser automation is needed for collection.
 3. Fetches vacancy detail pages with conservative pauses.
 4. Normalizes vacancies into the same shape used by hh.ru where possible: `id`, `name`, `company`, `description`, `compensation`, `keySkills`, `remoteWork`, `url`.
@@ -121,7 +121,7 @@ The adapter stops after three consecutive errors/blocks. It does not solve CAPTC
 
 ## Platform notes verified from public pages
 
-- Public search supports `q`, `page`, `sort=published_at`, and `remote=true`.
+- Public search supports `q`, `page`, `sort=date`, and `remote=true`.
 - Search and vacancy detail pages embed a JSON state in `script[type="application/json"]`.
 - Habr Career separates the initial response and cover-letter enrichment in its UI: create response first, then update the response body. This is why `letter_failed` must be treated as a created application.
 - Guest responses require a PDF resume, contacts, and reCAPTCHA. They are outside the automation scope; use a logged-in Habr account instead.

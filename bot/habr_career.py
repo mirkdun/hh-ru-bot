@@ -62,7 +62,7 @@ def strip_html(html):
     return BeautifulSoup(unescape(html), "html.parser").get_text(" ", strip=True)
 
 
-def search_url(query, page=1, remote=True, order="published_at"):
+def search_url(query, page=1, remote=True, order="date"):
     params = {"q": query, "page": page, "sort": order}
     if remote:
         params["remote"] = "true"
@@ -143,7 +143,7 @@ def collect_vacancies(cfg, max_pages=None, queries=None, detail_pause=None, sear
     queries = queries or search_cfg.get("queries") or cfg.get("search", {}).get("queries") or []
     max_pages = max_pages or search_cfg.get("max_pages_per_query", 2)
     remote = search_cfg.get("remote", True)
-    order = search_cfg.get("order", "published_at")
+    order = search_cfg.get("order", "date")
     detail_pause = detail_pause if detail_pause is not None else search_cfg.get("detail_pause_seconds", 0.35)
     search_pause = search_pause if search_pause is not None else search_cfg.get("search_pause_seconds", 0.25)
 
