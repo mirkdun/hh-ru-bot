@@ -15,6 +15,7 @@
 import json
 import os
 import random
+import re
 import sys
 import time
 import urllib.request
@@ -309,8 +310,10 @@ def _validate_approved(path):
     if not isinstance(data, list) or not data:
         return None, "approved file must be a non-empty JSON array"
     for item in data:
-        if not isinstance(item, dict) or not item.get("id") or not item.get("letter"):
-            return None, "each approved entry needs at least 'id' and 'letter'"
+        if not isinstance(item, dict) or not item.get("id") or not isinstance(item.get("letter"), str) or not item["letter"].strip():
+            return None, "each approved entry needs a non-empty string 'letter' and an 'id'"
+        if not re.fullmatch(r"\d+", str(item["id"])):
+            return None, "approved vacancy id must contain digits only"
     return (approved_path, data), None
 
 
