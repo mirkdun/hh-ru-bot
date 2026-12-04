@@ -1,7 +1,7 @@
-"""Public Habr Career vacancy collection and parsing.
+"""Сбор и разбор публичных вакансий Habr Career.
 
-The collector uses only public vacancy pages. It does not authenticate, does not send
-applications, and keeps conservative pauses between detail-page reads.
+Коллектор использует только публичные страницы вакансий. Он не авторизуется,
+не отправляет отклики и делает консервативные паузы между чтением карточек.
 """
 import json
 import time

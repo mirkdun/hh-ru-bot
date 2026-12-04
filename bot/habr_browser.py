@@ -1,4 +1,4 @@
-"""Logged-in Habr Career browser operations over the existing Chrome CDP session."""
+"""Операции Habr Career в авторизованной вкладке Chrome через существующую CDP-сессию."""
 import json
 
 CDP_URL = "http://localhost:29229"
@@ -49,7 +49,7 @@ class HabrSession:
             return False
 
     def api(self, method, path, fields=None, timeout_ms=20000):
-        """Same-origin frontend API call inside the authenticated Habr Career tab."""
+        """Same-origin вызов frontend API внутри авторизованной вкладки Habr Career."""
         fields = fields or {}
         try:
             return self.page.evaluate(
@@ -138,11 +138,11 @@ def response_strategy(session, vacancy_id):
 
 
 def respond_vacancy(session, vacancy_id, letter):
-    """Create a Habr Career response and patch its cover letter.
+    """Создаёт отклик Habr Career и затем добавляет сопроводительное письмо.
 
-    The platform UI itself uses a two-step flow: first create the response, then add
-    cover-letter/body information. If the patch fails, the application may already exist;
-    the returned status therefore distinguishes `letter_failed` from a clean send.
+    Интерфейс платформы сам использует двухшаговый сценарий: сначала создаётся отклик,
+    затем в него добавляется поле письма `body`. Если PATCH не удался, отклик уже мог
+    быть создан, поэтому статус `letter_failed` отделяется от чистой отправки.
     """
     vacancy_id = str(vacancy_id)
     strategy_result = response_strategy(session, vacancy_id)
@@ -198,11 +198,11 @@ def respond_vacancy(session, vacancy_id, letter):
 
 
 def extract_response_entries(data):
-    """Best-effort extraction of candidate responses from Habr Career embedded state.
+    """Извлекает отклики пользователя из embedded state Habr Career наилучшим доступным способом.
 
-    The exact `/responses` schema is authenticated and may evolve. This extractor accepts
-    both nested `vacancy` objects and flat `vacancyId` fields, and treats `message`/`body`
-    as cover-letter evidence.
+    Точная схема `/responses` доступна только после авторизации и может меняться.
+    Парсер принимает как вложенные объекты `vacancy`, так и плоские поля `vacancyId`,
+    а наличие письма определяет по `message`/`body`.
     """
     entries_by_id = {}
     for obj in _walk_objects(data):

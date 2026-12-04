@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Deterministic adapter for the habr-career-apply capability.
+"""Детерминированный адаптер возможности habr-career-apply.
 
-Input: JSON object in TOOL_ARGS or argv[1].
-Output: exactly one JSON object on stdout. Invalid input exits 1; runtime failures are
-reported inside the JSON and do not trigger silent retries.
+Вход: JSON-объект в TOOL_ARGS или argv[1].
+Выход: ровно один JSON-объект в stdout. Некорректный вход завершает работу с кодом 1;
+ошибки выполнения возвращаются внутри JSON и не вызывают скрытых повторов.
 
-Ops:
-  status   - public-site/CDP/artifact environment check. Fast, read-only.
-  collect  - public vacancy collection and profile-fit classification. No login, no applications.
-  prepare  - build a deduplicated approved-application JSON with cover letters. No applications.
-  audit    - read-only extraction of the user's Habr Career responses via logged-in Chrome.
-  respond  - SENSITIVE: sends real applications. Requires {"confirm": true, "approved": path, "max": N}.
+Операции:
+  status   - быстрая read-only проверка публичного сайта, Chrome CDP и артефактов.
+  collect  - сбор публичных вакансий и классификация по профилю. Без логина и откликов.
+  prepare  - дедуплицированный approved-JSON с письмами. Без отправки откликов.
+  audit    - read-only извлечение откликов пользователя через авторизованный Chrome.
+  respond  - ЧУВСТВИТЕЛЬНО: реальные отклики. Требует {"confirm": true, "approved": path, "max": N}.
 """
 import json
 import os

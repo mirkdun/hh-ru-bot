@@ -1,9 +1,9 @@
-"""Shared vacancy filtering, profile-fit scoring, and cover-letter selection."""
+"""Общие правила фильтрации вакансий, оценки профиля и выбора письма."""
 import re
 
 
 def hard_filter(vacancy, cfg):
-    """Return None when the vacancy passes hard filters, otherwise a human-readable reason."""
+    """Возвращает None, если вакансия прошла жёсткие фильтры, иначе причину отказа."""
     flt = cfg.get("filter", {})
     name = vacancy.get("name") or ""
     role_text = " ".join(x for x in (name, vacancy.get("qualification") or "") if x)
@@ -78,11 +78,11 @@ def _contains(pattern, text):
 
 
 def profile_fit(vacancy):
-    """Deterministic profile-fit assessment for Vladimir's QA/Java/API positioning.
+    """Детерминированная оценка соответствия профилю Владимира QA/Java/API.
 
-    Returns {"decision": approve|review|reject, "score": int, "reasons": [...]}.
-    It is intentionally conservative: vague vacancies go to review, while only explicit
-    role/stack mismatches are rejected automatically.
+    Возвращает {"decision": approve|review|reject, "score": int, "reasons": [...]}.
+    Логика намеренно консервативная: неоднозначные вакансии уходят в review,
+    а автоматически отклоняются только явные несовпадения роли или стека.
     """
     title = vacancy.get("name") or ""
     body = " ".join(
@@ -144,7 +144,7 @@ def profile_fit(vacancy):
 
 
 def categorize_vacancy(vacancy, cfg):
-    """Apply hard filters, profile fit, and letter selection to a normalized vacancy."""
+    """Применяет жёсткие фильтры, оценку профиля и выбор письма к нормализованной вакансии."""
     if vacancy.get("externalLink"):
         return "skipped", {**vacancy, "reason": "внешняя форма отклика", "stage": "external_link"}
     reason = hard_filter(vacancy, cfg)
