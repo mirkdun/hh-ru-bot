@@ -138,11 +138,17 @@ def op_collect(args):
     ):
         return "queries must be a non-empty array of strings"
     try:
+        applied = responded_ids()
+        audit = read_json(AUDIT_PATH, {})
+        for entry in audit.get("entries") or []:
+            if entry.get("vacancyId"):
+                applied.add(str(entry["vacancyId"]))
         result = collect_vacancies(
             load_config(),
             max_pages=max_pages,
             queries=queries,
             detail_limit=detail_limit,
+            applied_ids=applied,
         )
     except Exception as exc:
         print(json.dumps({"op": "collect", "error": str(exc)}, ensure_ascii=False))

@@ -103,6 +103,11 @@ class PlatformRulesTest(unittest.TestCase):
         }
         self.assertEqual(profile_fit(vacancy)["decision"], "review")
 
+    def test_detail_priority_deprioritizes_applied_vacancy(self):
+        cfg = self.cfg()
+        qa = {"id": 1, "title": "QA Automation Java", "remoteWork": True, "skills": [{"title": "Java"}]}
+        self.assertLess(detail_priority(qa, "QA", cfg, applied_ids={"1"})[0], -999)
+
     def test_detail_priority_prefers_lower_scored_qa_over_non_qa_review(self):
         cfg = self.cfg()
         qa = {"id": 1, "title": "QA инженер", "remoteWork": True, "divisions": [{"title": "Тестирование"}]}
