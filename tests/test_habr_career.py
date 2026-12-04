@@ -8,7 +8,7 @@ REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, REPO_ROOT)
 
 from bot.habr_browser import _is_habr_url, extract_response_entries
-from bot.habr_career import embedded_state, normalize_vacancy, parse_vacancy_detail
+from bot.habr_career import detail_priority, embedded_state, normalize_vacancy, parse_vacancy_detail
 from bot.platform_rules import categorize_vacancy, hard_filter, profile_fit
 
 
@@ -76,6 +76,12 @@ class PlatformRulesTest(unittest.TestCase):
             "keySkills": ["Java"],
         }
         self.assertEqual(profile_fit(vacancy)["decision"], "review")
+
+    def test_detail_priority_prefers_qa_over_developer(self):
+        cfg = self.cfg()
+        qa = {"id": 1, "title": "QA Automation Java", "remoteWork": True, "skills": [{"title": "Java"}]}
+        dev = {"id": 2, "title": "Java Developer", "remoteWork": True, "skills": [{"title": "Java"}]}
+        self.assertGreater(detail_priority(qa, "QA", cfg), detail_priority(dev, "QA", cfg))
 
     def test_categorize_adds_letter(self):
         vacancy = {

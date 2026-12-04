@@ -137,6 +137,17 @@ def vacancy_detail(vacancy_id, timeout=20):
     return parse_vacancy_detail(html)
 
 
+
+def detail_priority(raw, query, cfg, remote=True):
+    """Лёгкий приоритет карточки для детального чтения без дополнительных запросов."""
+    normalized = normalize_vacancy(raw, query=query)
+    bucket, enriched = categorize_vacancy(normalized, cfg)
+    if remote and normalized.get("remoteWork") is False:
+        bucket = "skipped"
+    bucket_weight = {"approved": 1000, "review": 100, "skipped": 0}.get(bucket, 0)
+    score = (enriched.get("fit") or {}).get("score", 0)
+    return (bucket_weight + score, normalized.get("publicationTimeIso") or "")
+
 def collect_vacancies(cfg, max_pages=None, queries=None, detail_pause=None, search_pause=None, detail_limit=None):
     habr_cfg = ((cfg.get("platforms") or {}).get("habr_career") or {})
     search_cfg = habr_cfg.get("search") or {}
@@ -168,6 +179,7 @@ def collect_vacancies(cfg, max_pages=None, queries=None, detail_pause=None, sear
 
     approved, review, skipped, detail_errors = [], [], [], []
     detail_items = list(seen.items())
+    detail_items.sort(key=lambda entry: detail_priority(entry[1]["raw"], entry[1]["query"], cfg, remote=remote), reverse=True)
     if detail_limit is not None:
         detail_items = detail_items[: int(detail_limit)]
     for index, (vid, item) in enumerate(detail_items, 1):
