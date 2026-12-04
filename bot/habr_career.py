@@ -144,8 +144,17 @@ def detail_priority(raw, query, cfg, remote=True):
     bucket, enriched = categorize_vacancy(normalized, cfg)
     if remote and normalized.get("remoteWork") is False:
         bucket = "skipped"
-    bucket_weight = {"approved": 1000, "review": 100, "skipped": 0}.get(bucket, 0)
-    score = (enriched.get("fit") or {}).get("score", 0)
+    fit = enriched.get("fit") or {}
+    score = fit.get("score", 0)
+    has_qa_role = "QA/testing role" in (fit.get("reasons") or [])
+    if bucket == "approved":
+        bucket_weight = 1000
+    elif bucket == "review" and has_qa_role:
+        bucket_weight = 500
+    elif bucket == "review":
+        bucket_weight = 0
+    else:
+        bucket_weight = -100
     return (bucket_weight + score, normalized.get("publicationTimeIso") or "")
 
 def collect_vacancies(cfg, max_pages=None, queries=None, detail_pause=None, search_pause=None, detail_limit=None):

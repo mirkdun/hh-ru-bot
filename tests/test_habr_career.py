@@ -94,6 +94,17 @@ class PlatformRulesTest(unittest.TestCase):
         }
         self.assertEqual(profile_fit(vacancy)["decision"], "review")
 
+    def test_detail_priority_prefers_lower_scored_qa_over_non_qa_review(self):
+        cfg = self.cfg()
+        qa = {"id": 1, "title": "QA инженер", "remoteWork": True, "divisions": [{"title": "Тестирование"}]}
+        devops = {
+            "id": 2,
+            "title": "DevOps инженер",
+            "remoteWork": True,
+            "skills": [{"title": "CI/CD"}, {"title": "Kubernetes"}, {"title": "PostgreSQL"}],
+        }
+        self.assertGreater(detail_priority(qa, "QA", cfg), detail_priority(devops, "QA", cfg))
+
     def test_detail_priority_prefers_qa_over_developer(self):
         cfg = self.cfg()
         qa = {"id": 1, "title": "QA Automation Java", "remoteWork": True, "skills": [{"title": "Java"}]}
