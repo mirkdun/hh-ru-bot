@@ -387,6 +387,9 @@ def op_respond(args):
                 consecutive_errors += 2
             else:
                 consecutive_errors += 1
+            if result.get("status") in ("captcha_required", "auth_required"):
+                out["stopped"] = f"{result.get('status')}: batch stopped; user action required in the browser"
+                break
             if not already_done:
                 if isinstance(pause_after, (list, tuple)) and len(pause_after) >= 2:
                     time.sleep(random.uniform(float(pause_after[0]), float(pause_after[1])))
