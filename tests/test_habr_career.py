@@ -87,6 +87,10 @@ class PlatformRulesTest(unittest.TestCase):
         }
         self.assertEqual(profile_fit(vacancy)["decision"], "reject")
 
+    def test_software_developer_in_test_is_qa_role(self):
+        vacancy = {"name": "Software Developer in Test", "description": "Java REST API", "keySkills": ["Java"]}
+        self.assertEqual(profile_fit(vacancy)["decision"], "approve")
+
     def test_java_developer_is_rejected(self):
         vacancy = {
             "name": "Java Developer",

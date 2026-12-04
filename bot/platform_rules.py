@@ -66,7 +66,7 @@ _FOREIGN_STACKS = [
 
 _QA_ROLE_PATTERN = (
     r"\baqa\b|\bqa\b|quality assurance|тестиров|тестировани|автотест|autotest|"
-    r"test automation|automation qa|qa automation|test engineer|sdet"
+    r"test automation|automation qa|qa automation|test engineer|developer in test|development in test|sdet"
 )
 
 
