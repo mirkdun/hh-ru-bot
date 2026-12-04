@@ -85,16 +85,12 @@ def profile_fit(vacancy):
     а автоматически отклоняются только явные несовпадения роли или стека.
     """
     title = vacancy.get("name") or ""
-    body = " ".join(
-        str(x or "")
-        for x in (
-            title,
-            vacancy.get("description"),
-            " ".join(vacancy.get("keySkills") or []),
-            " ".join(vacancy.get("divisions") or []),
-        )
-    )
+    skills_text = " ".join(vacancy.get("keySkills") or [])
+    divisions_text = " ".join(vacancy.get("divisions") or [])
+    role_text = " ".join(str(x or "") for x in (title, skills_text, divisions_text))
+    body = " ".join(str(x or "") for x in (role_text, vacancy.get("description")))
     low = body.lower()
+    role_low = role_text.lower()
     title_low = title.lower()
 
     reasons = []
@@ -112,8 +108,14 @@ def profile_fit(vacancy):
             "reasons": ["primary non-Java stack in title: " + ", ".join(foreign_in_title)],
         }
 
+    qa_in_title = re.search(r"\bqa\b|quality assurance|тестиров|тестировани|test engineer|sdet", title_low, re.IGNORECASE)
+    developer_title = re.search(r"developer|разработчик|программист", title_low, re.IGNORECASE)
+    if developer_title and not qa_in_title:
+        return {"decision": "reject", "score": -9, "reasons": ["developer role, not QA"]}
+
     score = 0
-    if re.search(r"\bqa\b|quality assurance|тестиров|тестировани|test engineer|sdet", low, re.IGNORECASE):
+    qa_role = re.search(r"\bqa\b|quality assurance|тестиров|тестировани|test engineer|sdet", role_low, re.IGNORECASE)
+    if qa_role:
         score += 1
         reasons.append("QA/testing role")
     for pat, weight, label in _POSITIVE_WEIGHTS:
@@ -130,10 +132,12 @@ def profile_fit(vacancy):
             "score": score,
             "reasons": reasons + ["non-Java stack dominates and no Java evidence: " + ", ".join(foreign_hits)],
         }
-    if score >= 3:
+    if score >= 3 and qa_role:
         decision = "approve"
     elif score >= 1:
         decision = "review"
+        if not qa_role:
+            reasons.append("QA role is not explicit in title/skills/divisions")
     else:
         decision = "reject"
         reasons.append("no QA/profile evidence")

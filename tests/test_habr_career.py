@@ -61,6 +61,22 @@ class PlatformRulesTest(unittest.TestCase):
         vacancy = {"name": "AQA Java Engineer (Mobile)", "description": "Java API"}
         self.assertEqual(profile_fit(vacancy)["decision"], "reject")
 
+    def test_java_developer_is_rejected(self):
+        vacancy = {
+            "name": "Java Developer",
+            "description": "Java REST API PostgreSQL Kafka, writing unit tests",
+            "keySkills": ["Java"],
+        }
+        self.assertEqual(profile_fit(vacancy)["decision"], "reject")
+
+    def test_stack_match_without_qa_role_goes_to_review(self):
+        vacancy = {
+            "name": "Backend Java Engineer",
+            "description": "Java REST API PostgreSQL Kafka",
+            "keySkills": ["Java"],
+        }
+        self.assertEqual(profile_fit(vacancy)["decision"], "review")
+
     def test_categorize_adds_letter(self):
         vacancy = {
             "name": "QA Automation Java",
