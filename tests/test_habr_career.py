@@ -78,6 +78,15 @@ class PlatformRulesTest(unittest.TestCase):
         }
         self.assertEqual(profile_fit(vacancy)["decision"], "approve")
 
+    def test_developer_with_testing_skill_is_rejected(self):
+        vacancy = {
+            "name": "Java Developer",
+            "description": "Java REST API PostgreSQL",
+            "keySkills": ["Java", "Автоматизация тестирования"],
+            "divisions": ["Бэкенд разработчик"],
+        }
+        self.assertEqual(profile_fit(vacancy)["decision"], "reject")
+
     def test_java_developer_is_rejected(self):
         vacancy = {
             "name": "Java Developer",

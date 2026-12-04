@@ -115,12 +115,15 @@ def profile_fit(vacancy):
         }
 
     qa_in_title = re.search(_QA_ROLE_PATTERN, title_low, re.IGNORECASE)
-    qa_role = re.search(_QA_ROLE_PATTERN, role_low, re.IGNORECASE)
+    divisions_low = divisions_text.lower()
+    qa_in_title_or_division = re.search(_QA_ROLE_PATTERN, title_low + " " + divisions_low, re.IGNORECASE)
+    qa_in_skills = re.search(_QA_ROLE_PATTERN, skills_text.lower(), re.IGNORECASE)
     developer_title = re.search(r"developer|разработчик|программист", title_low, re.IGNORECASE)
-    if developer_title and not qa_role:
+    if developer_title and not qa_in_title_or_division:
         return {"decision": "reject", "score": -9, "reasons": ["developer role, not QA"]}
 
     score = 0
+    qa_role = qa_in_title_or_division or (qa_in_skills and not developer_title)
     if qa_role:
         score += 1
         reasons.append("QA/testing role")
