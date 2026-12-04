@@ -1,0 +1,145 @@
+import json
+import os
+import subprocess
+import sys
+import unittest
+
+REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, REPO_ROOT)
+
+from bot.habr_browser import extract_response_entries
+from bot.habr_career import embedded_state, normalize_vacancy, parse_vacancy_detail
+from bot.platform_rules import categorize_vacancy, hard_filter, profile_fit
+
+
+def page_with_state(state):
+    return (
+        "<html><head></head><body><script type=\"application/json\">"
+        + json.dumps(state, ensure_ascii=False)
+        + "</script></body></html>"
+    )
+
+
+class PlatformRulesTest(unittest.TestCase):
+    def cfg(self):
+        return {
+            "filter": {
+                "stop_company_patterns": ["(?i)ростелеком", "(?i)ак\\s*барс"],
+                "stop_title_patterns": ["(?i)junior|стаж[её]р"],
+                "stop_description_patterns": [],
+                "exclude_companies": [],
+                "salary_min": None,
+            },
+            "letters": [{"id": "default", "match": [], "text": "letter"}],
+        }
+
+    def test_stop_company_is_hard_filter(self):
+        vacancy = {"name": "QA Engineer", "company": "Ростелеком", "description": "Java API"}
+        self.assertIn("стоп-компания", hard_filter(vacancy, self.cfg()))
+
+    def test_java_api_profile_is_approved(self):
+        vacancy = {
+            "name": "Инженер по автоматизации тестирования Java",
+            "company": "IBS",
+            "description": "REST API, PostgreSQL, Kafka, backend testing",
+            "keySkills": ["Java"],
+            "divisions": ["Инженер по автоматизации тестирования"],
+        }
+        fit = profile_fit(vacancy)
+        self.assertEqual(fit["decision"], "approve")
+        self.assertGreaterEqual(fit["score"], 5)
+
+    def test_python_only_title_is_rejected(self):
+        vacancy = {"name": "QA Automation Python", "description": "pytest, python", "keySkills": ["Python"]}
+        self.assertEqual(profile_fit(vacancy)["decision"], "reject")
+
+    def test_junior_qualification_is_hard_filtered(self):
+        vacancy = {"name": "Automation QA (Java)", "qualification": "Junior", "company": "Example"}
+        self.assertIn("стоп-роль", hard_filter(vacancy, self.cfg()))
+
+    def test_mobile_title_is_rejected(self):
+        vacancy = {"name": "AQA Java Engineer (Mobile)", "description": "Java API"}
+        self.assertEqual(profile_fit(vacancy)["decision"], "reject")
+
+    def test_categorize_adds_letter(self):
+        vacancy = {
+            "name": "QA Automation Java",
+            "company": "Example",
+            "description": "REST API PostgreSQL",
+            "keySkills": ["Java"],
+        }
+        bucket, item = categorize_vacancy(vacancy, self.cfg())
+        self.assertEqual(bucket, "approved")
+        self.assertEqual(item["letter"], "letter")
+
+
+class HabrParsingTest(unittest.TestCase):
+    def test_parse_detail_and_normalize(self):
+        state = {
+            "vacancy": {
+                "id": 1000170229,
+                "href": "/vacancies/1000170229",
+                "title": "QA Automation Java",
+                "remoteWork": True,
+                "salary": {"from": 200000, "to": 250000, "currency": "RUR", "formatted": "от 200 000 ₽"},
+                "company": {"id": 1, "title": "Example"},
+                "skills": [{"title": "Java"}],
+                "divisions": [{"title": "Инженер по автоматизации тестирования"}],
+                "publishedDate": {"date": "2026-12-01T13:52:57+03:00"},
+                "description": "<p>REST API и <strong>PostgreSQL</strong></p>",
+            }
+        }
+        raw = parse_vacancy_detail(page_with_state(state))
+        item = normalize_vacancy({"id": 1000170229}, detail=raw, query="QA Java")
+        self.assertEqual(item["id"], "1000170229")
+        self.assertEqual(item["company"], "Example")
+        self.assertEqual(item["keySkills"], ["Java"])
+        self.assertIn("REST API", item["description"])
+        self.assertTrue(item["remoteWork"])
+        self.assertEqual(item["url"], "https://career.habr.com/vacancies/1000170229")
+
+    def test_embedded_state_requires_json(self):
+        with self.assertRaises(Exception):
+            embedded_state("<html><body>no state</body></html>")
+
+    def test_extract_response_entries_nested_vacancy(self):
+        state = {
+            "responses": {
+                "list": [
+                    {
+                        "id": 77,
+                        "message": "cover letter",
+                        "vacancy": {"id": 123, "title": "QA", "company": {"title": "Example"}},
+                    }
+                ]
+            }
+        }
+        entries = extract_response_entries(state)
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["vacancyId"], "123")
+        self.assertTrue(entries[0]["hasCoverLetter"])
+
+
+class AdapterGuardTest(unittest.TestCase):
+    def run_adapter(self, payload):
+        return subprocess.run(
+            [sys.executable, os.path.join("tools", "habr-career", "habr_career.py"), json.dumps(payload)],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            timeout=20,
+        )
+
+    def test_invalid_op(self):
+        proc = self.run_adapter({"op": "bogus"})
+        self.assertEqual(proc.returncode, 1)
+        self.assertIn("invalid arguments", proc.stdout)
+
+    def test_respond_requires_confirm(self):
+        proc = self.run_adapter({"op": "respond", "approved": "x.json", "max": 1})
+        self.assertEqual(proc.returncode, 1)
+        self.assertIn("confirm", proc.stdout)
+
+
+if __name__ == "__main__":
+    unittest.main()
