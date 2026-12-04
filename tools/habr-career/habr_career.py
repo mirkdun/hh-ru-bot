@@ -331,7 +331,7 @@ def op_respond(args):
     if not isinstance(mx, int) or not 1 <= mx <= MAX_RESPOND:
         return f"max must be an int in [1, {MAX_RESPOND}]"
 
-    out = {"op": "respond", "platform": "habr_career", "results": [], "sent": 0}
+    out = {"op": "respond", "platform": "habr_career", "results": [], "sent": 0, "created": 0}
     try:
         session = HabrSession()
     except HabrBrowserError as exc:
@@ -354,7 +354,7 @@ def op_respond(args):
         pause_after = habr_limits.get("pause_between_seconds") or [4, 8]
         consecutive_errors = 0
         for item in items:
-            if out["sent"] >= mx:
+            if out["created"] >= mx:
                 break
             vid = str(item["id"])
             already_done = vid in done
@@ -372,6 +372,8 @@ def op_respond(args):
             if result.get("responseId"):
                 row["responseId"] = result["responseId"]
             out["results"].append(row)
+            if result.get("status") in ("ok", "letter_failed", "uncertain"):
+                out["created"] += 1
             if result.get("status") == "ok":
                 out["sent"] += 1
                 done.add(vid)
