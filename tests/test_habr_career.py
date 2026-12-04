@@ -7,7 +7,7 @@ import unittest
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, REPO_ROOT)
 
-from bot.habr_browser import extract_response_entries
+from bot.habr_browser import _is_habr_url, extract_response_entries
 from bot.habr_career import embedded_state, normalize_vacancy, parse_vacancy_detail
 from bot.platform_rules import categorize_vacancy, hard_filter, profile_fit
 
@@ -101,6 +101,12 @@ class HabrParsingTest(unittest.TestCase):
     def test_embedded_state_requires_json(self):
         with self.assertRaises(Exception):
             embedded_state("<html><body>no state</body></html>")
+
+    def test_habr_url_requires_exact_host(self):
+        self.assertTrue(_is_habr_url("https://career.habr.com/vacancies"))
+        self.assertFalse(_is_habr_url("https://evil.example/career.habr.com"))
+        self.assertFalse(_is_habr_url("https://career.habr.com.evil.example/"))
+        self.assertFalse(_is_habr_url("http://career.habr.com/vacancies"))
 
     def test_extract_response_entries_nested_vacancy(self):
         state = {

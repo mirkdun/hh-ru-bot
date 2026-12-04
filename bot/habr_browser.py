@@ -1,5 +1,6 @@
 """Операции Habr Career в авторизованной вкладке Chrome через существующую CDP-сессию."""
 import json
+from urllib.parse import urlparse
 
 CDP_URL = "http://localhost:29229"
 HABR_HOME = "https://career.habr.com/vacancies"
@@ -10,6 +11,14 @@ API_FRONTEND_V1 = "/api/frontend_v1"
 
 class HabrBrowserError(RuntimeError):
     pass
+
+
+def _is_habr_url(url):
+    try:
+        parsed = urlparse(url or "")
+    except Exception:
+        return False
+    return parsed.scheme == "https" and parsed.hostname == "career.habr.com"
 
 
 def _load_playwright():
@@ -34,7 +43,7 @@ class HabrSession:
 
     def _get_habr_page(self):
         for pg in self.context.pages:
-            if "career.habr.com" in pg.url:
+            if _is_habr_url(pg.url):
                 return pg
         page = self.context.new_page()
         page.goto(HABR_HOME, wait_until="domcontentloaded", timeout=30000)
@@ -42,7 +51,7 @@ class HabrSession:
 
     def is_logged_in(self):
         try:
-            if "career.habr.com" not in self.page.url:
+            if not _is_habr_url(self.page.url):
                 self.page.goto(HABR_HOME, wait_until="domcontentloaded", timeout=30000)
             return bool(self.page.evaluate("() => !!(window.app && window.app.isUserLoggedIn)"))
         except Exception:
@@ -51,6 +60,8 @@ class HabrSession:
     def api(self, method, path, fields=None, timeout_ms=20000):
         """Same-origin вызов frontend API внутри авторизованной вкладки Habr Career."""
         fields = fields or {}
+        if not _is_habr_url(self.page.url):
+            return {"status": None, "ok": False, "error": "not a career.habr.com tab", "data": None, "textTail": ""}
         try:
             return self.page.evaluate(
                 """async ({method, path, fields}) => {
@@ -79,6 +90,8 @@ class HabrSession:
             return {"status": None, "ok": False, "error": str(exc), "data": None, "textTail": ""}
 
     def fetch_html(self, path):
+        if not _is_habr_url(self.page.url):
+            return {"status": None, "url": "", "html": "", "error": "not a career.habr.com tab"}
         try:
             return self.page.evaluate(
                 """async (path) => {
