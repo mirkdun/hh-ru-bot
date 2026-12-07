@@ -177,6 +177,10 @@ class HunteeAdapterLogicTest(unittest.TestCase):
         self.assertIsNone(huntee_adapter._match_score_for_resume(item, "resume-2"))
         self.assertIsNone(huntee_adapter._match_score_for_resume({"match_score": 91}, "resume-1"))
 
+    def test_empty_company_stop_pattern_still_applies(self):
+        cfg = {"filter": {"stop_company_patterns": ["^$"], "stop_title_patterns": [], "stop_description_patterns": []}}
+        self.assertIn("стоп-компания", hard_filter({"name": "QA", "company": ""}, cfg))
+
 
 class AdapterGuardTest(unittest.TestCase):
     def run_adapter(self, payload):

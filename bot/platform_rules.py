@@ -12,6 +12,8 @@ def hard_filter(vacancy, cfg):
     for value in [company, *(vacancy.get("companyAliases") or [])]:
         if value and value not in company_names:
             company_names.append(value)
+    if not company_names:
+        company_names.append("")
     desc = vacancy.get("description") or ""
     for pat in flt.get("stop_title_patterns", []):
         if re.search(pat, role_text):
