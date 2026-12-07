@@ -37,6 +37,10 @@ MAX_RESPOND = 10
 MAX_COVER_LETTER_CHARS = 500
 
 
+def _is_plain_int(value):
+    return isinstance(value, int) and not isinstance(value, bool)
+
+
 def invalid(msg):
     print(json.dumps({"error": f"invalid arguments: {msg}"}, ensure_ascii=False))
     return 1
@@ -151,13 +155,13 @@ def _configured_resume_id(cfg, args):
 
 def op_collect(args):
     max_pages = args.get("max_pages")
-    if max_pages is not None and (not isinstance(max_pages, int) or not 1 <= max_pages <= 5):
+    if max_pages is not None and (not _is_plain_int(max_pages) or not 1 <= max_pages <= 5):
         return "max_pages must be an int in [1, 5]"
     page_size = args.get("page_size")
-    if page_size is not None and (not isinstance(page_size, int) or not 1 <= page_size <= 100):
+    if page_size is not None and (not _is_plain_int(page_size) or not 1 <= page_size <= 100):
         return "page_size must be an int in [1, 100]"
     detail_limit = args.get("detail_limit", 60)
-    if not isinstance(detail_limit, int) or not 1 <= detail_limit <= 150:
+    if not _is_plain_int(detail_limit) or not 1 <= detail_limit <= 150:
         return "detail_limit must be an int in [1, 150]"
     queries = args.get("queries")
     if queries is not None and (
@@ -231,7 +235,7 @@ def _candidate_entries(data, include_review=False):
 
 def op_prepare(args):
     mx = args.get("max", 5)
-    if not isinstance(mx, int) or not 1 <= mx <= MAX_RESPOND:
+    if not _is_plain_int(mx) or not 1 <= mx <= MAX_RESPOND:
         return f"max must be an int in [1, {MAX_RESPOND}]"
     source = args.get("source", os.path.relpath(CANDIDATES_PATH, REPO_ROOT))
     source_path = source if os.path.isabs(source) else os.path.join(REPO_ROOT, source)
@@ -268,10 +272,11 @@ def op_prepare(args):
             skipped.append({"id": vid, "name": item.get("name"), "reason": f"letter exceeds Huntee {MAX_COVER_LETTER_CHARS}-char limit"})
             continue
         company = item.get("company") or ""
-        if company_counts.get(company, 0) >= max_per_company:
+        company_key = " ".join(company.lower().split())
+        if company_counts.get(company_key, 0) >= max_per_company:
             skipped.append({"id": vid, "name": item.get("name"), "company": company, "reason": f"company limit {max_per_company}"})
             continue
-        company_counts[company] = company_counts.get(company, 0) + 1
+        company_counts[company_key] = company_counts.get(company_key, 0) + 1
         prepared.append(
             {
                 "platform": "huntee",
@@ -308,6 +313,9 @@ def op_prepare(args):
 
 
 def op_audit(args):
+    max_pages_arg = args.get("max_pages")
+    if max_pages_arg is not None and (not _is_plain_int(max_pages_arg) or not 1 <= max_pages_arg <= 10):
+        return "max_pages must be an int in [1, 10]"
     out = {"op": "audit", "platform": "huntee"}
     session, errout = _session_or_error(out)
     if not session:
@@ -320,8 +328,8 @@ def op_audit(args):
             return 0
         entries = []
         errors = []
-        max_pages = args.get("max_pages") if isinstance(args.get("max_pages"), int) else 5
-        for page in range(1, max(1, min(max_pages, 10)) + 1):
+        max_pages = max_pages_arg or 5
+        for page in range(1, max_pages + 1):
             result = session.api("GET", "/applications", params={"page": page, "page_size": 50})
             if not result.get("ok"):
                 errors.append({"page": page, "status": result.get("status")})
@@ -396,7 +404,7 @@ def op_respond(args):
         return error
     approved_path, items = validated
     mx = args.get("max", 5)
-    if not isinstance(mx, int) or not 1 <= mx <= MAX_RESPOND:
+    if not _is_plain_int(mx) or not 1 <= mx <= MAX_RESPOND:
         return f"max must be an int in [1, {MAX_RESPOND}]"
 
     out = {"op": "respond", "platform": "huntee", "results": [], "sent": 0, "created": 0}
@@ -495,7 +503,10 @@ def main():
             return invalid(err2)
         return 0
     if op == "audit":
-        return op_audit(args)
+        err2 = op_audit(args)
+        if err2:
+            return invalid(err2)
+        return 0
     err3 = op_respond(args)
     if err3:
         return invalid(err3)

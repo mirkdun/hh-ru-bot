@@ -93,6 +93,10 @@ class HunteeNormalizeTest(unittest.TestCase):
         self.assertTrue(entry["hasCoverLetter"])
         self.assertEqual(entry["status"], "read")
 
+        nested = normalize_application({"id": "app2", "vacancy": {"id": "vac2", "title": "QA", "company_name": "Nested"}, "status": "new"})
+        self.assertEqual(nested["company"], "Nested")
+        self.assertEqual(nested["title"], "QA")
+
 
 class FakeSession:
     def api(self, method, path, params=None, body=None):
@@ -341,6 +345,29 @@ class HunteeAdapterLogicTest(unittest.TestCase):
         self.assertIsNone(validated)
         self.assertIn("500-char limit", error)
 
+    def test_prepare_company_limit_ignores_case_and_whitespace(self):
+        candidates = {
+            "approved": [
+                {"id": f"vac{index}", "name": "QA", "company": company, "letter": "letter", "fit": {"score": 10}}
+                for index, company in enumerate(["Example", "example", " EXAMPLE  ", "Example"], 1)
+            ]
+        }
+        with tempfile.NamedTemporaryFile("w", encoding="utf-8", delete=False) as fh:
+            json.dump(candidates, fh)
+            source = fh.name
+        output = source + ".out"
+        try:
+            stdout = io.StringIO()
+            with contextlib.redirect_stdout(stdout):
+                huntee_adapter.op_prepare({"max": 4, "source": source, "output": output})
+            payload = json.loads(stdout.getvalue())
+        finally:
+            os.unlink(source)
+            if os.path.exists(output):
+                os.unlink(output)
+        self.assertEqual(payload["prepared"], 3)
+        self.assertEqual(payload["skipped"][0]["reason"], "company limit 3")
+
 
 class AdapterGuardTest(unittest.TestCase):
     def run_adapter(self, payload):
@@ -366,6 +393,12 @@ class AdapterGuardTest(unittest.TestCase):
         proc = self.run_adapter({"op": "collect", "queries": "QA"})
         self.assertEqual(proc.returncode, 1)
         self.assertIn("queries", proc.stdout)
+
+    def test_numeric_guards_reject_bools(self):
+        for payload in ({"op": "collect", "max_pages": True}, {"op": "prepare", "max": True}, {"op": "audit", "max_pages": True}):
+            proc = self.run_adapter(payload)
+            self.assertEqual(proc.returncode, 1, payload)
+            self.assertIn("invalid arguments", proc.stdout)
 
 
 if __name__ == "__main__":

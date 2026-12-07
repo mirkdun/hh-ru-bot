@@ -281,7 +281,7 @@ def normalize_application(raw):
         "applicationId": str(raw.get("id") or raw.get("application_id") or ""),
         "vacancyId": str(vacancy_id),
         "title": raw.get("vacancy_title") or vacancy.get("job_title") or vacancy.get("title"),
-        "company": raw.get("company_name") or _company_name(vacancy),
+        "company": raw.get("company_name") or vacancy.get("company_name") or _company_name(vacancy),
         "status": raw.get("status"),
         "chatId": str(raw.get("chat_id") or ""),
         "createdAt": raw.get("created_at"),
