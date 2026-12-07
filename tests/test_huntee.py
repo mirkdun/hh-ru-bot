@@ -10,6 +10,7 @@ sys.path.insert(0, REPO_ROOT)
 
 from bot.huntee import collect_vacancies, normalize_application, normalize_vacancy
 from bot.huntee_browser import _is_huntee_url
+from bot.platform_rules import hard_filter
 
 _adapter_spec = importlib.util.spec_from_file_location("huntee_adapter", os.path.join(REPO_ROOT, "tools", "huntee", "huntee.py"))
 huntee_adapter = importlib.util.module_from_spec(_adapter_spec)
@@ -49,6 +50,19 @@ class HunteeNormalizeTest(unittest.TestCase):
         self.assertEqual(item["keySkills"], ["Java", "PostgreSQL"])
         self.assertIn("REST Assured", item["description"])
         self.assertEqual(item["matchScore"], 91)
+
+    def test_company_aliases_exact_stop_and_stable_display(self):
+        raw = self.raw()
+        raw["company"] = {"trade_mark": "RT-soft", "name": "Ростелеком"}
+        item = normalize_vacancy(raw)
+        self.assertEqual(item["company"], "RT-soft")
+        self.assertEqual(item["companyAliases"], ["RT-soft", "Ростелеком"])
+        cfg = {"filter": {"stop_company_patterns": ["(?i)^Ростелеком$"], "stop_title_patterns": [], "stop_description_patterns": []}}
+        self.assertIn("стоп-компания", hard_filter(item, cfg))
+
+        raw_without_legal = self.raw()
+        raw_without_legal["company"] = {"trade_mark": "RT-soft"}
+        self.assertEqual(normalize_vacancy(raw_without_legal)["company"], item["company"])
 
     def test_huntee_url_requires_exact_host(self):
         self.assertTrue(_is_huntee_url("https://huntee.ru/home"))

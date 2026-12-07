@@ -34,19 +34,24 @@ def _tag_names(items):
     return names
 
 
-def _company_name(raw):
+def _company_aliases(raw):
     company = raw.get("company") or {}
     if not isinstance(company, dict):
-        return str(company or "")
-    trade_mark = (company.get("trade_mark") or "").strip()
-    legal_name = (company.get("name") or "").strip()
-    if trade_mark and legal_name and trade_mark.lower() != legal_name.lower():
-        # Стоп-компании проверяются по отображаемой строке, поэтому юридическое имя нельзя терять.
-        return f"{trade_mark} ({legal_name})"
-    name = trade_mark or legal_name
-    if not name and company.get("employer_type") == "private_recruiter":
-        return "Частный рекрутер"
-    return name
+        value = str(company or "").strip()
+        return [value] if value else []
+    names = []
+    for value in (company.get("trade_mark"), company.get("name")):
+        value = (value or "").strip()
+        if value and value.lower() not in {name.lower() for name in names}:
+            names.append(value)
+    if not names and company.get("employer_type") == "private_recruiter":
+        names.append("Частный рекрутер")
+    return names
+
+
+def _company_name(raw):
+    names = _company_aliases(raw)
+    return names[0] if names else ""
 
 
 def normalize_vacancy(raw, detail=None, query=None):
@@ -73,6 +78,7 @@ def normalize_vacancy(raw, detail=None, query=None):
         "id": vacancy_id,
         "name": source.get("job_title") or source.get("title"),
         "company": _company_name(source),
+        "companyAliases": _company_aliases(source),
         "companyId": str((source.get("company") or {}).get("id") or "") if isinstance(source.get("company"), dict) else "",
         "url": BASE_URL + href,
         "description": description,
