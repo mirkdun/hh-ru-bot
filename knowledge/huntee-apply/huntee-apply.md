@@ -64,7 +64,7 @@ Requires a logged-in Huntee candidate account in the VM browser. The collector:
 5. Applies shared rules from `bot/platform_rules.py`: hard stop-filters, deterministic profile-fit scoring, and letter selection.
 6. Writes full output to `out/huntee/candidates.json`.
 
-Optional arguments: `max_pages` 1–5, `queries` string array, `resume_id`. If `resume_id` is passed or configured, the collector uses the personalized endpoint.
+Optional arguments: `max_pages` 1–5, `page_size` 1–100, `detail_limit` 1–150, `queries` string array, `resume_id`. If `resume_id` is passed or configured, the collector uses the personalized endpoint. Detailed reads are prioritized by lightweight profile fit, deprioritize already-applied ids from local/audit dedupe, and use small configured pauses to avoid a burst of API requests.
 
 ### `prepare` — create an approved batch, no applications
 
@@ -72,7 +72,7 @@ Optional arguments: `max_pages` 1–5, `queries` string array, `resume_id`. If `
 TOOL_ARGS='{"op":"prepare","max":5}' python3 tools/huntee/huntee.py
 ```
 
-Removes ids already present in `responded_ids.json` or the latest audit artifact. Every prepared entry has `id`, `name`, `company`, `url`, `letter`, `fit`, and optional `match_score`. Default output: `out/huntee/approved_huntee.json`.
+Removes ids already present in `responded_ids.json` or the latest audit artifact. Every prepared entry has `id`, `name`, `company`, `url`, `letter`, `fit`, and optional `match_score`; the score is rounded the same way as the production frontend before it is sent back. Huntee's application form limits cover letters to 500 characters, so longer letters are skipped rather than silently truncated. Default output: `out/huntee/approved_huntee.json`.
 
 ### `audit` — read authenticated application history
 
@@ -107,9 +107,10 @@ Statuses:
 - `already` — local/audit dedupe or platform says the application exists;
 - `questions_required` — video/screening requirement detected;
 - `resume_required` — no candidate resume selected/found;
-- `not_applicable` — platform rejects the vacancy as not applicable;
+- `no_form` — the vacancy is missing, external-only, or not accepting applications;
 - `captcha_required` — stop and hand over to the user;
 - `auth_required` — user must log in;
+- `rate_limited` — HTTP 429/platform throttling, stop and cool down;
 - `error` — other API failure.
 
 The adapter stops after three consecutive errors/blocks. It does not solve CAPTCHA, rotate browsers, or retry around anti-bot behavior.

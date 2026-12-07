@@ -3,13 +3,16 @@ import json
 import os
 import subprocess
 import sys
+import tempfile
 import unittest
+
+import yaml
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, REPO_ROOT)
 
-from bot.huntee import collect_vacancies, normalize_application, normalize_vacancy
-from bot.huntee_browser import _is_huntee_url
+from bot.huntee import collect_vacancies, detail_priority, normalize_application, normalize_vacancy
+from bot.huntee_browser import _is_huntee_url, respond_vacancy
 from bot.platform_rules import hard_filter
 
 _adapter_spec = importlib.util.spec_from_file_location("huntee_adapter", os.path.join(REPO_ROOT, "tools", "huntee", "huntee.py"))
@@ -37,7 +40,7 @@ class HunteeNormalizeTest(unittest.TestCase):
             "conditions": "Удалённая работа",
             "tags": ["Java", "PostgreSQL"],
             "company": {"id": "c1", "name": "Example", "trade_mark": "Example"},
-            "match_score": 91,
+            "match_score": 91.5,
         }
 
     def test_normalize_vacancy(self):
@@ -49,7 +52,7 @@ class HunteeNormalizeTest(unittest.TestCase):
         self.assertEqual(item["compensation"]["from"], 220000)
         self.assertEqual(item["keySkills"], ["Java", "PostgreSQL"])
         self.assertIn("REST Assured", item["description"])
-        self.assertEqual(item["matchScore"], 91)
+        self.assertEqual(item["matchScore"], 92)
 
     def test_company_aliases_exact_stop_and_stable_display(self):
         raw = self.raw()
@@ -169,6 +172,40 @@ class HunteeCollectTest(unittest.TestCase):
         collect_vacancies(session, cfg)
         self.assertEqual(session.seen_params[0]["page_size"], 7)
 
+    def test_detail_priority_deprioritizes_applied_vacancies(self):
+        raw = {"id": "vac1", "job_title": "QA Automation Java", "work_format": ["remote"], "description": "Java API"}
+        normal = detail_priority(raw, "QA", self.cfg())
+        applied = detail_priority(raw, "QA", self.cfg(), applied_ids={"vac1"})
+        self.assertGreater(normal[0], applied[0])
+        self.assertEqual(applied[0], -1000)
+
+    def test_detail_limit_prefers_stronger_vacancy(self):
+        class TwoVacancies:
+            def api(self, method, path, params=None, body=None):
+                if path == "/vacancies/candidates/list":
+                    return {
+                        "status": 200,
+                        "ok": True,
+                        "data": {
+                            "total": 2,
+                            "items": [
+                                {"id": "weak", "job_title": "Junior QA", "work_format": ["remote"], "company": {"name": "Weak"}},
+                                {"id": "strong", "job_title": "QA Automation Java", "work_format": ["remote"], "company": {"name": "Strong"}, "tags": ["Java"]},
+                            ],
+                        },
+                    }
+                if path.startswith("/vacancies/candidates/"):
+                    return {"status": 200, "ok": True, "data": {"description": "Java API testing", "requirements": "Java PostgreSQL"}}
+                return {"status": 404, "ok": False, "data": None}
+
+        cfg = self.cfg()
+        cfg["platforms"]["huntee"]["search"]["detail_pause_seconds"] = 0
+        cfg["platforms"]["huntee"]["search"]["search_pause_seconds"] = 0
+        result = collect_vacancies(TwoVacancies(), cfg, detail_limit=1)
+        self.assertEqual(result["unique_vacancies"], 2)
+        self.assertEqual(len(result["approved"]), 1)
+        self.assertEqual(result["approved"][0]["id"], "strong")
+
 
 class HunteeAdapterLogicTest(unittest.TestCase):
     def test_match_score_is_used_only_for_same_resume(self):
@@ -180,6 +217,50 @@ class HunteeAdapterLogicTest(unittest.TestCase):
     def test_empty_company_stop_pattern_still_applies(self):
         cfg = {"filter": {"stop_company_patterns": ["^$"], "stop_title_patterns": [], "stop_description_patterns": []}}
         self.assertIn("стоп-компания", hard_filter({"name": "QA", "company": ""}, cfg))
+
+    def test_respond_maps_status_409_to_already_without_error_code(self):
+        class AlreadySession:
+            def api(self, method, path, params=None, body=None):
+                return {"status": 409, "ok": False, "data": None, "textTail": "conflict"}
+
+        result = respond_vacancy(AlreadySession(), "vac1", "letter", "resume1")
+        self.assertEqual(result["status"], "already")
+
+    def test_respond_maps_429_to_rate_limited(self):
+        class RateLimitedSession:
+            def api(self, method, path, params=None, body=None):
+                return {"status": 429, "ok": False, "data": {"code": "TOO_MANY_REQUESTS"}, "textTail": "rate limited"}
+
+        result = respond_vacancy(RateLimitedSession(), "vac1", "letter", "resume1")
+        self.assertEqual(result["status"], "rate_limited")
+
+    def test_respond_rounds_fractional_match_score_like_frontend(self):
+        class CaptureSession:
+            def api(self, method, path, params=None, body=None):
+                self.body = body
+                return {"status": 200, "ok": True, "data": {"id": "app1"}, "textTail": ""}
+
+        session = CaptureSession()
+        respond_vacancy(session, "vac1", "letter", "resume1", match_score=91.5)
+        self.assertEqual(session.body["match_score"], 92)
+        self.assertIsInstance(session.body["match_score"], int)
+
+    def test_configured_letters_fit_huntee_limit(self):
+        with open(os.path.join(REPO_ROOT, "config.yaml"), encoding="utf-8") as fh:
+            cfg = yaml.safe_load(fh)
+        for letter in cfg["letters"]:
+            self.assertLessEqual(len(letter["text"]), huntee_adapter.MAX_COVER_LETTER_CHARS, letter["id"])
+
+    def test_validate_approved_rejects_overlong_huntee_letter(self):
+        with tempfile.NamedTemporaryFile("w", encoding="utf-8", delete=False) as fh:
+            json.dump([{"id": "vac1", "letter": "x" * 501}], fh)
+            path = fh.name
+        try:
+            validated, error = huntee_adapter._validate_approved(path)
+        finally:
+            os.unlink(path)
+        self.assertIsNone(validated)
+        self.assertIn("500-char limit", error)
 
 
 class AdapterGuardTest(unittest.TestCase):
@@ -201,6 +282,11 @@ class AdapterGuardTest(unittest.TestCase):
         proc = self.run_adapter({"op": "respond", "approved": "x.json", "max": 1})
         self.assertEqual(proc.returncode, 1)
         self.assertIn("confirm", proc.stdout)
+
+    def test_collect_rejects_string_queries(self):
+        proc = self.run_adapter({"op": "collect", "queries": "QA"})
+        self.assertEqual(proc.returncode, 1)
+        self.assertIn("queries", proc.stdout)
 
 
 if __name__ == "__main__":

@@ -1,5 +1,6 @@
 """Операции Huntee в авторизованной вкладке Chrome через существующую CDP-сессию."""
 import json
+import math
 from urllib.parse import urlencode, urlparse
 
 CDP_URL = "http://localhost:29229"
@@ -103,13 +104,11 @@ class HunteeSession:
         url = API_BASE + path + query
         try:
             result = self.page.evaluate(
-                """async ({method, url, body}) => {
+                """async ({method, url, body, timeoutMs}) => {
                     const token = localStorage.getItem('accessToken') || '';
-                    const init = {
-                      method,
-                      credentials: 'include',
-                      headers: {'Accept': 'application/json', 'Authorization': token ? `Bearer ${token}` : ''}
-                    };
+                    const headers = {'Accept': 'application/json'};
+                    if (token) headers['Authorization'] = `Bearer ${token}`;
+                    const init = {method, credentials: 'include', headers, signal: AbortSignal.timeout(timeoutMs)};
                     if (!['GET', 'HEAD'].includes(method.toUpperCase())) {
                       init.headers['Content-Type'] = 'application/json';
                       init.body = JSON.stringify(body || {});
@@ -120,7 +119,7 @@ class HunteeSession:
                     try { data = text ? JSON.parse(text) : null; } catch (_) {}
                     return {status: response.status, ok: response.ok, url: response.url, data, textTail: text.slice(-1200)};
                 }""",
-                {"method": method.upper(), "url": url, "body": body},
+                {"method": method.upper(), "url": url, "body": body, "timeoutMs": timeout_ms},
             )
             if result.get("status") == 401 and _retry and self.refresh():
                 return self.api(method, path, params=params, body=body, timeout_ms=timeout_ms, _retry=False)
@@ -197,6 +196,11 @@ def respond_vacancy(session, vacancy_id, letter, resume_id, match_score=None):
     video_response_key, match_score и необязательное cover_letter.
     """
     vacancy_id = str(vacancy_id)
+    if isinstance(match_score, bool) or not isinstance(match_score, (int, float)) or not math.isfinite(match_score):
+        match_score = None
+    else:
+        # Frontend отправляет округлённый целый match_percent, а не исходное дробное значение.
+        match_score = math.floor(match_score + 0.5)
     payload = {
         "vacancy_id": vacancy_id,
         "resume_id": str(resume_id),
@@ -209,16 +213,16 @@ def respond_vacancy(session, vacancy_id, letter, resume_id, match_score=None):
     status = result.get("status")
     code = _error_code(result)
     text = _error_text(result)
-    if status in (401, 403) or code in {"UNAUTHORIZED", "AUTH_UNAUTHORIZED", "AUTH_INVALID_TOKEN", "INVALID_TOKEN", "EXPIRED_TOKEN"}:
+    if status in (401, 403) or code in {"UNAUTHORIZED", "UNAUTHENTICATED", "AUTH_UNAUTHORIZED", "AUTH_INVALID_TOKEN", "INVALID_TOKEN", "EXPIRED_TOKEN"}:
         return {"status": "auth_required", "detail": f"HTTP {status} {code}".strip()}
-    if status == 404 or code == "VACANCY_NOT_FOUND":
-        return {"status": "no_form", "detail": "vacancy endpoint not found"}
-    if code in {"ALREADY_APPLIED", "APPLICATION_ALREADY_EXISTS"} or "already" in text or "уже" in text:
+    if status == 404 or code in {"VACANCY_NOT_FOUND", "VACANCY_NOT_APPLICABLE", "VACANCY_NOT_ACCEPTING_APPLICATIONS"}:
+        return {"status": "no_form", "detail": "vacancy endpoint not found or not accepting applications"}
+    if status == 409 or code in {"ALREADY_APPLIED", "APPLICATION_ALREADY_EXISTS", "ALREADY_EXISTS"} or "already" in text or "уже" in text:
         return {"status": "already", "detail": "application already exists"}
+    if status == 429 or code == "TOO_MANY_REQUESTS":
+        return {"status": "rate_limited", "detail": f"HTTP {status}: platform rate limit"}
     if code.startswith("VIDEO_"):
         return {"status": "questions_required", "detail": f"video response required: {code}"}
-    if code == "VACANCY_NOT_APPLICABLE":
-        return {"status": "not_applicable", "detail": code}
     if code == "RESUME_NOT_FOUND":
         return {"status": "resume_required", "detail": code}
     if "captcha" in text or "recaptcha" in text:
