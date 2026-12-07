@@ -227,6 +227,10 @@ def respond_vacancy(session, vacancy_id, letter, resume_id, match_score=None):
         return {"status": "resume_required", "detail": code}
     if "captcha" in text or "recaptcha" in text:
         return {"status": "captcha_required", "detail": "captcha required by platform"}
+    if status is None:
+        detail = str(result.get("error") or "")[:240]
+        if any(marker in detail.lower() for marker in ("timeout", "abort", "network", "failed to fetch")):
+            return {"status": "uncertain", "detail": f"request result unknown: {detail}"}
     if not result.get("ok"):
         detail = code or (result.get("textTail") or result.get("error") or "")[:240]
         return {"status": "error", "detail": f"HTTP {status}: {detail}"}
