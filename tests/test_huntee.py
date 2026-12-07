@@ -209,7 +209,7 @@ class HunteeCollectTest(unittest.TestCase):
         self.assertEqual(len(result["approved"]), 1)
         self.assertEqual(result["approved"][0]["id"], "strong")
 
-    def test_inline_details_do_not_consume_detail_request_budget(self):
+    def test_detail_budget_skips_only_uncached_vacancies(self):
         class InlinePlusRemoteDetail:
             def api(self, method, path, params=None, body=None):
                 if path == "/vacancies/candidates/list":
@@ -217,18 +217,18 @@ class HunteeCollectTest(unittest.TestCase):
                         "status": 200,
                         "ok": True,
                         "data": {
-                            "total": 2,
+                            "total": 3,
                             "items": [
+                                {"id": "remote-detail", "job_title": "Senior QA Automation Java", "work_format": ["remote"], "company": {"name": "Remote"}, "tags": ["Java"]},
+                                {"id": "uncached-after-limit", "job_title": "Senior QA Automation Java", "work_format": ["remote"], "company": {"name": "Uncached"}, "tags": ["Java"]},
                                 {
                                     "id": "inline",
-                                    "job_title": "QA Automation Java",
+                                    "job_title": "QA Engineer",
                                     "work_format": ["remote"],
-                                    "description": "Java API testing",
-                                    "requirements": "Java PostgreSQL",
+                                    "description": "Manual testing",
+                                    "requirements": "Test documentation",
                                     "company": {"name": "Inline"},
-                                    "tags": ["Java"],
                                 },
-                                {"id": "remote-detail", "job_title": "QA Automation Java", "work_format": ["remote"], "company": {"name": "Remote"}, "tags": ["Java"]},
                             ],
                         },
                     }
@@ -240,7 +240,10 @@ class HunteeCollectTest(unittest.TestCase):
         cfg["platforms"]["huntee"]["search"]["detail_pause_seconds"] = 0
         cfg["platforms"]["huntee"]["search"]["search_pause_seconds"] = 0
         result = collect_vacancies(InlinePlusRemoteDetail(), cfg, detail_limit=1)
-        self.assertEqual({item["id"] for item in result["approved"]}, {"inline", "remote-detail"})
+        self.assertEqual([item["id"] for item in result["approved"]], ["remote-detail"])
+        self.assertEqual([item["id"] for item in result["review"]], ["inline"])
+        all_ids = {item["id"] for bucket in ("approved", "review", "skipped") for item in result[bucket]}
+        self.assertNotIn("uncached-after-limit", all_ids)
 
 
 class HunteeAdapterLogicTest(unittest.TestCase):
