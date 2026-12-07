@@ -3,6 +3,8 @@
 Модуль не обходит авторизацию и не отправляет отклики. Он только читает данные,
 которые текущий frontend Huntee получает через `/api/v1`.
 """
+import math
+import time
 from datetime import datetime
 
 from bot.platform_rules import categorize_vacancy
@@ -54,6 +56,13 @@ def _company_name(raw):
     return names[0] if names else ""
 
 
+def _match_percent(value):
+    """Округляет match_score так же, как production frontend перед созданием отклика."""
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
+        return None
+    return math.floor(value + 0.5)
+
+
 def normalize_vacancy(raw, detail=None, query=None):
     """Приводит сырую карточку Huntee к общему формату profile_fit."""
     detail = detail or {}
@@ -98,7 +107,7 @@ def normalize_vacancy(raw, detail=None, query=None):
         "divisions": [],
         "publicationTimeIso": source.get("published_at") or source.get("modified_at") or source.get("created_at"),
         "externalLink": source.get("external_source_link"),
-        "matchScore": source.get("match_score"),
+        "matchScore": _match_percent(source.get("match_score")),
         "matchTags": source.get("match_tags") or [],
         "query": query,
     }
@@ -127,18 +136,51 @@ def vacancy_detail(session, vacancy_id, resume_id=None):
     raise HunteeError(f"detail HTTP {result.get('status')}")
 
 
-def collect_vacancies(session, cfg, max_pages=None, queries=None, page_size=None, resume_id=None, use_personal=True):
+def detail_priority(raw, query, cfg, remote=True, applied_ids=None):
+    """Лёгкий приоритет карточки для детального чтения без дополнительных запросов."""
+    normalized = normalize_vacancy(raw, query=query)
+    if applied_ids and normalized.get("id") in {str(x) for x in applied_ids}:
+        return (-1000, normalized.get("publicationTimeIso") or "")
+    bucket, enriched = categorize_vacancy(normalized, cfg)
+    if remote and normalized.get("remoteWork") is False:
+        return (-500, normalized.get("publicationTimeIso") or "")
+    score = (enriched.get("fit") or {}).get("score", 0)
+    if bucket == "approved":
+        bucket_weight = 100
+    elif bucket == "review":
+        bucket_weight = 0
+    else:
+        bucket_weight = -100
+    return (bucket_weight + score, normalized.get("publicationTimeIso") or "")
+
+
+def collect_vacancies(
+    session,
+    cfg,
+    max_pages=None,
+    queries=None,
+    page_size=None,
+    resume_id=None,
+    use_personal=True,
+    detail_limit=None,
+    applied_ids=None,
+    detail_pause=None,
+    search_pause=None,
+):
     huntee_cfg = ((cfg.get("platforms") or {}).get("huntee") or {})
     search_cfg = huntee_cfg.get("search") or {}
     queries = queries or search_cfg.get("queries") or cfg.get("search", {}).get("queries") or []
     max_pages = int(max_pages or search_cfg.get("max_pages_per_query", 2))
     page_size = int(page_size or search_cfg.get("page_size", 20))
+    detail_pause = detail_pause if detail_pause is not None else search_cfg.get("detail_pause_seconds", 0.2)
+    search_pause = search_pause if search_pause is not None else search_cfg.get("search_pause_seconds", 0.15)
     remote_only = bool(search_cfg.get("remote", True))
     work_formats = search_cfg.get("work_formats") or (["remote"] if remote_only else None)
     grades = search_cfg.get("grades")
     seen = {}
     search_errors = []
     auth_error = None
+    search_requests = 0
 
     for query in queries:
         for page in range(1, max_pages + 1):
@@ -155,6 +197,9 @@ def collect_vacancies(session, cfg, max_pages=None, queries=None, page_size=None
                 path = "/vacancies/candidates/personal"
             else:
                 path = "/vacancies/candidates/list"
+            if search_requests:
+                time.sleep(float(search_pause))
+            search_requests += 1
             result = session.api("GET", path, params=params)
             if result.get("status") in (401, 403):
                 auth_error = f"auth_required: HTTP {result.get('status')}"
@@ -176,12 +221,20 @@ def collect_vacancies(session, cfg, max_pages=None, queries=None, page_size=None
 
     approved, review, skipped, detail_errors = [], [], [], []
     details_available = 0
-    for vid, entry in seen.items():
+    detail_items = list(seen.items())
+    detail_items.sort(key=lambda entry: detail_priority(entry[1]["raw"], entry[1]["query"], cfg, remote=remote_only, applied_ids=applied_ids), reverse=True)
+    if detail_limit is not None:
+        detail_items = detail_items[: int(detail_limit)]
+    detail_requests = 0
+    for vid, entry in detail_items:
         raw = entry["raw"]
         detail = {}
         has_inline_detail = any(raw.get(key) for key in ("description", "responsibilities", "requirements", "conditions"))
         if not has_inline_detail:
             try:
+                if detail_requests:
+                    time.sleep(float(detail_pause))
+                detail_requests += 1
                 detail = vacancy_detail(session, vid, resume_id=resume_id)
                 has_inline_detail = any(detail.get(key) for key in ("description", "responsibilities", "requirements", "conditions"))
             except Exception as exc:

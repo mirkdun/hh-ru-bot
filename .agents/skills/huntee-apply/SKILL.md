@@ -29,6 +29,7 @@ Triggers: "Ханти", "Huntee", "huntee.ru", requests to search/apply/report o
 - CAPTCHA or anti-bot friction → stop and hand over to the user. Never auto-solve, rotate, or retry-storm.
 - Video/screening requirements → skip unless the user approved exact answers/materials.
 - External application links → skip; they leave the controlled platform flow.
+- Huntee cover letters are limited to 500 characters; never silently truncate a letter to fit.
 
 ## Boundaries
 

@@ -34,6 +34,7 @@ RESPONDED_IDS_PATH = os.path.join(OUT_DIR, "responded_ids.json")
 AUDIT_PATH = os.path.join(OUT_DIR, "audit.json")
 VALID_OPS = ("status", "collect", "prepare", "audit", "respond")
 MAX_RESPOND = 10
+MAX_COVER_LETTER_CHARS = 500
 
 
 def invalid(msg):
@@ -155,6 +156,14 @@ def op_collect(args):
     page_size = args.get("page_size")
     if page_size is not None and (not isinstance(page_size, int) or not 1 <= page_size <= 100):
         return "page_size must be an int in [1, 100]"
+    detail_limit = args.get("detail_limit", 60)
+    if not isinstance(detail_limit, int) or not 1 <= detail_limit <= 150:
+        return "detail_limit must be an int in [1, 150]"
+    queries = args.get("queries")
+    if queries is not None and (
+        not isinstance(queries, list) or not queries or not all(isinstance(q, str) and q.strip() for q in queries)
+    ):
+        return "queries must be a non-empty array of strings"
     cfg = load_config()
     out = {"op": "collect", "platform": "huntee"}
     session, errout = _session_or_error(out)
@@ -167,7 +176,21 @@ def op_collect(args):
             print(json.dumps(out, ensure_ascii=False))
             return None
         resume_id = _configured_resume_id(cfg, args)
-        result = collect_vacancies(session, cfg, max_pages=max_pages, queries=args.get("queries"), page_size=page_size, resume_id=resume_id)
+        applied = responded_ids()
+        audit = read_json(AUDIT_PATH, {})
+        for entry in audit.get("entries") or []:
+            if entry.get("vacancyId"):
+                applied.add(str(entry["vacancyId"]))
+        result = collect_vacancies(
+            session,
+            cfg,
+            max_pages=max_pages,
+            queries=queries,
+            page_size=page_size,
+            resume_id=resume_id,
+            detail_limit=detail_limit,
+            applied_ids=applied,
+        )
     finally:
         session.close()
     write_json(CANDIDATES_PATH, result)
@@ -240,6 +263,9 @@ def op_prepare(args):
         letter = item.get("letter") or ""
         if not letter.strip():
             skipped.append({"id": vid, "name": item.get("name"), "reason": "missing letter"})
+            continue
+        if len(letter.strip()) > MAX_COVER_LETTER_CHARS:
+            skipped.append({"id": vid, "name": item.get("name"), "reason": f"letter exceeds Huntee {MAX_COVER_LETTER_CHARS}-char limit"})
             continue
         company = item.get("company") or ""
         if company_counts.get(company, 0) >= max_per_company:
@@ -352,6 +378,8 @@ def _validate_approved(path):
     for item in data:
         if not isinstance(item, dict) or not item.get("id") or not isinstance(item.get("letter"), str) or not item["letter"].strip():
             return None, "each approved entry needs a non-empty string 'letter' and an 'id'"
+        if len(item["letter"].strip()) > MAX_COVER_LETTER_CHARS:
+            return None, f"letters must fit the Huntee {MAX_COVER_LETTER_CHARS}-char limit"
         if not re.fullmatch(r"[A-Za-z0-9_-]+", str(item["id"])):
             return None, "approved vacancy id must contain only letters, digits, '-' or '_'"
     return (approved_path, data), None
@@ -423,12 +451,12 @@ def op_respond(args):
                 done.add(vid)
                 save_responded_ids(done)
                 consecutive_errors = 0
-            elif result.get("status") in ("questions_required", "captcha_required", "auth_required", "resume_required"):
+            elif result.get("status") in ("questions_required", "captcha_required", "auth_required", "resume_required", "rate_limited"):
                 consecutive_errors += 2
             else:
                 consecutive_errors += 1
-            if result.get("status") in ("captcha_required", "auth_required", "resume_required"):
-                out["stopped"] = f"{result.get('status')}: batch stopped; user action required in the browser/profile"
+            if result.get("status") in ("captcha_required", "auth_required", "resume_required", "rate_limited"):
+                out["stopped"] = f"{result.get('status')}: batch stopped; user action or cooldown required"
                 break
             if not already_done:
                 if isinstance(pause_after, (list, tuple)) and len(pause_after) >= 2:
