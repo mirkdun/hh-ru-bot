@@ -229,7 +229,7 @@ class HunteeAdapterLogicTest(unittest.TestCase):
     def test_respond_maps_429_to_rate_limited(self):
         class RateLimitedSession:
             def api(self, method, path, params=None, body=None):
-                return {"status": 429, "ok": False, "data": {"code": "TOO_MANY_REQUESTS"}, "textTail": "rate limited"}
+                return {"status": 429, "ok": False, "data": {"code": "TOO_MANY_REQUESTS"}, "textTail": "rate limit already exceeded"}
 
         result = respond_vacancy(RateLimitedSession(), "vac1", "letter", "resume1")
         self.assertEqual(result["status"], "rate_limited")

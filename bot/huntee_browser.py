@@ -217,10 +217,10 @@ def respond_vacancy(session, vacancy_id, letter, resume_id, match_score=None):
         return {"status": "auth_required", "detail": f"HTTP {status} {code}".strip()}
     if status == 404 or code in {"VACANCY_NOT_FOUND", "VACANCY_NOT_APPLICABLE", "VACANCY_NOT_ACCEPTING_APPLICATIONS"}:
         return {"status": "no_form", "detail": "vacancy endpoint not found or not accepting applications"}
-    if status == 409 or code in {"ALREADY_APPLIED", "APPLICATION_ALREADY_EXISTS", "ALREADY_EXISTS"} or "already" in text or "уже" in text:
-        return {"status": "already", "detail": "application already exists"}
     if status == 429 or code == "TOO_MANY_REQUESTS":
         return {"status": "rate_limited", "detail": f"HTTP {status}: platform rate limit"}
+    if status == 409 or code in {"ALREADY_APPLIED", "APPLICATION_ALREADY_EXISTS", "ALREADY_EXISTS"} or "already" in text or "уже" in text:
+        return {"status": "already", "detail": "application already exists"}
     if code.startswith("VIDEO_"):
         return {"status": "questions_required", "detail": f"video response required: {code}"}
     if code == "RESUME_NOT_FOUND":
