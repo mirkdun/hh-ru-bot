@@ -38,7 +38,12 @@ def _company_name(raw):
     company = raw.get("company") or {}
     if not isinstance(company, dict):
         return str(company or "")
-    name = (company.get("trade_mark") or "").strip() or (company.get("name") or "").strip()
+    trade_mark = (company.get("trade_mark") or "").strip()
+    legal_name = (company.get("name") or "").strip()
+    if trade_mark and legal_name and trade_mark.lower() != legal_name.lower():
+        # Стоп-компании проверяются по отображаемой строке, поэтому юридическое имя нельзя терять.
+        return f"{trade_mark} ({legal_name})"
+    name = trade_mark or legal_name
     if not name and company.get("employer_type") == "private_recruiter":
         return "Частный рекрутер"
     return name
