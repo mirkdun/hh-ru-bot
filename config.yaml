@@ -39,6 +39,22 @@ platforms:
     limits:
       max_responses: 5       # новая платформа: консервативный стартовый лимит
       pause_between_seconds: [12, 18]
+  huntee:
+    # resume_id можно зафиксировать после создания резюме; без него адаптер берёт последнее/первое резюме
+    search:
+      remote: true
+      max_pages_per_query: 2
+      page_size: 20
+      work_formats: ["remote"]
+      include_without_salary: true
+      queries:
+        - "QA Java"
+        - "QA Automation"
+        - "тестировщик Java"
+        - "инженер по тестированию API"
+    limits:
+      max_responses: 5       # новая платформа: консервативный стартовый лимит
+      pause_between_seconds: [4, 8]
 
 filter:
   salary_min: null          # ЗП в резюме не указана — порог не ставим
