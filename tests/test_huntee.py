@@ -122,6 +122,19 @@ class HunteeCollectTest(unittest.TestCase):
         self.assertEqual(len(result["approved"]), 0)
         self.assertEqual(len(result["skipped"]), 1)
 
+    def test_collect_checks_legal_company_name_behind_trademark(self):
+        class StopCompany(FakeSession):
+            def api(self, method, path, params=None, body=None):
+                result = super().api(method, path, params=params, body=body)
+                if path == "/vacancies/candidates/list":
+                    result["data"]["items"][0]["company"] = {"trade_mark": "RT-soft", "name": "Ростелеком"}
+                return result
+
+        result = collect_vacancies(StopCompany(), self.cfg())
+        self.assertEqual(len(result["approved"]), 0)
+        self.assertEqual(len(result["skipped"]), 1)
+        self.assertIn("стоп-компания", result["skipped"][0]["reason"])
+
 
 class AdapterGuardTest(unittest.TestCase):
     def run_adapter(self, payload):
