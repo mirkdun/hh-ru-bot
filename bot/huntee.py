@@ -230,7 +230,7 @@ def collect_vacancies(
         has_inline_detail = any(raw.get(key) for key in ("description", "responsibilities", "requirements", "conditions"))
         if not has_inline_detail:
             if detail_limit is not None and detail_requests >= int(detail_limit):
-                break
+                continue
             try:
                 if detail_requests:
                     time.sleep(float(detail_pause))
