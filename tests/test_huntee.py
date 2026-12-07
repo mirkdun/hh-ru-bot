@@ -1,3 +1,4 @@
+import importlib.util
 import json
 import os
 import subprocess
@@ -9,6 +10,10 @@ sys.path.insert(0, REPO_ROOT)
 
 from bot.huntee import collect_vacancies, normalize_application, normalize_vacancy
 from bot.huntee_browser import _is_huntee_url
+
+_adapter_spec = importlib.util.spec_from_file_location("huntee_adapter", os.path.join(REPO_ROOT, "tools", "huntee", "huntee.py"))
+huntee_adapter = importlib.util.module_from_spec(_adapter_spec)
+_adapter_spec.loader.exec_module(huntee_adapter)
 
 
 class HunteeNormalizeTest(unittest.TestCase):
@@ -134,6 +139,14 @@ class HunteeCollectTest(unittest.TestCase):
         self.assertEqual(len(result["approved"]), 0)
         self.assertEqual(len(result["skipped"]), 1)
         self.assertIn("стоп-компания", result["skipped"][0]["reason"])
+
+
+class HunteeAdapterLogicTest(unittest.TestCase):
+    def test_match_score_is_used_only_for_same_resume(self):
+        item = {"resume_id": "resume-1", "match_score": 91}
+        self.assertEqual(huntee_adapter._match_score_for_resume(item, "resume-1"), 91)
+        self.assertIsNone(huntee_adapter._match_score_for_resume(item, "resume-2"))
+        self.assertIsNone(huntee_adapter._match_score_for_resume({"match_score": 91}, "resume-1"))
 
 
 class AdapterGuardTest(unittest.TestCase):

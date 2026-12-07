@@ -253,6 +253,7 @@ def op_prepare(args):
                 "letter": letter,
                 "fit": item.get("fit"),
                 "match_score": item.get("matchScore"),
+                "resume_id": data.get("resume_id"),
             }
         )
         if len(prepared) >= mx:
@@ -327,6 +328,14 @@ def op_audit(args):
         session.close()
 
 
+def _match_score_for_resume(item, resume_id):
+    """Возвращает match_score только если он рассчитан для того же резюме."""
+    prepared_resume_id = item.get("resume_id")
+    if prepared_resume_id and str(prepared_resume_id) == str(resume_id):
+        return item.get("match_score")
+    return None
+
+
 def _validate_approved(path):
     approved_path = path if os.path.isabs(path) else os.path.join(REPO_ROOT, path)
     if not os.path.isfile(approved_path):
@@ -388,7 +397,8 @@ def op_respond(args):
             if already_done:
                 result = {"status": "already", "detail": "local/audit dedupe"}
             else:
-                result = respond_vacancy(session, vid, item["letter"], resume_id, match_score=item.get("match_score"))
+                match_score = _match_score_for_resume(item, resume_id)
+                result = respond_vacancy(session, vid, item["letter"], resume_id, match_score=match_score)
             row = {
                 "vacancyId": vid,
                 "title": item.get("name"),
