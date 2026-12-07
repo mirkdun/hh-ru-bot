@@ -111,6 +111,7 @@ Statuses:
 - `captcha_required` — stop and hand over to the user;
 - `auth_required` — user must log in;
 - `rate_limited` — HTTP 429/platform throttling, stop and cool down;
+- `uncertain` — timeout/network failure after the request may have reached Huntee; counted against the confirmed batch limit and reconciled by audit;
 - `error` — other API failure.
 
 The adapter stops after three consecutive errors/blocks. It does not solve CAPTCHA, rotate browsers, or retry around anti-bot behavior.
