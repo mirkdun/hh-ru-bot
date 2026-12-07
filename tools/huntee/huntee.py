@@ -152,6 +152,9 @@ def op_collect(args):
     max_pages = args.get("max_pages")
     if max_pages is not None and (not isinstance(max_pages, int) or not 1 <= max_pages <= 5):
         return "max_pages must be an int in [1, 5]"
+    page_size = args.get("page_size")
+    if page_size is not None and (not isinstance(page_size, int) or not 1 <= page_size <= 100):
+        return "page_size must be an int in [1, 100]"
     cfg = load_config()
     out = {"op": "collect", "platform": "huntee"}
     session, errout = _session_or_error(out)
@@ -164,7 +167,7 @@ def op_collect(args):
             print(json.dumps(out, ensure_ascii=False))
             return None
         resume_id = _configured_resume_id(cfg, args)
-        result = collect_vacancies(session, cfg, max_pages=max_pages, queries=args.get("queries"), resume_id=resume_id)
+        result = collect_vacancies(session, cfg, max_pages=max_pages, queries=args.get("queries"), page_size=page_size, resume_id=resume_id)
     finally:
         session.close()
     write_json(CANDIDATES_PATH, result)

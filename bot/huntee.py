@@ -121,7 +121,7 @@ def vacancy_detail(session, vacancy_id, resume_id=None):
     raise HunteeError(f"detail HTTP {result.get('status')}")
 
 
-def collect_vacancies(session, cfg, max_pages=None, queries=None, page_size=20, resume_id=None, use_personal=True):
+def collect_vacancies(session, cfg, max_pages=None, queries=None, page_size=None, resume_id=None, use_personal=True):
     huntee_cfg = ((cfg.get("platforms") or {}).get("huntee") or {})
     search_cfg = huntee_cfg.get("search") or {}
     queries = queries or search_cfg.get("queries") or cfg.get("search", {}).get("queries") or []

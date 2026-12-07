@@ -140,6 +140,21 @@ class HunteeCollectTest(unittest.TestCase):
         self.assertEqual(len(result["skipped"]), 1)
         self.assertIn("стоп-компания", result["skipped"][0]["reason"])
 
+    def test_collect_uses_configured_page_size(self):
+        class RecordingSession(FakeSession):
+            def __init__(self):
+                self.seen_params = []
+
+            def api(self, method, path, params=None, body=None):
+                self.seen_params.append(dict(params or {}))
+                return super().api(method, path, params=params, body=body)
+
+        cfg = self.cfg()
+        cfg["platforms"]["huntee"]["search"]["page_size"] = 7
+        session = RecordingSession()
+        collect_vacancies(session, cfg)
+        self.assertEqual(session.seen_params[0]["page_size"], 7)
+
 
 class HunteeAdapterLogicTest(unittest.TestCase):
     def test_match_score_is_used_only_for_same_resume(self):
