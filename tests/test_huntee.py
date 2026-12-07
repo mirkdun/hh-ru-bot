@@ -206,6 +206,39 @@ class HunteeCollectTest(unittest.TestCase):
         self.assertEqual(len(result["approved"]), 1)
         self.assertEqual(result["approved"][0]["id"], "strong")
 
+    def test_inline_details_do_not_consume_detail_request_budget(self):
+        class InlinePlusRemoteDetail:
+            def api(self, method, path, params=None, body=None):
+                if path == "/vacancies/candidates/list":
+                    return {
+                        "status": 200,
+                        "ok": True,
+                        "data": {
+                            "total": 2,
+                            "items": [
+                                {
+                                    "id": "inline",
+                                    "job_title": "QA Automation Java",
+                                    "work_format": ["remote"],
+                                    "description": "Java API testing",
+                                    "requirements": "Java PostgreSQL",
+                                    "company": {"name": "Inline"},
+                                    "tags": ["Java"],
+                                },
+                                {"id": "remote-detail", "job_title": "QA Automation Java", "work_format": ["remote"], "company": {"name": "Remote"}, "tags": ["Java"]},
+                            ],
+                        },
+                    }
+                if path.startswith("/vacancies/candidates/"):
+                    return {"status": 200, "ok": True, "data": {"description": "Java API testing", "requirements": "Java PostgreSQL"}}
+                return {"status": 404, "ok": False, "data": None}
+
+        cfg = self.cfg()
+        cfg["platforms"]["huntee"]["search"]["detail_pause_seconds"] = 0
+        cfg["platforms"]["huntee"]["search"]["search_pause_seconds"] = 0
+        result = collect_vacancies(InlinePlusRemoteDetail(), cfg, detail_limit=1)
+        self.assertEqual({item["id"] for item in result["approved"]}, {"inline", "remote-detail"})
+
 
 class HunteeAdapterLogicTest(unittest.TestCase):
     def test_match_score_is_used_only_for_same_resume(self):

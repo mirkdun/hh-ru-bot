@@ -223,14 +223,14 @@ def collect_vacancies(
     details_available = 0
     detail_items = list(seen.items())
     detail_items.sort(key=lambda entry: detail_priority(entry[1]["raw"], entry[1]["query"], cfg, remote=remote_only, applied_ids=applied_ids), reverse=True)
-    if detail_limit is not None:
-        detail_items = detail_items[: int(detail_limit)]
     detail_requests = 0
     for vid, entry in detail_items:
         raw = entry["raw"]
         detail = {}
         has_inline_detail = any(raw.get(key) for key in ("description", "responsibilities", "requirements", "conditions"))
         if not has_inline_detail:
+            if detail_limit is not None and detail_requests >= int(detail_limit):
+                break
             try:
                 if detail_requests:
                     time.sleep(float(detail_pause))
