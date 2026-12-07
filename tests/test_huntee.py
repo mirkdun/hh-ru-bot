@@ -1,10 +1,13 @@
+import contextlib
 import importlib.util
+import io
 import json
 import os
 import subprocess
 import sys
 import tempfile
 import unittest
+import unittest.mock
 
 import yaml
 
@@ -277,6 +280,46 @@ class HunteeAdapterLogicTest(unittest.TestCase):
         respond_vacancy(session, "vac1", "letter", "resume1", match_score=91.5)
         self.assertEqual(session.body["match_score"], 92)
         self.assertIsInstance(session.body["match_score"], int)
+
+    def test_respond_timeout_is_uncertain_and_counts_against_batch_limit(self):
+        class TimeoutSession:
+            def api(self, method, path, params=None, body=None):
+                return {"status": None, "ok": False, "data": None, "error": "TimeoutError: The operation was aborted", "textTail": ""}
+
+        result = respond_vacancy(TimeoutSession(), "vac1", "letter", "resume1")
+        self.assertEqual(result["status"], "uncertain")
+
+        class TimeoutBatchSession:
+            def is_logged_in(self):
+                return True
+
+            def close(self):
+                pass
+
+            def api(self, method, path, params=None, body=None):
+                if path == "/applications/last-resume":
+                    return {"status": 404, "ok": False, "data": None, "textTail": ""}
+                if path == "/profiles/candidate/resumes":
+                    return {"status": 200, "ok": True, "data": [{"id": "resume1"}], "textTail": ""}
+                return {"status": None, "ok": False, "data": None, "error": "TimeoutError: The operation was aborted", "textTail": ""}
+
+        with tempfile.NamedTemporaryFile("w", encoding="utf-8", delete=False) as fh:
+            json.dump([
+                {"id": "vac1", "letter": "letter", "name": "QA 1"},
+                {"id": "vac2", "letter": "letter", "name": "QA 2"},
+            ], fh)
+            approved_path = fh.name
+        try:
+            stdout = io.StringIO()
+            with tempfile.TemporaryDirectory() as outdir, unittest.mock.patch.object(huntee_adapter, "OUT_DIR", outdir), unittest.mock.patch.object(huntee_adapter, "HunteeSession", return_value=TimeoutBatchSession()), unittest.mock.patch.object(huntee_adapter.time, "sleep"), contextlib.redirect_stdout(stdout):
+                huntee_adapter.op_respond({"confirm": True, "approved": approved_path, "max": 1})
+            payload = json.loads(stdout.getvalue())
+        finally:
+            os.unlink(approved_path)
+        self.assertEqual(payload["created"], 1)
+        self.assertEqual(payload["sent"], 0)
+        self.assertEqual(len(payload["results"]), 1)
+        self.assertEqual(payload["results"][0]["result"], "uncertain")
 
     def test_configured_letters_fit_huntee_limit(self):
         with open(os.path.join(REPO_ROOT, "config.yaml"), encoding="utf-8") as fh:
