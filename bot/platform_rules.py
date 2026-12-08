@@ -124,9 +124,9 @@ def profile_fit(vacancy):
     foreign_in_test_stack = [label for pat, label in _FOREIGN_STACKS if _contains(pat, test_stack_text)]
     if automation_role and foreign_in_test_stack and not _contains(r"(?<![a-z])java(?![a-z])", test_stack_text):
         return {
-            "decision": "reject",
-            "score": -8,
-            "reasons": ["primary non-Java automation stack: " + ", ".join(foreign_in_test_stack)],
+            "decision": "review",
+            "score": 0,
+            "reasons": ["possible non-Java automation stack: " + ", ".join(foreign_in_test_stack)],
         }
     if developer_title and not qa_in_title_or_division:
         return {"decision": "reject", "score": -9, "reasons": ["developer role, not QA"]}
