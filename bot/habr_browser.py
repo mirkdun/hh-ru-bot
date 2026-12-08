@@ -295,3 +295,18 @@ def extract_response_entries_from_html(html):
             }
         )
     return entries
+
+
+def merge_response_entry(existing, incoming):
+    """Объединяет HTML-строку отклика с более богатой embedded-записью."""
+    for field in ("title", "company", "responseId", "publishedAt", "status"):
+        if not existing.get(field) and incoming.get(field):
+            existing[field] = incoming[field]
+    if existing.get("hasCoverLetter") is None and incoming.get("hasCoverLetter") is not None:
+        existing["hasCoverLetter"] = incoming.get("hasCoverLetter")
+    existing_keys = list(existing.get("keys") or [])
+    for key in incoming.get("keys") or []:
+        if key not in existing_keys:
+            existing_keys.append(key)
+    existing["keys"] = existing_keys
+    return existing

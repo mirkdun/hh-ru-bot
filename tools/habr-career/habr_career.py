@@ -26,7 +26,7 @@ import yaml
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, REPO_ROOT)
 
-from bot.habr_browser import HabrBrowserError, HabrSession, extract_response_entries, extract_response_entries_from_html, respond_vacancy
+from bot.habr_browser import HabrBrowserError, HabrSession, extract_response_entries, extract_response_entries_from_html, merge_response_entry, respond_vacancy
 from bot.habr_career import collect_vacancies, embedded_state
 
 OUT_DIR = os.path.join(REPO_ROOT, "out", "habr_career")
@@ -309,8 +309,10 @@ def op_audit():
             for entry in page_entries:
                 key = str(entry.get("vacancyId") or "")
                 if key and key not in entries_by_id:
-                    entries_by_id[key] = entry
+                    entries_by_id[key] = dict(entry)
                     new_entries += 1
+                elif key:
+                    merge_response_entry(entries_by_id[key], entry)
             pages_fetched += 1
             if not page_entries or (page > 1 and new_entries == 0):
                 break

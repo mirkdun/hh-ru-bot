@@ -8,7 +8,7 @@ import unittest
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, REPO_ROOT)
 
-from bot.habr_browser import _is_habr_url, extract_response_entries, extract_response_entries_from_html
+from bot.habr_browser import _is_habr_url, extract_response_entries, extract_response_entries_from_html, merge_response_entry
 from bot.habr_career import detail_priority, embedded_state, normalize_vacancy, parse_vacancy_detail
 from bot.platform_rules import categorize_vacancy, hard_filter, profile_fit
 
@@ -244,6 +244,15 @@ class HabrParsingTest(unittest.TestCase):
         self.assertEqual(entries[0]["vacancyId"], "1000170229")
         self.assertEqual(entries[0]["company"], "Example")
         self.assertIsNone(entries[0]["hasCoverLetter"])
+
+    def test_merge_response_entry_preserves_embedded_letter_state(self):
+        html_entry = {"vacancyId": "123", "hasCoverLetter": None, "keys": ["responses_html_row"]}
+        embedded_entry = {"vacancyId": "123", "hasCoverLetter": False, "responseId": 55, "keys": ["id"]}
+        merge_response_entry(html_entry, embedded_entry)
+        self.assertFalse(html_entry["hasCoverLetter"])
+        self.assertEqual(html_entry["responseId"], 55)
+        self.assertIn("responses_html_row", html_entry["keys"])
+        self.assertIn("id", html_entry["keys"])
 
 
 class AdapterGuardTest(unittest.TestCase):
