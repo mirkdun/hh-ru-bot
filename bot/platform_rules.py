@@ -119,6 +119,15 @@ def profile_fit(vacancy):
     qa_in_title_or_division = re.search(_QA_ROLE_PATTERN, title_low + " " + divisions_low, re.IGNORECASE)
     qa_in_skills = re.search(_QA_ROLE_PATTERN, skills_text.lower(), re.IGNORECASE)
     developer_title = re.search(r"developer|разработчик|программист", title_low, re.IGNORECASE)
+    automation_role = re.search(r"\baqa\b|\bqaa\b|sdet|automation|автоматизац|автотест", title_low + " " + divisions_low, re.IGNORECASE)
+    test_stack_text = title_low + " " + skills_text.lower()
+    foreign_in_test_stack = [label for pat, label in _FOREIGN_STACKS if _contains(pat, test_stack_text)]
+    if automation_role and foreign_in_test_stack and not _contains(r"(?<![a-z])java(?![a-z])", test_stack_text):
+        return {
+            "decision": "reject",
+            "score": -8,
+            "reasons": ["primary non-Java automation stack: " + ", ".join(foreign_in_test_stack)],
+        }
     if developer_title and not qa_in_title_or_division:
         return {"decision": "reject", "score": -9, "reasons": ["developer role, not QA"]}
 

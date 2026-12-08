@@ -197,7 +197,13 @@ def op_prepare(args):
     data = read_json(source_path, None)
     if not isinstance(data, dict):
         return "candidates file must be a JSON object produced by collect"
-    include_review = args.get("include_review") is True
+    ids = args.get("ids")
+    if ids is not None and (
+        not isinstance(ids, list) or not ids or not all(isinstance(v, (str, int)) and re.fullmatch(r"\d+", str(v)) for v in ids)
+    ):
+        return "ids must be a non-empty array of numeric vacancy ids"
+    wanted_ids = [str(v) for v in ids] if ids is not None else None
+    include_review = args.get("include_review") is True or wanted_ids is not None
     done = responded_ids()
     audit = read_json(AUDIT_PATH, {})
     for entry in audit.get("entries") or []:
@@ -210,7 +216,12 @@ def op_prepare(args):
     company_counts = {}
     prepared = []
     skipped = []
-    for item in _candidate_entries(data, include_review=include_review):
+    entries = _candidate_entries(data, include_review=include_review)
+    if wanted_ids is not None:
+        positions = {vid: index for index, vid in enumerate(wanted_ids)}
+        entries = [item for item in entries if str(item.get("id") or "") in positions]
+        entries.sort(key=lambda item: positions[str(item.get("id") or "")])
+    for item in entries:
         vid = str(item.get("id") or "")
         if not vid:
             continue

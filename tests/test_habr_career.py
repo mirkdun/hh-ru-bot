@@ -77,6 +77,17 @@ class PlatformRulesTest(unittest.TestCase):
         }
         self.assertEqual(profile_fit(vacancy)["decision"], "approve")
 
+    def test_non_java_automation_stack_is_rejected_despite_java_backend(self):
+        vacancy = {
+            "name": "QA Automation",
+            "description": "Платформа на Java, Spring Boot, Kafka. Требуется JavaScript/TypeScript и Playwright для API-автотестов",
+            "keySkills": ["TypeScript", "Playwright"],
+            "divisions": ["Инженер по автоматизации тестирования"],
+        }
+        fit = profile_fit(vacancy)
+        self.assertEqual(fit["decision"], "reject")
+        self.assertIn("non-Java automation", fit["reasons"][0])
+
     def test_testing_skill_alone_does_not_approve_non_qa_title(self):
         vacancy = {
             "name": "Преподаватель IT дисциплин, тренер, эксперт",
