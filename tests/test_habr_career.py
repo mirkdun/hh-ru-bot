@@ -69,6 +69,23 @@ class PlatformRulesTest(unittest.TestCase):
         }
         self.assertEqual(profile_fit(vacancy)["decision"], "approve")
 
+    def test_qaa_java_role_is_approved(self):
+        vacancy = {
+            "name": "QAA на Java",
+            "description": "Java REST API PostgreSQL",
+            "keySkills": ["Java", "Selenide"],
+        }
+        self.assertEqual(profile_fit(vacancy)["decision"], "approve")
+
+    def test_testing_skill_alone_does_not_approve_non_qa_title(self):
+        vacancy = {
+            "name": "Преподаватель IT дисциплин, тренер, эксперт",
+            "description": "Java PostgreSQL Kafka CI/CD, банковские проекты",
+            "keySkills": ["Java", "Автоматизация тестирования"],
+            "divisions": ["Архитектор программного обеспечения"],
+        }
+        self.assertEqual(profile_fit(vacancy)["decision"], "review")
+
     def test_autotest_developer_in_testing_division_is_not_rejected(self):
         vacancy = {
             "name": "Разработчик автотестов на Java",

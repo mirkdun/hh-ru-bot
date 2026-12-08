@@ -65,7 +65,7 @@ _FOREIGN_STACKS = [
 ]
 
 _QA_ROLE_PATTERN = (
-    r"\baqa\b|\bqa\b|quality assurance|тестиров|тестировани|автотест|autotest|"
+    r"\baqa\b|\bqaa\b|\bqa\b|quality assurance|тестиров|тестировани|автотест|autotest|"
     r"test automation|automation qa|qa automation|test engineer|developer in test|development in test|sdet"
 )
 
@@ -141,12 +141,12 @@ def profile_fit(vacancy):
             "score": score,
             "reasons": reasons + ["non-Java stack dominates and no Java evidence: " + ", ".join(foreign_hits)],
         }
-    if score >= 3 and qa_role:
+    if score >= 3 and qa_in_title_or_division:
         decision = "approve"
     elif score >= 1:
         decision = "review"
-        if not qa_role:
-            reasons.append("QA role is not explicit in title/skills/divisions")
+        if not qa_in_title_or_division:
+            reasons.append("QA role is not explicit in title/divisions")
     else:
         decision = "reject"
         reasons.append("no QA/profile evidence")
