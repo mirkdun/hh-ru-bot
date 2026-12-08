@@ -26,7 +26,7 @@ import yaml
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, REPO_ROOT)
 
-from bot.habr_browser import HabrBrowserError, HabrSession, extract_response_entries, respond_vacancy
+from bot.habr_browser import HabrBrowserError, HabrSession, extract_response_entries, extract_response_entries_from_html, respond_vacancy
 from bot.habr_career import collect_vacancies, embedded_state
 
 OUT_DIR = os.path.join(REPO_ROOT, "out", "habr_career")
@@ -232,6 +232,10 @@ def op_prepare(args):
         if not letter.strip():
             skipped.append({"id": vid, "name": item.get("name"), "reason": "missing letter"})
             continue
+        fit_reasons = " ".join((item.get("fit") or {}).get("reasons") or [])
+        if wanted_ids is None and "possible non-Java automation stack" in fit_reasons:
+            skipped.append({"id": vid, "name": item.get("name"), "reason": "possible non-Java automation stack"})
+            continue
         company = item.get("company") or ""
         if company_counts.get(company, 0) >= max_per_company:
             skipped.append({"id": vid, "name": item.get("name"), "company": company, "reason": f"company limit {max_per_company}"})
@@ -284,30 +288,44 @@ def op_audit():
             out["error"] = "auth_required: log in to career.habr.com in the VM browser"
             print(json.dumps(out, ensure_ascii=False))
             return 0
-        fetched = session.fetch_html("/responses")
-        out["http_status"] = fetched.get("status")
-        if fetched.get("status") in (401, 403) or "auth_required" in (fetched.get("url") or ""):
-            out["error"] = "auth_required: responses page redirected to login"
-            print(json.dumps(out, ensure_ascii=False))
-            return 0
-        try:
-            state = embedded_state(fetched.get("html") or "")
-        except Exception as exc:
-            out["error"] = f"responses state parse failed: {exc}"
-            print(json.dumps(out, ensure_ascii=False))
-            return 0
-        entries = extract_response_entries(state)
+        entries_by_id = {}
+        pages_fetched = 0
+        for page in range(1, 6):
+            path = "/responses" if page == 1 else f"/responses?page={page}"
+            fetched = session.fetch_html(path)
+            out["http_status"] = fetched.get("status")
+            if fetched.get("status") in (401, 403) or "auth_required" in (fetched.get("url") or ""):
+                out["error"] = "auth_required: responses page redirected to login"
+                print(json.dumps(out, ensure_ascii=False))
+                return 0
+            html = fetched.get("html") or ""
+            page_entries = extract_response_entries_from_html(html)
+            if page == 1:
+                try:
+                    page_entries.extend(extract_response_entries(embedded_state(html)))
+                except Exception:
+                    pass
+            new_entries = 0
+            for entry in page_entries:
+                key = str(entry.get("vacancyId") or "")
+                if key and key not in entries_by_id:
+                    entries_by_id[key] = entry
+                    new_entries += 1
+            pages_fetched += 1
+            if not page_entries or (page > 1 and new_entries == 0):
+                break
+        entries = list(entries_by_id.values())
         result = {
             "platform": "habr_career",
             "audited_at": datetime.now().isoformat(timespec="seconds"),
             "entries": entries,
-            "missing_letters": [entry["vacancyId"] for entry in entries if not entry.get("hasCoverLetter")],
+            "missing_letters": [entry["vacancyId"] for entry in entries if entry.get("hasCoverLetter") is False],
         }
         write_json(AUDIT_PATH, result)
         ids = responded_ids()
         ids.update(entry["vacancyId"] for entry in entries if entry.get("vacancyId"))
         save_responded_ids(ids)
-        out.update({"entries": len(entries), "missing_letters": result["missing_letters"], "artifact": os.path.relpath(AUDIT_PATH, REPO_ROOT)})
+        out.update({"entries": len(entries), "pages_fetched": pages_fetched, "missing_letters": result["missing_letters"], "artifact": os.path.relpath(AUDIT_PATH, REPO_ROOT)})
         if not entries:
             out["parser_note"] = "no response entries recognized; schema may need a live-session calibration"
         print(json.dumps(out, ensure_ascii=False))
@@ -400,12 +418,12 @@ def op_respond(args):
                 done.add(vid)
                 save_responded_ids(done)
                 consecutive_errors = 0
-            elif result.get("status") in ("questions_required", "captcha_required", "auth_required"):
+            elif result.get("status") in ("questions_required", "captcha_required", "auth_required", "rate_limited"):
                 consecutive_errors += 2
             else:
                 consecutive_errors += 1
-            if result.get("status") in ("captcha_required", "auth_required"):
-                out["stopped"] = f"{result.get('status')}: batch stopped; user action required in the browser"
+            if result.get("status") in ("captcha_required", "auth_required", "rate_limited"):
+                out["stopped"] = f"{result.get('status')}: batch stopped; retry only after the platform cooldown/user action"
                 break
             if not already_done:
                 if isinstance(pause_after, (list, tuple)) and len(pause_after) >= 2:

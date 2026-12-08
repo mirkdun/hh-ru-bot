@@ -2,12 +2,13 @@ import json
 import os
 import subprocess
 import sys
+import tempfile
 import unittest
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, REPO_ROOT)
 
-from bot.habr_browser import _is_habr_url, extract_response_entries
+from bot.habr_browser import _is_habr_url, extract_response_entries, extract_response_entries_from_html
 from bot.habr_career import detail_priority, embedded_state, normalize_vacancy, parse_vacancy_detail
 from bot.platform_rules import categorize_vacancy, hard_filter, profile_fit
 
@@ -86,7 +87,16 @@ class PlatformRulesTest(unittest.TestCase):
         }
         fit = profile_fit(vacancy)
         self.assertEqual(fit["decision"], "review")
-        self.assertIn("non-Java automation", fit["reasons"][0])
+        self.assertTrue(any("non-Java automation" in reason for reason in fit["reasons"]))
+
+    def test_automation_developer_without_qa_division_is_rejected(self):
+        vacancy = {
+            "name": "Automation Developer",
+            "description": "Разработка внутренних сервисов, Python API",
+            "keySkills": ["Python"],
+            "divisions": ["Бэкенд разработчик"],
+        }
+        self.assertEqual(profile_fit(vacancy)["decision"], "reject")
 
     def test_testing_skill_alone_does_not_approve_non_qa_title(self):
         vacancy = {
@@ -221,6 +231,20 @@ class HabrParsingTest(unittest.TestCase):
         self.assertEqual(entries[0]["vacancyId"], "123")
         self.assertTrue(entries[0]["hasCoverLetter"])
 
+    def test_extract_response_entries_from_responses_html(self):
+        html = """
+        <table><tr>
+          <td><div class="title"><a href="/vacancies/1000170229">QA Automation</a></div>
+          <div class="meta"><span class="label">Компания: </span><span class="comapny"><a href="/companies/example">Example</a></span></div></td>
+          <td class="mq-not-mobile created_at">08.12.2026</td><td><div class="status is_new">Не прочитано</div></td>
+        </tr></table>
+        """
+        entries = extract_response_entries_from_html(html)
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["vacancyId"], "1000170229")
+        self.assertEqual(entries[0]["company"], "Example")
+        self.assertIsNone(entries[0]["hasCoverLetter"])
+
 
 class AdapterGuardTest(unittest.TestCase):
     def run_adapter(self, payload):
@@ -241,6 +265,45 @@ class AdapterGuardTest(unittest.TestCase):
         proc = self.run_adapter({"op": "respond", "approved": "x.json", "max": 1})
         self.assertEqual(proc.returncode, 1)
         self.assertIn("confirm", proc.stdout)
+
+    def test_prepare_skips_non_java_automation_review_without_explicit_ids(self):
+        candidate = {
+            "id": "999001",
+            "name": "QA Automation",
+            "company": "Example",
+            "url": "https://career.habr.com/vacancies/999001",
+            "letter": "letter",
+            "fit": {"score": 9, "reasons": ["possible non-Java automation stack: TypeScript/JavaScript"]},
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            source = os.path.join(tmp, "candidates.json")
+            output = os.path.join(tmp, "approved.json")
+            with open(source, "w", encoding="utf-8") as fh:
+                json.dump({"approved": [], "review": [candidate]}, fh)
+            proc = self.run_adapter({"op": "prepare", "max": 1, "include_review": True, "source": source, "output": output})
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+            result = json.loads(proc.stdout)
+            self.assertEqual(result["prepared"], 0)
+            self.assertEqual(result["skipped"][0]["reason"], "possible non-Java automation stack")
+
+    def test_prepare_allows_explicit_review_id_override(self):
+        candidate = {
+            "id": "999002",
+            "name": "QA Engineer",
+            "company": "Example",
+            "url": "https://career.habr.com/vacancies/999002",
+            "letter": "letter",
+            "fit": {"score": 7, "reasons": ["possible non-Java automation stack: TypeScript/JavaScript"]},
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            source = os.path.join(tmp, "candidates.json")
+            output = os.path.join(tmp, "approved.json")
+            with open(source, "w", encoding="utf-8") as fh:
+                json.dump({"approved": [], "review": [candidate]}, fh)
+            proc = self.run_adapter({"op": "prepare", "max": 1, "ids": ["999002"], "source": source, "output": output})
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+            result = json.loads(proc.stdout)
+            self.assertEqual(result["ids"], ["999002"])
 
 
 if __name__ == "__main__":

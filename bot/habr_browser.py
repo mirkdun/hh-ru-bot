@@ -1,6 +1,9 @@
 """Операции Habr Career в авторизованной вкладке Chrome через существующую CDP-сессию."""
 import json
+import re
 from urllib.parse import urlparse
+
+from bs4 import BeautifulSoup
 
 CDP_URL = "http://localhost:29229"
 HABR_HOME = "https://career.habr.com/vacancies"
@@ -172,6 +175,8 @@ def respond_vacancy(session, vacancy_id, letter):
         return {"status": "auth_required", "detail": f"HTTP {status}", "strategy": strategy_data}
     if status == 404:
         return {"status": "no_form", "detail": "response endpoint not found", "strategy": strategy_data}
+    if status == 429 or "чаще, чем" in text or "too many requests" in text:
+        return {"status": "rate_limited", "detail": "platform response rate limit", "strategy": strategy_data}
     if "captcha" in text or "recaptcha" in text or "g-recaptcha" in text:
         return {"status": "captcha_required", "detail": "captcha required by platform", "strategy": strategy_data}
     if "already" in text or "уже отклик" in text or "уже отправ" in text:
@@ -257,3 +262,36 @@ def extract_response_entries(data):
         if len(entry.get("keys") or []) > len(existing.get("keys") or []):
             existing["keys"] = entry["keys"]
     return list(entries_by_id.values())
+
+
+def extract_response_entries_from_html(html):
+    """Извлекает отклики из server-rendered таблицы `/responses`.
+
+    Таблица не раскрывает ни id отклика, ни текст письма, поэтому эти поля
+    остаются пустыми; для дедупликации достаточно vacancy id, названия и компании.
+    """
+    soup = BeautifulSoup(html or "", "html.parser")
+    entries = []
+    for row in soup.find_all("tr"):
+        link = row.find("a", href=re.compile(r"^/vacancies/\d+"))
+        if not link:
+            continue
+        match = re.search(r"/vacancies/(\d+)", link.get("href") or "")
+        if not match:
+            continue
+        company_link = row.select_one(".comapny a") or row.select_one(".company a")
+        created = row.select_one(".created_at")
+        status = row.select_one(".status")
+        entries.append(
+            {
+                "vacancyId": match.group(1),
+                "title": link.get_text(" ", strip=True),
+                "company": company_link.get_text(" ", strip=True) if company_link else None,
+                "responseId": None,
+                "publishedAt": created.get_text(" ", strip=True) if created else None,
+                "status": status.get_text(" ", strip=True) if status else None,
+                "hasCoverLetter": None,
+                "keys": ["responses_html_row"],
+            }
+        )
+    return entries

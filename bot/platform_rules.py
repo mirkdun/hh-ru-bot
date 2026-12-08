@@ -122,12 +122,9 @@ def profile_fit(vacancy):
     automation_role = re.search(r"\baqa\b|\bqaa\b|sdet|automation|автоматизац|автотест", title_low + " " + divisions_low, re.IGNORECASE)
     test_stack_text = title_low + " " + skills_text.lower()
     foreign_in_test_stack = [label for pat, label in _FOREIGN_STACKS if _contains(pat, test_stack_text)]
-    if automation_role and foreign_in_test_stack and not _contains(r"(?<![a-z])java(?![a-z])", test_stack_text):
-        return {
-            "decision": "review",
-            "score": 0,
-            "reasons": ["possible non-Java automation stack: " + ", ".join(foreign_in_test_stack)],
-        }
+    possible_non_java_automation = bool(
+        automation_role and foreign_in_test_stack and not _contains(r"(?<![a-z])java(?![a-z])", test_stack_text)
+    )
     if developer_title and not qa_in_title_or_division:
         return {"decision": "reject", "score": -9, "reasons": ["developer role, not QA"]}
 
@@ -162,6 +159,9 @@ def profile_fit(vacancy):
     if foreign_hits and not java and decision == "approve":
         decision = "review"
         reasons.append("foreign stack mentioned without Java evidence: " + ", ".join(foreign_hits))
+    if possible_non_java_automation and decision == "approve":
+        decision = "review"
+        reasons.append("possible non-Java automation stack: " + ", ".join(foreign_in_test_stack))
     return {"decision": decision, "score": score, "reasons": reasons}
 
 

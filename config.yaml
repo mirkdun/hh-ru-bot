@@ -38,7 +38,7 @@ platforms:
         - "инженер по тестированию API"
     limits:
       max_responses: 5       # новая платформа: консервативный стартовый лимит
-      pause_between_seconds: [4, 8]
+      pause_between_seconds: [12, 18]
 
 filter:
   salary_min: null          # ЗП в резюме не указана — порог не ставим
