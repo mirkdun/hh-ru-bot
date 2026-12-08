@@ -8,15 +8,21 @@ def hard_filter(vacancy, cfg):
     name = vacancy.get("name") or ""
     role_text = " ".join(x for x in (name, vacancy.get("qualification") or "") if x)
     company = vacancy.get("company") or ""
+    company_names = []
+    for value in [company, *(vacancy.get("companyAliases") or [])]:
+        if value and value not in company_names:
+            company_names.append(value)
+    if not company_names:
+        company_names.append("")
     desc = vacancy.get("description") or ""
     for pat in flt.get("stop_title_patterns", []):
         if re.search(pat, role_text):
             return f"стоп-роль по названию: {pat}"
     for pat in flt.get("stop_company_patterns", []):
-        if re.search(pat, company):
+        if any(re.search(pat, company_name) for company_name in company_names):
             return f"стоп-компания: {pat}"
     for ex in flt.get("exclude_companies", []):
-        if ex and ex.lower() in company.lower():
+        if ex and any(ex.lower() in company_name.lower() for company_name in company_names):
             return f"компания в исключениях: {ex}"
     for pat in flt.get("stop_description_patterns", []):
         if re.search(pat, desc):
