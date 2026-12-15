@@ -314,6 +314,48 @@ class AdapterGuardTest(unittest.TestCase):
             result = json.loads(proc.stdout)
             self.assertEqual(result["ids"], ["999002"])
 
+    def test_prepare_allows_explicit_skipped_id_and_generates_letter(self):
+        candidate = {
+            "id": "999003",
+            "name": "Automation QA (Java)",
+            "company": "Example",
+            "url": "https://career.habr.com/vacancies/999003",
+            "keySkills": ["Java"],
+            "reason": "junior filter",
+            "stage": "hard_filter",
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            source = os.path.join(tmp, "candidates.json")
+            output = os.path.join(tmp, "approved.json")
+            with open(source, "w", encoding="utf-8") as fh:
+                json.dump({"approved": [], "review": [], "skipped": [candidate]}, fh)
+            proc = self.run_adapter({"op": "prepare", "max": 1, "ids": ["999003"], "source": source, "output": output})
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+            result = json.loads(proc.stdout)
+            self.assertEqual(result["ids"], ["999003"])
+            self.assertIn("Владимир Елагин", json.load(open(output, encoding="utf-8"))[0]["letter"])
+
+    def test_prepare_explicit_id_never_overrides_stop_company(self):
+        candidate = {
+            "id": "999004",
+            "name": "Automation QA (Java)",
+            "company": "Ростелеком",
+            "url": "https://career.habr.com/vacancies/999004",
+            "keySkills": ["Java"],
+            "reason": "stop-company",
+            "stage": "hard_filter",
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            source = os.path.join(tmp, "candidates.json")
+            output = os.path.join(tmp, "approved.json")
+            with open(source, "w", encoding="utf-8") as fh:
+                json.dump({"approved": [], "review": [], "skipped": [candidate]}, fh)
+            proc = self.run_adapter({"op": "prepare", "max": 1, "ids": ["999004"], "source": source, "output": output})
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+            result = json.loads(proc.stdout)
+            self.assertEqual(result["prepared"], 0)
+            self.assertEqual(result["skipped"][0]["reason"], "stop-company")
+
 
 if __name__ == "__main__":
     unittest.main()

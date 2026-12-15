@@ -28,6 +28,7 @@ sys.path.insert(0, REPO_ROOT)
 
 from bot.habr_browser import HabrBrowserError, HabrSession, extract_response_entries, extract_response_entries_from_html, merge_response_entry, respond_vacancy
 from bot.habr_career import collect_vacancies, embedded_state
+from bot.platform_rules import pick_letter
 
 OUT_DIR = os.path.join(REPO_ROOT, "out", "habr_career")
 CANDIDATES_PATH = os.path.join(OUT_DIR, "candidates.json")
@@ -178,10 +179,12 @@ def op_collect(args):
     return None
 
 
-def _candidate_entries(data, include_review=False):
+def _candidate_entries(data, include_review=False, include_skipped=False):
     entries = list(data.get("approved") or [])
     if include_review:
         entries.extend(data.get("review") or [])
+    if include_skipped:
+        entries.extend(data.get("skipped") or [])
     entries.sort(key=lambda x: ((x.get("fit") or {}).get("score", 0), x.get("publicationTimeIso") or ""), reverse=True)
     return entries
 
@@ -216,7 +219,7 @@ def op_prepare(args):
     company_counts = {}
     prepared = []
     skipped = []
-    entries = _candidate_entries(data, include_review=include_review)
+    entries = _candidate_entries(data, include_review=include_review, include_skipped=wanted_ids is not None)
     if wanted_ids is not None:
         positions = {vid: index for index, vid in enumerate(wanted_ids)}
         entries = [item for item in entries if str(item.get("id") or "") in positions]
@@ -228,15 +231,24 @@ def op_prepare(args):
         if vid in done:
             skipped.append({"id": vid, "name": item.get("name"), "reason": "already responded/audited"})
             continue
+        company = item.get("company") or ""
         letter = item.get("letter") or ""
+        if not letter.strip() and wanted_ids is not None:
+            letter = pick_letter(item, cfg)
         if not letter.strip():
             skipped.append({"id": vid, "name": item.get("name"), "reason": "missing letter"})
+            continue
+        if item.get("externalLink"):
+            skipped.append({"id": vid, "name": item.get("name"), "reason": "external application form"})
+            continue
+        stop_patterns = ((cfg.get("filter") or {}).get("stop_company_patterns") or [])
+        if any(re.search(pattern, company or "", re.IGNORECASE) for pattern in stop_patterns):
+            skipped.append({"id": vid, "name": item.get("name"), "company": company, "reason": "stop-company"})
             continue
         fit_reasons = " ".join((item.get("fit") or {}).get("reasons") or [])
         if wanted_ids is None and "possible non-Java automation stack" in fit_reasons:
             skipped.append({"id": vid, "name": item.get("name"), "reason": "possible non-Java automation stack"})
             continue
-        company = item.get("company") or ""
         if company_counts.get(company, 0) >= max_per_company:
             skipped.append({"id": vid, "name": item.get("name"), "company": company, "reason": f"company limit {max_per_company}"})
             continue
