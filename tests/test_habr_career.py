@@ -335,6 +335,28 @@ class AdapterGuardTest(unittest.TestCase):
             self.assertEqual(result["ids"], ["999003"])
             self.assertIn("Владимир Елагин", json.load(open(output, encoding="utf-8"))[0]["letter"])
 
+    def test_prepare_explicit_id_never_allows_non_qa_developer(self):
+        candidate = {
+            "id": "999005",
+            "name": "Automation Developer",
+            "company": "Example",
+            "url": "https://career.habr.com/vacancies/999005",
+            "keySkills": ["Python"],
+            "divisions": ["Бэкенд разработчик"],
+            "reason": "developer role",
+            "stage": "profile_fit",
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            source = os.path.join(tmp, "candidates.json")
+            output = os.path.join(tmp, "approved.json")
+            with open(source, "w", encoding="utf-8") as fh:
+                json.dump({"approved": [], "review": [], "skipped": [candidate]}, fh)
+            proc = self.run_adapter({"op": "prepare", "max": 1, "ids": ["999005"], "source": source, "output": output})
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+            result = json.loads(proc.stdout)
+            self.assertEqual(result["prepared"], 0)
+            self.assertEqual(result["skipped"][0]["reason"], "developer role, not QA")
+
     def test_prepare_explicit_id_never_overrides_stop_company(self):
         candidate = {
             "id": "999004",

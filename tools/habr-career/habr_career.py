@@ -28,7 +28,7 @@ sys.path.insert(0, REPO_ROOT)
 
 from bot.habr_browser import HabrBrowserError, HabrSession, extract_response_entries, extract_response_entries_from_html, merge_response_entry, respond_vacancy
 from bot.habr_career import collect_vacancies, embedded_state
-from bot.platform_rules import pick_letter
+from bot.platform_rules import pick_letter, profile_fit
 
 OUT_DIR = os.path.join(REPO_ROOT, "out", "habr_career")
 CANDIDATES_PATH = os.path.join(OUT_DIR, "candidates.json")
@@ -241,11 +241,21 @@ def op_prepare(args):
         if item.get("externalLink"):
             skipped.append({"id": vid, "name": item.get("name"), "reason": "external application form"})
             continue
-        stop_patterns = ((cfg.get("filter") or {}).get("stop_company_patterns") or [])
+        filter_cfg = (cfg.get("filter") or {})
+        stop_patterns = filter_cfg.get("stop_company_patterns") or []
         if any(re.search(pattern, company or "", re.IGNORECASE) for pattern in stop_patterns):
             skipped.append({"id": vid, "name": item.get("name"), "company": company, "reason": "stop-company"})
             continue
-        fit_reasons = " ".join((item.get("fit") or {}).get("reasons") or [])
+        excluded = next((ex for ex in (filter_cfg.get("exclude_companies") or []) if ex and ex.lower() in company.lower()), None)
+        if excluded:
+            skipped.append({"id": vid, "name": item.get("name"), "company": company, "reason": "excluded company"})
+            continue
+        fit = item.get("fit") or (profile_fit(item) if wanted_ids is not None else None)
+        fit_reasons_list = (fit or {}).get("reasons") or []
+        if "developer role, not QA" in fit_reasons_list:
+            skipped.append({"id": vid, "name": item.get("name"), "company": company, "reason": "developer role, not QA"})
+            continue
+        fit_reasons = " ".join(fit_reasons_list)
         if wanted_ids is None and "possible non-Java automation stack" in fit_reasons:
             skipped.append({"id": vid, "name": item.get("name"), "reason": "possible non-Java automation stack"})
             continue
@@ -261,7 +271,7 @@ def op_prepare(args):
                 "company": item.get("company"),
                 "url": item.get("url"),
                 "letter": letter,
-                "fit": item.get("fit"),
+                "fit": item.get("fit") or fit,
             }
         )
         if len(prepared) >= mx:
