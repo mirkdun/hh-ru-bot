@@ -66,7 +66,7 @@ _FOREIGN_STACKS = [
 
 _QA_ROLE_PATTERN = (
     r"\baqa\b|\bqaa\b|\bqa\b|quality assurance|тестиров|тестировани|автотест|autotest|"
-    r"test automation|automation qa|qa automation|test engineer|developer in test|development in test|sdet"
+    r"test automation|automation qa|qa automation|test engineer|developer in test|development in test|sdet|автоматизированн\w*\s+тест"
 )
 
 
@@ -106,6 +106,14 @@ def profile_fit(vacancy):
 
     java = _contains(r"(?<![a-z])java(?![a-z])", low)
     foreign_hits = [label for pat, label in _FOREIGN_STACKS if _contains(pat, low)]
+    qa_in_title = re.search(_QA_ROLE_PATTERN, title_low, re.IGNORECASE)
+    divisions_low = divisions_text.lower()
+    qa_in_title_or_division = re.search(_QA_ROLE_PATTERN, title_low + " " + divisions_low, re.IGNORECASE)
+    qa_in_skills = re.search(_QA_ROLE_PATTERN, skills_text.lower(), re.IGNORECASE)
+    developer_title = re.search(r"developer|разработчик|программист", title_low, re.IGNORECASE)
+    if developer_title and not qa_in_title_or_division:
+        return {"decision": "reject", "score": -9, "reasons": ["developer role, not QA"]}
+
     foreign_in_title = [label for pat, label in _FOREIGN_STACKS if _contains(pat, title_low)]
     if foreign_in_title and not _contains(r"(?<![a-z])java(?![a-z])", title_low):
         return {
@@ -114,19 +122,12 @@ def profile_fit(vacancy):
             "reasons": ["primary non-Java stack in title: " + ", ".join(foreign_in_title)],
         }
 
-    qa_in_title = re.search(_QA_ROLE_PATTERN, title_low, re.IGNORECASE)
-    divisions_low = divisions_text.lower()
-    qa_in_title_or_division = re.search(_QA_ROLE_PATTERN, title_low + " " + divisions_low, re.IGNORECASE)
-    qa_in_skills = re.search(_QA_ROLE_PATTERN, skills_text.lower(), re.IGNORECASE)
-    developer_title = re.search(r"developer|разработчик|программист", title_low, re.IGNORECASE)
-    automation_role = re.search(r"\baqa\b|\bqaa\b|sdet|automation|автоматизац|автотест", title_low + " " + divisions_low, re.IGNORECASE)
+    automation_role = re.search(r"\baqa\b|\bqaa\b|sdet|automation|автоматизац|автотест|автоматизированн\w*\s+тест", title_low + " " + divisions_low, re.IGNORECASE)
     test_stack_text = title_low + " " + skills_text.lower()
     foreign_in_test_stack = [label for pat, label in _FOREIGN_STACKS if _contains(pat, test_stack_text)]
     possible_non_java_automation = bool(
         automation_role and foreign_in_test_stack and not _contains(r"(?<![a-z])java(?![a-z])", test_stack_text)
     )
-    if developer_title and not qa_in_title_or_division:
-        return {"decision": "reject", "score": -9, "reasons": ["developer role, not QA"]}
 
     score = 0
     qa_role = qa_in_title_or_division or (qa_in_skills and not developer_title)

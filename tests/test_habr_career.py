@@ -38,6 +38,25 @@ class PlatformRulesTest(unittest.TestCase):
         vacancy = {"name": "QA Engineer", "company": "Ростелеком", "description": "Java API"}
         self.assertIn("стоп-компания", hard_filter(vacancy, self.cfg()))
 
+    def test_russian_autotest_developer_java_is_qa_role(self):
+        vacancy = {
+            "name": "Разработчик автоматизированных тестов на Java",
+            "description": "Java REST API PostgreSQL",
+            "keySkills": ["Java", "JUnit"],
+        }
+        fit = profile_fit(vacancy)
+        self.assertEqual(fit["decision"], "approve")
+
+    def test_backend_python_developer_is_non_qa_rejection(self):
+        vacancy = {
+            "name": "Backend Python Developer",
+            "description": "Django PostgreSQL",
+            "keySkills": ["Python"],
+        }
+        fit = profile_fit(vacancy)
+        self.assertEqual(fit["decision"], "reject")
+        self.assertIn("developer role, not QA", fit["reasons"])
+
     def test_java_api_profile_is_approved(self):
         vacancy = {
             "name": "Инженер по автоматизации тестирования Java",
