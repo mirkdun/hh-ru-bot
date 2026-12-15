@@ -111,7 +111,10 @@ def profile_fit(vacancy):
     qa_in_title_or_division = re.search(_QA_ROLE_PATTERN, title_low + " " + divisions_low, re.IGNORECASE)
     qa_in_skills = re.search(_QA_ROLE_PATTERN, skills_text.lower(), re.IGNORECASE)
     developer_title = re.search(r"developer|разработчик|программист", title_low, re.IGNORECASE)
-    if developer_title and not qa_in_title_or_division:
+    test_platform_developer = developer_title and re.search(
+        r"платформ\w*\s+(автоматизированн\w*\s+)?тест|test automation platform|testing platform", title_low, re.IGNORECASE
+    )
+    if test_platform_developer or (developer_title and not qa_in_title_or_division):
         return {"decision": "reject", "score": -9, "reasons": ["developer role, not QA"]}
 
     foreign_in_title = [label for pat, label in _FOREIGN_STACKS if _contains(pat, title_low)]

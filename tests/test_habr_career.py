@@ -57,6 +57,16 @@ class PlatformRulesTest(unittest.TestCase):
         self.assertEqual(fit["decision"], "reject")
         self.assertIn("developer role, not QA", fit["reasons"])
 
+    def test_java_test_platform_developer_is_not_qa_role(self):
+        vacancy = {
+            "name": "Java-разработчик платформы автоматизированных тестов",
+            "description": "Java Spring PostgreSQL",
+            "keySkills": ["Java", "Spring"],
+        }
+        fit = profile_fit(vacancy)
+        self.assertEqual(fit["decision"], "reject")
+        self.assertIn("developer role, not QA", fit["reasons"])
+
     def test_java_api_profile_is_approved(self):
         vacancy = {
             "name": "Инженер по автоматизации тестирования Java",
