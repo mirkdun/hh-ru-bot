@@ -23,6 +23,23 @@ limits:
   long_pause_every: 9
   long_pause_seconds: [30, 60]
 
+platforms:
+  habr_career:
+    search:
+      remote: true
+      order: "date"
+      max_pages_per_query: 2
+      detail_pause_seconds: 0.35
+      search_pause_seconds: 0.25
+      queries:
+        - "QA Java"
+        - "QA Automation"
+        - "тестировщик Java"
+        - "инженер по тестированию API"
+    limits:
+      max_responses: 5       # новая платформа: консервативный стартовый лимит
+      pause_between_seconds: [12, 18]
+
 filter:
   salary_min: null          # ЗП в резюме не указана — порог не ставим
   # стоп-компании: regex по названию компании (Ростелеком и дочки, Ак Барс Банк)

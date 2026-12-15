@@ -14,6 +14,7 @@ import yaml
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bot.session import HhSession
 from bot import fetchers, respond as respond_mod, report as report_mod
+from bot.platform_rules import hard_filter
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
@@ -23,47 +24,6 @@ def load_config(path):
         cfg = yaml.safe_load(f)
     cfg["out_dir"] = os.path.expanduser(cfg.get("out_dir", "~/hh_bot/out"))
     return cfg
-
-
-def hard_filter(v, cfg):
-    """Жёсткие отсевы. Возвращает None если проходит, иначе причину."""
-    flt = cfg.get("filter", {})
-    name = (v.get("name") or "")
-    company = (v.get("company") or "")
-    desc = (v.get("description") or "")
-    for pat in flt.get("stop_title_patterns", []):
-        if re.search(pat, name):
-            return f"стоп-роль по названию: {pat}"
-    for pat in flt.get("stop_company_patterns", []):
-        if re.search(pat, company):
-            return f"стоп-компания: {pat}"
-    for ex in flt.get("exclude_companies", []):
-        if ex and ex.lower() in company.lower():
-            return f"компания в исключениях: {ex}"
-    for pat in flt.get("stop_description_patterns", []):
-        if re.search(pat, desc):
-            return f"стоп-паттерн в описании: {pat}"
-    smin = flt.get("salary_min")
-    comp = v.get("compensation") or {}
-    if smin and not comp.get("noCompensation"):
-        frm, to = comp.get("from"), comp.get("to")
-        if frm is not None and frm < smin:
-            return f"ЗП ниже порога ({frm} < {smin})"
-    return None
-
-
-def pick_letter(v, cfg):
-    name = (v.get("name") or "") + " " + (v.get("description") or "")[:500]
-    for letter in cfg.get("letters", []):
-        patterns = letter.get("match") or []
-        if not patterns:
-            continue
-        if any(re.search(p, name) for p in patterns):
-            return letter.get("text") or ""
-    for letter in cfg.get("letters", []):
-        if not letter.get("match"):
-            return letter.get("text") or ""
-    return ""
 
 
 def cmd_collect(cfg_path):
