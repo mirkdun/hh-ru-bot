@@ -9,7 +9,9 @@ Ops:
   status   - read-only environment check (Chrome CDP reachability, repo artifacts). Fast, safe.
   collect  - vacancy collection run (read-only on hh.ru; network-heavy, minutes). No applications sent.
   audit    - cover-letter audit of fresh applications via the browser session (read-only).
+  chat_scan - read-only scan of hh.ru chats: unread, unanswered questions, recent missing letters.
   respond  - SENSITIVE: sends real applications. Requires {"confirm": true, "approved": "<path>", "max": N}.
+  resume_bump - free "raise in search" click on the user resume (NOT paid promotion).
 """
 import json
 import os
@@ -20,7 +22,7 @@ import urllib.request
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT_DIR = os.path.join(REPO_ROOT, "out")
-VALID_OPS = ("status", "collect", "audit", "respond")
+VALID_OPS = ("status", "collect", "audit", "chat_scan", "respond", "fix_letters", "resume_bump")
 MAX_RESPOND = 25
 
 
@@ -65,6 +67,11 @@ def op_status():
     return 0
 
 
+def python_bin():
+    venv_python = os.path.join(REPO_ROOT, ".venv", "bin", "python")
+    return venv_python if os.path.exists(venv_python) else sys.executable
+
+
 def run_subprocess(cmd, timeout, tail=3000):
     try:
         proc = subprocess.run(
@@ -81,7 +88,7 @@ def op_collect(args):
     timeout = args.get("timeout", 1800)
     if not isinstance(timeout, int) or not 60 <= timeout <= 3600:
         return "timeout must be an int in [60, 3600]"
-    res = run_subprocess([sys.executable, "run.py", "collect"], timeout)
+    res = run_subprocess([python_bin(), "run.py", "collect"], timeout)
     out = {"op": "collect", "run": res}
     cp = os.path.join(OUT_DIR, "candidates.json")
     if os.path.exists(cp):
@@ -96,7 +103,7 @@ def op_collect(args):
 
 def op_audit():
     res = run_subprocess(
-        [sys.executable, os.path.join("tools", "hh-ru-apply", "audit_letters.py")], 300, tail=200000
+        [python_bin(), os.path.join("tools", "hh-ru-apply", "audit_letters.py")], 300, tail=200000
     )
     out = {"op": "audit"}
     tail = res.get("stdout_tail", "")
@@ -105,6 +112,71 @@ def op_audit():
         out["result"] = json.loads(line)
     except Exception:
         out["run"] = res
+    print(json.dumps(out, ensure_ascii=False))
+    return 0
+
+
+def op_chat_scan():
+    res = run_subprocess(
+        [python_bin(), os.path.join("tools", "hh-ru-apply", "chat_scan.py")], 420, tail=200000
+    )
+    out = {"op": "chat_scan"}
+    tail = res.get("stdout_tail", "")
+    line = tail.strip().splitlines()[-1] if tail.strip() else ""
+    try:
+        out["result"] = json.loads(line)
+    except Exception:
+        out["run"] = res
+    print(json.dumps(out, ensure_ascii=False))
+    return 0
+
+
+def op_resume_bump():
+    res = run_subprocess(
+        [python_bin(), os.path.join("tools", "hh-ru-apply", "resume_bump.py")], 120, tail=200000
+    )
+    out = {"op": "resume_bump"}
+    tail = res.get("stdout_tail", "")
+    line = tail.strip().splitlines()[-1] if tail.strip() else ""
+    try:
+        out["result"] = json.loads(line)
+    except Exception:
+        out["run"] = res
+    print(json.dumps(out, ensure_ascii=False))
+    return 0
+
+
+def op_fix_letters(args):
+    spec = args.get("spec")
+    if not spec or not isinstance(spec, str):
+        return "missing 'spec' path to the fix-letters JSON"
+    ap = spec if os.path.isabs(spec) else os.path.join(REPO_ROOT, spec)
+    if not os.path.isfile(ap):
+        return f"spec file not found: {spec}"
+    res = run_subprocess(
+        [python_bin(), os.path.join("tools", "hh-ru-apply", "fix_letters.py"), ap], 900, tail=200000
+    )
+    out = {"op": "fix_letters"}
+    lines = [x for x in res.get("stdout_tail", "").splitlines() if x.strip()]
+    rows = []
+    final = None
+    for line in lines:
+        try:
+            obj = json.loads(line)
+        except Exception:
+            continue
+        if isinstance(obj, dict) and "results" in obj:
+            final = obj
+        elif isinstance(obj, dict):
+            rows.append(obj)
+    if final is not None:
+        out["result"] = final
+    else:
+        out["result"] = {"results": rows, "sent": sum(1 for r in rows if r.get("status") == "ok")}
+    if "error" in res:
+        out["error"] = res["error"]
+    elif res.get("exit_code") not in (0, None):
+        out["run_error"] = res.get("stderr_tail", "")[-500:]
     print(json.dumps(out, ensure_ascii=False))
     return 0
 
@@ -134,7 +206,7 @@ def op_respond(args):
         return f"max must be an int in [1, {MAX_RESPOND}]"
     timeout = args.get("timeout", 3600)
     res = run_subprocess(
-        [sys.executable, "run.py", "respond", "--approved", ap, "--max", str(mx)], timeout
+        [python_bin(), "run.py", "respond", "--approved", ap, "--max", str(mx)], timeout
     )
     results = []
     for line in res.get("stdout_tail", "").splitlines():
@@ -166,6 +238,15 @@ def main():
         return 0
     if op == "audit":
         return op_audit()
+    if op == "chat_scan":
+        return op_chat_scan()
+    if op == "resume_bump":
+        return op_resume_bump()
+    if op == "fix_letters":
+        err2 = op_fix_letters(args)
+        if err2:
+            return invalid(err2)
+        return 0
     err3 = op_respond(args)
     if err3:
         return invalid(err3)

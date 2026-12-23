@@ -1,0 +1,3262 @@
+{
+ "click_results": [
+  {
+   "step": "confirm",
+   "ok": false,
+   "error": "not visible"
+  },
+  {
+   "step": "second",
+   "ok": false,
+   "error": "link not visible"
+  }
+ ],
+ "snaps": [
+  {
+   "url": "https://tula.hh.ru/vacancy/140541141",
+   "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрят 10 человек Middle QA Engineer уровень дохода не указан Где работать Минск · улица Якуба Коласа, 37 Академия наук и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Вы откликнулись Чат Наша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений. Технологический стек: Java 17+ Spring Boot Apache Kafka HTTP, WebSocket (реализация и протокол) noSQL databases (Redis, Cassandra) Docker / Kubernetes REST / gRPC Задачи: Разрабатывать тест-кейсы для API и Web Проводить ручное тестирование, в будущем переходить на автоматизацию тестирования. Анализировать метрики покрытия и стабильности, искать узкие места, оптимизировать процессы. Влиять на подходы к качеству и процессы в разработке ПО Требования: Опыт участия в разработке решений для бирж, банков. Желателен опыт работы с блочейн технологиями, криптой. Опыт работы с полным тестовым циклом от анализа требований до релиза и регресс-тестирования Умение анализировать бизнес и функциональные требования и приводить свои решения Опыт составления и поддержания актуальности сценариев тестирования, разработки тестовой документации (тест-кейсы, ПМИ, инструкции, справочная информация в confluence) Умение отделять баги фронта от бэка, понимание принципов работы API (REST, gRPC, webSocket), понимание форматов передач данных (JSON, XML) и путей (XPATH) Опыт работы с программами для доступа к API (swagger, postman, curl…) Опыт работы с БД и знание SQL на уровне написания несложных скриптов Опыт работы с системами контроля версий (git) Опыт работы с системами контейнеризации Опыт работы с брокером сообщений Kafka Опыт тестирования микр",
+   "buttons": [
+    {
+     "tag": "A",
+     "text": "Резюме и профиль 99+",
+     "qa": "profileAndResumes-button",
+     "href": "https://tula.hh.ru/applicant/profile/me",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Отклики",
+     "qa": "vacancyResponses-button",
+     "href": "https://tula.hh.ru/applicant/negotiations",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Подработка",
+     "qa": "partTime-button",
+     "href": "https://tula.hh.ru/search/vacancy?employment_form=PROJECT&work_format=ON_SITE&work_format=REMOTE&work_format=FIELD_WORK&work_schedule_by_days=FOUR_ON_THREE_OFF&work_schedule_by_days=FOUR_ON_TWO_OFF&work_schedule_by_days=THREE_ON_THREE_OFF&work_schedule_by_days=THREE_ON_TWO_OFF&work_schedule_by_days=TWO_ON_TWO_OFF&work_schedule_by_days=TWO_ON_ONE_OFF&work_schedule_by_days=ONE_ON_THREE_OFF&work_schedule_by_days=ONE_ON_TWO_OFF&work_schedule_by_days=WEEKEND&work_schedule_by_days=FLEXIBLE",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Сервисы",
+     "qa": "allServices-button",
+     "href": "https://tula.hh.ru/services",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера",
+     "qa": "careerhhru-button",
+     "href": "https://career.hh.ru/?hhtmFrom=vacancy&hhtmFromLabel=header",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Помощь",
+     "qa": "help-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Поиск",
+     "qa": "searchVacancy-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Тула",
+     "qa": "geoSwitcher-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Создать резюме",
+     "qa": "mainmenu_createResume",
+     "href": "https://tula.hh.ru/applicant/resumes/new?hhtmFrom=vacancy&hhtmFromLabel=create_resume_header",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Академия наук",
+     "qa": "link",
+     "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "На карте",
+     "qa": "vacancy-header-map-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Сколько займёт дорога",
+     "qa": "vacancy-route-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Академия наук",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Парк Челюскинцев",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/park_cheluskintsev",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Площадь Победы",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/ploshad_pobedy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Площадь Якуба Коласа",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/ploshad_ya_kolasa",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Пожаловаться на вакансию",
+     "qa": "employer-vacancy-complain-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Посмотреть курсы",
+     "qa": "cp-entrypoint__banner--link",
+     "href": "https://career.hh.ru/courses?category=COURSES&purpose=SKILL&professionIds=72&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Приложить сопроводительное",
+     "qa": "responded-success-attach-cover-letter-text",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию ПО",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu_po",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA engineer",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa_engineer",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA специалист-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa-spetsialist-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/testirovshik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA инженер-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa-inzhener-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Test automation engineer",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/test-automation-engineer",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию мобильных приложений",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-po-testirovaniyu-mobilnyh-prilozhenij",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по автоматизации тестирования",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-po-avtomatizatsii-testirovaniya",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ЗАО ЗефирГлобал",
+     "qa": "vacancy-company-name",
+     "href": "https://tula.hh.ru/employer/12920777?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Хочу тут работать",
+     "qa": "vacancy-company__want-work-here",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Разработчик баз данных PostgreSQL (Junior+ / Middle-) з/п не указана",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancy/139879420?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТЛ Консалтинг",
+     "qa": "link",
+     "href": "https://tula.hh.ru/employer/205135?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Тестировщик-Автоматизатор/AQA (SDET) з/п не указана",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancy/140857330?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИЦ АЙ-ТЕКО",
+     "qa": "link",
+     "href": "https://tula.hh.ru/employer/872178?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Еще 985 подходящих вакансий",
+     "qa": "related-vacancies-link",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "О компании",
+     "qa": "footer_copyright",
+     "href": "https://tula.hh.ru/article/28?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Наши вакансии",
+     "qa": "footer_hhCompanyInfo",
+     "href": "https://tula.hh.ru/employer/1455?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Реклама на сайте",
+     "qa": "footer_advertisingDescription",
+     "href": "https://tula.hh.ru/article/promoproducts?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Требования к ПО",
+     "qa": "footer_hardwareRequirements",
+     "href": "https://tula.hh.ru/article/176?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Безопасный HeadHunter",
+     "qa": "footer_safety",
+     "href": "https://tula.hh.ru/safety?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "HeadHunter API",
+     "qa": "footer_api",
+     "href": "https://dev.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Партнерам",
+     "qa": "footer_partners",
+     "href": "https://tula.hh.ru/partners?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инвесторам",
+     "qa": "footer_investor",
+     "href": "https://investor.hh.ru/",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Каталог компаний",
+     "qa": "footer_employersSearch",
+     "href": "https://tula.hh.ru/employers_company?hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Поиск по вакансиям в Туле",
+     "qa": "footer_vacancySearchCatalogListMainWithArea",
+     "href": "https://tula.hh.ru/vacancies",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Сетка: соцсеть для нетворкинга",
+     "qa": "footer_setkaFooter",
+     "href": "https://setka.ru/",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "hh PRO",
+     "qa": "footer_hhpro",
+     "href": "https://tula.hh.ru/applicant-services/hhpro?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Готовое резюме",
+     "qa": "footer_expertresume",
+     "href": "https://tula.hh.ru/article/expert_resume?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Все сервисы",
+     "qa": "footer_allServices",
+     "href": "https://tula.hh.ru/services?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Хочу у вас работать",
+     "qa": "footer_wantwork",
+     "href": "https://tula.hh.ru/applicant-services/hhpro?rte=true&from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Производственный календарь",
+     "qa": "footer_calendar",
+     "href": "https://tula.hh.ru/calendar?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Экспертная рекомендация",
+     "qa": "footer_resumeAudit",
+     "href": "https://tula.hh.ru/article/resume_audit?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Блог",
+     "qa": "footer_blog",
+     "href": "https://hh.ru/blog?from=footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "О компаниях в игровой форме",
+     "qa": "footer_blogSpecialProjects",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/special-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Жизнь в компании",
+     "qa": "footer_articlesInsider",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/insider?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТ-проекты",
+     "qa": "footer_itproject",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/it-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Рейтинг работодателей России",
+     "qa": "footer_employersRating",
+     "href": "https://rating.hh.ru/poll?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера для молодых специалистов",
+     "qa": "footer_career",
+     "href": "https://tula.hh.ru/youth_vacancies?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Школа программистов",
+     "qa": "footer_school",
+     "href": "http://school.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера в некоммерческих организациях",
+     "qa": "footer_careerInNKO",
+     "href": "https://nko.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Этика и комплаенс",
+     "qa": "footer_compliance",
+     "href": "https://tula.hh.ru/article/compliance?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Оказание услуг",
+     "qa": "footer_conditions",
+     "href": "https://tula.hh.ru/conditions?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Использование сайтов",
+     "qa": "footer_terms",
+     "href": "https://tula.hh.ru/terms?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Защита персональных данных",
+     "qa": "footer_dataProtection",
+     "href": "https://tula.hh.ru/article/personal_data?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Пользовательское соглашение",
+     "qa": "footer_agreement",
+     "href": "https://tula.hh.ru/account/agreement?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТ аккредитация",
+     "qa": "footer_itAccreditation",
+     "href": "https://tula.hh.ru/article/it-accreditation?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "применяются рекомендательные технологии",
+     "qa": "",
+     "href": "https://tula.hh.ru/article/recommendation_technologies?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Русский",
+     "qa": "lang-switch-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    }
+   ],
+   "label": "loaded",
+   "links": [],
+   "storage": {
+    "localKeys": [
+     "_tads_init",
+     "appPromoBannerHiddenUntil",
+     "_tads12775_sid",
+     "magritteFontsNewFontVersion",
+     "_tads_lt_605353289",
+     "cpaVacancyTargetingByVacancyAreaId",
+     "_tads12775_cid",
+     "ss_incoming_params",
+     "_ym83135743:0_reqNum",
+     "HH-TAB-COUNT-ID-6.752135683872494",
+     "_ym83135743_lastHit",
+     "tmr_lvid",
+     "cfidsgib-w-hh",
+     "xhhFontsFont",
+     "_ym1579854_lsid",
+     "HH-TAB-COUNT-ID-6.620258035312929",
+     "_ym156828_lastHit",
+     "_tads12775_queue",
+     "tmr_reqNum",
+     "ss_webReferrer",
+     "vacancy_address_requested",
+     "_ym1579854:1_reqNum",
+     "chatik_debug_last_opened_data",
+     "rb_sync_id",
+     "profile_completeness_was_complete_160893326",
+     "chatik-message-drafts",
+     "tmr_trgfpid",
+     "vacancy_response_letter_139252670",
+     "SETKA_AFTER_RESUME_UPDATE_STATE_updates_since_last_show",
+     "__gitd",
+     "_ym_synced",
+     "tmr_lvidTS",
+     "_ym156828_il",
+     "profile_completeness_was_complete_resume_be85e523ff0f84f85d0039ed1f6f5238573166",
+     "magritteFontsNewFont",
+     "vacancy_response_letter_139579568",
+     "_ym_retryReqs",
+     "_ym156828:0_reqNum",
+     "uxfb_profile_without_setka_day",
+     "_ym83135743_il",
+     "__zzatgib-w-hh",
+     "__chatikIntegration_counterUpdater",
+     "vacancy_response_letter_140547895",
+     "vacancy_response_letter_139729040",
+     "setka-registration-info-183797827",
+     "_ym_wv2rf:156828:0",
+     "__pcode_freq_storage__",
+     "cpaVacancyTargetingByVacancyId",
+     "SETKA_AFTER_RESUME_UPDATE_STATE_total_shows",
+     "_ym93250637:0_reqNum",
+     "_ym93250637_lastHit",
+     "_tads12775_settings",
+     "vacancy_response_letter_139575038",
+     "_ym83135743_lsid",
+     "xhhFontsFontVersion",
+     "_ym93250637_il",
+     "vacancy_response_letter_139785976",
+     "vacancyTargeting",
+     "vacancy_response_letter_140616898",
+     "HH-TAB-COUNT-ID-9.857802069353218",
+     "_ym156828_lsid",
+     "vacancy_response_letter_140604061",
+     "vacancy_response_letter_139756160",
+     "_tads_v_-1516388459",
+     "_ym93250637_lsid",
+     "_ym_uid",
+     "setka-seamless-registration-key-183797827",
+     "vacancy_response_letter_139627144",
+     "_tads_uid"
+    ],
+    "sessionKeys": [
+     "__gti__",
+     "__pcode_page_visit_info_storage__",
+     "sentryReplaySession"
+    ],
+    "relocationLocal": [],
+    "relocationSession": []
+   },
+   "pages": [
+    "https://tula.hh.ru/vacancy/140541141"
+   ]
+  },
+  {
+   "url": "https://tula.hh.ru/vacancy/140541141",
+   "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрят 10 человек Middle QA Engineer уровень дохода не указан Где работать Минск · улица Якуба Коласа, 37 Академия наук и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Вы откликнулись Чат Наша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений. Технологический стек: Java 17+ Spring Boot Apache Kafka HTTP, WebSocket (реализация и протокол) noSQL databases (Redis, Cassandra) Docker / Kubernetes REST / gRPC Задачи: Разрабатывать тест-кейсы для API и Web Проводить ручное тестирование, в будущем переходить на автоматизацию тестирования. Анализировать метрики покрытия и стабильности, искать узкие места, оптимизировать процессы. Влиять на подходы к качеству и процессы в разработке ПО Требования: Опыт участия в разработке решений для бирж, банков. Желателен опыт работы с блочейн технологиями, криптой. Опыт работы с полным тестовым циклом от анализа требований до релиза и регресс-тестирования Умение анализировать бизнес и функциональные требования и приводить свои решения Опыт составления и поддержания актуальности сценариев тестирования, разработки тестовой документации (тест-кейсы, ПМИ, инструкции, справочная информация в confluence) Умение отделять баги фронта от бэка, понимание принципов работы API (REST, gRPC, webSocket), понимание форматов передач данных (JSON, XML) и путей (XPATH) Опыт работы с программами для доступа к API (swagger, postman, curl…) Опыт работы с БД и знание SQL на уровне написания несложных скриптов Опыт работы с системами контроля версий (git) Опыт работы с системами контейнеризации Опыт работы с брокером сообщений Kafka Опыт тестирования микр",
+   "buttons": [
+    {
+     "tag": "A",
+     "text": "Резюме и профиль 99+",
+     "qa": "profileAndResumes-button",
+     "href": "https://tula.hh.ru/applicant/profile/me",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Отклики",
+     "qa": "vacancyResponses-button",
+     "href": "https://tula.hh.ru/applicant/negotiations",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Подработка",
+     "qa": "partTime-button",
+     "href": "https://tula.hh.ru/search/vacancy?employment_form=PROJECT&work_format=ON_SITE&work_format=REMOTE&work_format=FIELD_WORK&work_schedule_by_days=FOUR_ON_THREE_OFF&work_schedule_by_days=FOUR_ON_TWO_OFF&work_schedule_by_days=THREE_ON_THREE_OFF&work_schedule_by_days=THREE_ON_TWO_OFF&work_schedule_by_days=TWO_ON_TWO_OFF&work_schedule_by_days=TWO_ON_ONE_OFF&work_schedule_by_days=ONE_ON_THREE_OFF&work_schedule_by_days=ONE_ON_TWO_OFF&work_schedule_by_days=WEEKEND&work_schedule_by_days=FLEXIBLE",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Сервисы",
+     "qa": "allServices-button",
+     "href": "https://tula.hh.ru/services",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера",
+     "qa": "careerhhru-button",
+     "href": "https://career.hh.ru/?hhtmFrom=vacancy&hhtmFromLabel=header",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Помощь",
+     "qa": "help-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Поиск",
+     "qa": "searchVacancy-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Тула",
+     "qa": "geoSwitcher-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Создать резюме",
+     "qa": "mainmenu_createResume",
+     "href": "https://tula.hh.ru/applicant/resumes/new?hhtmFrom=vacancy&hhtmFromLabel=create_resume_header",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Академия наук",
+     "qa": "link",
+     "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "На карте",
+     "qa": "vacancy-header-map-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Сколько займёт дорога",
+     "qa": "vacancy-route-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Академия наук",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Парк Челюскинцев",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/park_cheluskintsev",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Площадь Победы",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/ploshad_pobedy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Площадь Якуба Коласа",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/ploshad_ya_kolasa",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Пожаловаться на вакансию",
+     "qa": "employer-vacancy-complain-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Посмотреть курсы",
+     "qa": "cp-entrypoint__banner--link",
+     "href": "https://career.hh.ru/courses?category=COURSES&purpose=SKILL&professionIds=72&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Приложить сопроводительное",
+     "qa": "responded-success-attach-cover-letter-text",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию ПО",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu_po",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA engineer",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa_engineer",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA специалист-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa-spetsialist-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/testirovshik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA инженер-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa-inzhener-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Test automation engineer",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/test-automation-engineer",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию мобильных приложений",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-po-testirovaniyu-mobilnyh-prilozhenij",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по автоматизации тестирования",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-po-avtomatizatsii-testirovaniya",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ЗАО ЗефирГлобал",
+     "qa": "vacancy-company-name",
+     "href": "https://tula.hh.ru/employer/12920777?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Хочу тут работать",
+     "qa": "vacancy-company__want-work-here",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Разработчик баз данных PostgreSQL (Junior+ / Middle-) з/п не указана",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancy/139879420?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТЛ Консалтинг",
+     "qa": "link",
+     "href": "https://tula.hh.ru/employer/205135?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Тестировщик-Автоматизатор/AQA (SDET) з/п не указана",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancy/140857330?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИЦ АЙ-ТЕКО",
+     "qa": "link",
+     "href": "https://tula.hh.ru/employer/872178?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Еще 985 подходящих вакансий",
+     "qa": "related-vacancies-link",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "О компании",
+     "qa": "footer_copyright",
+     "href": "https://tula.hh.ru/article/28?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Наши вакансии",
+     "qa": "footer_hhCompanyInfo",
+     "href": "https://tula.hh.ru/employer/1455?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Реклама на сайте",
+     "qa": "footer_advertisingDescription",
+     "href": "https://tula.hh.ru/article/promoproducts?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Требования к ПО",
+     "qa": "footer_hardwareRequirements",
+     "href": "https://tula.hh.ru/article/176?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Безопасный HeadHunter",
+     "qa": "footer_safety",
+     "href": "https://tula.hh.ru/safety?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "HeadHunter API",
+     "qa": "footer_api",
+     "href": "https://dev.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Партнерам",
+     "qa": "footer_partners",
+     "href": "https://tula.hh.ru/partners?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инвесторам",
+     "qa": "footer_investor",
+     "href": "https://investor.hh.ru/",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Каталог компаний",
+     "qa": "footer_employersSearch",
+     "href": "https://tula.hh.ru/employers_company?hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Поиск по вакансиям в Туле",
+     "qa": "footer_vacancySearchCatalogListMainWithArea",
+     "href": "https://tula.hh.ru/vacancies",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Сетка: соцсеть для нетворкинга",
+     "qa": "footer_setkaFooter",
+     "href": "https://setka.ru/",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "hh PRO",
+     "qa": "footer_hhpro",
+     "href": "https://tula.hh.ru/applicant-services/hhpro?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Готовое резюме",
+     "qa": "footer_expertresume",
+     "href": "https://tula.hh.ru/article/expert_resume?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Все сервисы",
+     "qa": "footer_allServices",
+     "href": "https://tula.hh.ru/services?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Хочу у вас работать",
+     "qa": "footer_wantwork",
+     "href": "https://tula.hh.ru/applicant-services/hhpro?rte=true&from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Производственный календарь",
+     "qa": "footer_calendar",
+     "href": "https://tula.hh.ru/calendar?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Экспертная рекомендация",
+     "qa": "footer_resumeAudit",
+     "href": "https://tula.hh.ru/article/resume_audit?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Блог",
+     "qa": "footer_blog",
+     "href": "https://hh.ru/blog?from=footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "О компаниях в игровой форме",
+     "qa": "footer_blogSpecialProjects",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/special-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Жизнь в компании",
+     "qa": "footer_articlesInsider",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/insider?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТ-проекты",
+     "qa": "footer_itproject",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/it-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Рейтинг работодателей России",
+     "qa": "footer_employersRating",
+     "href": "https://rating.hh.ru/poll?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера для молодых специалистов",
+     "qa": "footer_career",
+     "href": "https://tula.hh.ru/youth_vacancies?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Школа программистов",
+     "qa": "footer_school",
+     "href": "http://school.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера в некоммерческих организациях",
+     "qa": "footer_careerInNKO",
+     "href": "https://nko.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Этика и комплаенс",
+     "qa": "footer_compliance",
+     "href": "https://tula.hh.ru/article/compliance?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Оказание услуг",
+     "qa": "footer_conditions",
+     "href": "https://tula.hh.ru/conditions?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Использование сайтов",
+     "qa": "footer_terms",
+     "href": "https://tula.hh.ru/terms?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Защита персональных данных",
+     "qa": "footer_dataProtection",
+     "href": "https://tula.hh.ru/article/personal_data?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Пользовательское соглашение",
+     "qa": "footer_agreement",
+     "href": "https://tula.hh.ru/account/agreement?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТ аккредитация",
+     "qa": "footer_itAccreditation",
+     "href": "https://tula.hh.ru/article/it-accreditation?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "применяются рекомендательные технологии",
+     "qa": "",
+     "href": "https://tula.hh.ru/article/recommendation_technologies?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Русский",
+     "qa": "lang-switch-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    }
+   ],
+   "label": "after_first_click",
+   "links": [],
+   "storage": {
+    "localKeys": [
+     "_tads_init",
+     "appPromoBannerHiddenUntil",
+     "_tads12775_sid",
+     "magritteFontsNewFontVersion",
+     "_tads_lt_605353289",
+     "cpaVacancyTargetingByVacancyAreaId",
+     "_tads12775_cid",
+     "ss_incoming_params",
+     "_ym83135743:0_reqNum",
+     "HH-TAB-COUNT-ID-6.752135683872494",
+     "_ym83135743_lastHit",
+     "tmr_lvid",
+     "cfidsgib-w-hh",
+     "xhhFontsFont",
+     "_ym1579854_lsid",
+     "HH-TAB-COUNT-ID-6.620258035312929",
+     "_ym156828_lastHit",
+     "_tads12775_queue",
+     "tmr_reqNum",
+     "ss_webReferrer",
+     "vacancy_address_requested",
+     "_ym1579854:1_reqNum",
+     "chatik_debug_last_opened_data",
+     "rb_sync_id",
+     "profile_completeness_was_complete_160893326",
+     "chatik-message-drafts",
+     "tmr_trgfpid",
+     "vacancy_response_letter_139252670",
+     "SETKA_AFTER_RESUME_UPDATE_STATE_updates_since_last_show",
+     "__gitd",
+     "_ym_synced",
+     "tmr_lvidTS",
+     "_ym156828_il",
+     "profile_completeness_was_complete_resume_be85e523ff0f84f85d0039ed1f6f5238573166",
+     "magritteFontsNewFont",
+     "vacancy_response_letter_139579568",
+     "_ym_retryReqs",
+     "_ym156828:0_reqNum",
+     "uxfb_profile_without_setka_day",
+     "_ym83135743_il",
+     "__zzatgib-w-hh",
+     "__chatikIntegration_counterUpdater",
+     "vacancy_response_letter_140547895",
+     "vacancy_response_letter_139729040",
+     "setka-registration-info-183797827",
+     "_ym_wv2rf:156828:0",
+     "__pcode_freq_storage__",
+     "cpaVacancyTargetingByVacancyId",
+     "SETKA_AFTER_RESUME_UPDATE_STATE_total_shows",
+     "_ym93250637:0_reqNum",
+     "_ym93250637_lastHit",
+     "_tads12775_settings",
+     "vacancy_response_letter_139575038",
+     "_ym83135743_lsid",
+     "xhhFontsFontVersion",
+     "_ym93250637_il",
+     "vacancy_response_letter_139785976",
+     "vacancyTargeting",
+     "vacancy_response_letter_140616898",
+     "HH-TAB-COUNT-ID-9.857802069353218",
+     "_ym156828_lsid",
+     "vacancy_response_letter_140604061",
+     "vacancy_response_letter_139756160",
+     "_tads_v_-1516388459",
+     "_ym93250637_lsid",
+     "_ym_uid",
+     "setka-seamless-registration-key-183797827",
+     "vacancy_response_letter_139627144",
+     "_tads_uid"
+    ],
+    "sessionKeys": [
+     "__gti__",
+     "__pcode_page_visit_info_storage__",
+     "sentryReplaySession"
+    ],
+    "relocationLocal": [],
+    "relocationSession": []
+   },
+   "pages": [
+    "https://tula.hh.ru/vacancy/140541141"
+   ]
+  },
+  {
+   "url": "https://tula.hh.ru/vacancy/140541141",
+   "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрят 10 человек Middle QA Engineer уровень дохода не указан Где работать Минск · улица Якуба Коласа, 37 Академия наук и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Вы откликнулись Чат Наша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений. Технологический стек: Java 17+ Spring Boot Apache Kafka HTTP, WebSocket (реализация и протокол) noSQL databases (Redis, Cassandra) Docker / Kubernetes REST / gRPC Задачи: Разрабатывать тест-кейсы для API и Web Проводить ручное тестирование, в будущем переходить на автоматизацию тестирования. Анализировать метрики покрытия и стабильности, искать узкие места, оптимизировать процессы. Влиять на подходы к качеству и процессы в разработке ПО Требования: Опыт участия в разработке решений для бирж, банков. Желателен опыт работы с блочейн технологиями, криптой. Опыт работы с полным тестовым циклом от анализа требований до релиза и регресс-тестирования Умение анализировать бизнес и функциональные требования и приводить свои решения Опыт составления и поддержания актуальности сценариев тестирования, разработки тестовой документации (тест-кейсы, ПМИ, инструкции, справочная информация в confluence) Умение отделять баги фронта от бэка, понимание принципов работы API (REST, gRPC, webSocket), понимание форматов передач данных (JSON, XML) и путей (XPATH) Опыт работы с программами для доступа к API (swagger, postman, curl…) Опыт работы с БД и знание SQL на уровне написания несложных скриптов Опыт работы с системами контроля версий (git) Опыт работы с системами контейнеризации Опыт работы с брокером сообщений Kafka Опыт тестирования микр",
+   "buttons": [
+    {
+     "tag": "A",
+     "text": "Резюме и профиль 99+",
+     "qa": "profileAndResumes-button",
+     "href": "https://tula.hh.ru/applicant/profile/me",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Отклики",
+     "qa": "vacancyResponses-button",
+     "href": "https://tula.hh.ru/applicant/negotiations",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Подработка",
+     "qa": "partTime-button",
+     "href": "https://tula.hh.ru/search/vacancy?employment_form=PROJECT&work_format=ON_SITE&work_format=REMOTE&work_format=FIELD_WORK&work_schedule_by_days=FOUR_ON_THREE_OFF&work_schedule_by_days=FOUR_ON_TWO_OFF&work_schedule_by_days=THREE_ON_THREE_OFF&work_schedule_by_days=THREE_ON_TWO_OFF&work_schedule_by_days=TWO_ON_TWO_OFF&work_schedule_by_days=TWO_ON_ONE_OFF&work_schedule_by_days=ONE_ON_THREE_OFF&work_schedule_by_days=ONE_ON_TWO_OFF&work_schedule_by_days=WEEKEND&work_schedule_by_days=FLEXIBLE",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Сервисы",
+     "qa": "allServices-button",
+     "href": "https://tula.hh.ru/services",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера",
+     "qa": "careerhhru-button",
+     "href": "https://career.hh.ru/?hhtmFrom=vacancy&hhtmFromLabel=header",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Помощь",
+     "qa": "help-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Поиск",
+     "qa": "searchVacancy-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Тула",
+     "qa": "geoSwitcher-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Создать резюме",
+     "qa": "mainmenu_createResume",
+     "href": "https://tula.hh.ru/applicant/resumes/new?hhtmFrom=vacancy&hhtmFromLabel=create_resume_header",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Академия наук",
+     "qa": "link",
+     "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "На карте",
+     "qa": "vacancy-header-map-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Сколько займёт дорога",
+     "qa": "vacancy-route-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Академия наук",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Парк Челюскинцев",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/park_cheluskintsev",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Площадь Победы",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/ploshad_pobedy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Площадь Якуба Коласа",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/ploshad_ya_kolasa",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Пожаловаться на вакансию",
+     "qa": "employer-vacancy-complain-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Посмотреть курсы",
+     "qa": "cp-entrypoint__banner--link",
+     "href": "https://career.hh.ru/courses?category=COURSES&purpose=SKILL&professionIds=72&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Приложить сопроводительное",
+     "qa": "responded-success-attach-cover-letter-text",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию ПО",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu_po",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA engineer",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa_engineer",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA специалист-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa-spetsialist-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/testirovshik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA инженер-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa-inzhener-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Test automation engineer",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/test-automation-engineer",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию мобильных приложений",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-po-testirovaniyu-mobilnyh-prilozhenij",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по автоматизации тестирования",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-po-avtomatizatsii-testirovaniya",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ЗАО ЗефирГлобал",
+     "qa": "vacancy-company-name",
+     "href": "https://tula.hh.ru/employer/12920777?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Хочу тут работать",
+     "qa": "vacancy-company__want-work-here",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Разработчик баз данных PostgreSQL (Junior+ / Middle-) з/п не указана",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancy/139879420?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТЛ Консалтинг",
+     "qa": "link",
+     "href": "https://tula.hh.ru/employer/205135?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Тестировщик-Автоматизатор/AQA (SDET) з/п не указана",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancy/140857330?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИЦ АЙ-ТЕКО",
+     "qa": "link",
+     "href": "https://tula.hh.ru/employer/872178?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Еще 985 подходящих вакансий",
+     "qa": "related-vacancies-link",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "О компании",
+     "qa": "footer_copyright",
+     "href": "https://tula.hh.ru/article/28?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Наши вакансии",
+     "qa": "footer_hhCompanyInfo",
+     "href": "https://tula.hh.ru/employer/1455?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Реклама на сайте",
+     "qa": "footer_advertisingDescription",
+     "href": "https://tula.hh.ru/article/promoproducts?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Требования к ПО",
+     "qa": "footer_hardwareRequirements",
+     "href": "https://tula.hh.ru/article/176?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Безопасный HeadHunter",
+     "qa": "footer_safety",
+     "href": "https://tula.hh.ru/safety?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "HeadHunter API",
+     "qa": "footer_api",
+     "href": "https://dev.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Партнерам",
+     "qa": "footer_partners",
+     "href": "https://tula.hh.ru/partners?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инвесторам",
+     "qa": "footer_investor",
+     "href": "https://investor.hh.ru/",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Каталог компаний",
+     "qa": "footer_employersSearch",
+     "href": "https://tula.hh.ru/employers_company?hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Поиск по вакансиям в Туле",
+     "qa": "footer_vacancySearchCatalogListMainWithArea",
+     "href": "https://tula.hh.ru/vacancies",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Сетка: соцсеть для нетворкинга",
+     "qa": "footer_setkaFooter",
+     "href": "https://setka.ru/",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "hh PRO",
+     "qa": "footer_hhpro",
+     "href": "https://tula.hh.ru/applicant-services/hhpro?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Готовое резюме",
+     "qa": "footer_expertresume",
+     "href": "https://tula.hh.ru/article/expert_resume?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Все сервисы",
+     "qa": "footer_allServices",
+     "href": "https://tula.hh.ru/services?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Хочу у вас работать",
+     "qa": "footer_wantwork",
+     "href": "https://tula.hh.ru/applicant-services/hhpro?rte=true&from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Производственный календарь",
+     "qa": "footer_calendar",
+     "href": "https://tula.hh.ru/calendar?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Экспертная рекомендация",
+     "qa": "footer_resumeAudit",
+     "href": "https://tula.hh.ru/article/resume_audit?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Блог",
+     "qa": "footer_blog",
+     "href": "https://hh.ru/blog?from=footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "О компаниях в игровой форме",
+     "qa": "footer_blogSpecialProjects",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/special-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Жизнь в компании",
+     "qa": "footer_articlesInsider",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/insider?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТ-проекты",
+     "qa": "footer_itproject",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/it-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Рейтинг работодателей России",
+     "qa": "footer_employersRating",
+     "href": "https://rating.hh.ru/poll?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера для молодых специалистов",
+     "qa": "footer_career",
+     "href": "https://tula.hh.ru/youth_vacancies?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Школа программистов",
+     "qa": "footer_school",
+     "href": "http://school.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера в некоммерческих организациях",
+     "qa": "footer_careerInNKO",
+     "href": "https://nko.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Этика и комплаенс",
+     "qa": "footer_compliance",
+     "href": "https://tula.hh.ru/article/compliance?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Оказание услуг",
+     "qa": "footer_conditions",
+     "href": "https://tula.hh.ru/conditions?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Использование сайтов",
+     "qa": "footer_terms",
+     "href": "https://tula.hh.ru/terms?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Защита персональных данных",
+     "qa": "footer_dataProtection",
+     "href": "https://tula.hh.ru/article/personal_data?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Пользовательское соглашение",
+     "qa": "footer_agreement",
+     "href": "https://tula.hh.ru/account/agreement?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТ аккредитация",
+     "qa": "footer_itAccreditation",
+     "href": "https://tula.hh.ru/article/it-accreditation?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "применяются рекомендательные технологии",
+     "qa": "",
+     "href": "https://tula.hh.ru/article/recommendation_technologies?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Русский",
+     "qa": "lang-switch-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    }
+   ],
+   "label": "after_confirm",
+   "links": [],
+   "storage": {
+    "localKeys": [
+     "_tads_init",
+     "appPromoBannerHiddenUntil",
+     "_tads12775_sid",
+     "magritteFontsNewFontVersion",
+     "_tads_lt_605353289",
+     "cpaVacancyTargetingByVacancyAreaId",
+     "_tads12775_cid",
+     "ss_incoming_params",
+     "_ym83135743:0_reqNum",
+     "HH-TAB-COUNT-ID-6.752135683872494",
+     "_ym83135743_lastHit",
+     "tmr_lvid",
+     "cfidsgib-w-hh",
+     "xhhFontsFont",
+     "_ym1579854_lsid",
+     "HH-TAB-COUNT-ID-6.620258035312929",
+     "_ym156828_lastHit",
+     "_tads12775_queue",
+     "tmr_reqNum",
+     "ss_webReferrer",
+     "vacancy_address_requested",
+     "_ym1579854:1_reqNum",
+     "chatik_debug_last_opened_data",
+     "rb_sync_id",
+     "profile_completeness_was_complete_160893326",
+     "chatik-message-drafts",
+     "tmr_trgfpid",
+     "vacancy_response_letter_139252670",
+     "SETKA_AFTER_RESUME_UPDATE_STATE_updates_since_last_show",
+     "__gitd",
+     "_ym_synced",
+     "tmr_lvidTS",
+     "_ym156828_il",
+     "profile_completeness_was_complete_resume_be85e523ff0f84f85d0039ed1f6f5238573166",
+     "magritteFontsNewFont",
+     "vacancy_response_letter_139579568",
+     "_ym_retryReqs",
+     "_ym156828:0_reqNum",
+     "uxfb_profile_without_setka_day",
+     "_ym83135743_il",
+     "__zzatgib-w-hh",
+     "__chatikIntegration_counterUpdater",
+     "vacancy_response_letter_140547895",
+     "vacancy_response_letter_139729040",
+     "setka-registration-info-183797827",
+     "_ym_wv2rf:156828:0",
+     "__pcode_freq_storage__",
+     "cpaVacancyTargetingByVacancyId",
+     "SETKA_AFTER_RESUME_UPDATE_STATE_total_shows",
+     "_ym93250637:0_reqNum",
+     "_ym93250637_lastHit",
+     "_tads12775_settings",
+     "vacancy_response_letter_139575038",
+     "_ym83135743_lsid",
+     "xhhFontsFontVersion",
+     "_ym93250637_il",
+     "vacancy_response_letter_139785976",
+     "vacancyTargeting",
+     "vacancy_response_letter_140616898",
+     "HH-TAB-COUNT-ID-9.857802069353218",
+     "_ym156828_lsid",
+     "vacancy_response_letter_140604061",
+     "vacancy_response_letter_139756160",
+     "_tads_v_-1516388459",
+     "_ym93250637_lsid",
+     "_ym_uid",
+     "setka-seamless-registration-key-183797827",
+     "vacancy_response_letter_139627144",
+     "_tads_uid"
+    ],
+    "sessionKeys": [
+     "__gti__",
+     "__pcode_page_visit_info_storage__",
+     "sentryReplaySession"
+    ],
+    "relocationLocal": [],
+    "relocationSession": []
+   },
+   "pages": [
+    "https://tula.hh.ru/vacancy/140541141"
+   ]
+  },
+  {
+   "url": "https://tula.hh.ru/vacancy/140541141",
+   "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрят 10 человек Middle QA Engineer уровень дохода не указан Где работать Минск · улица Якуба Коласа, 37 Академия наук и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Вы откликнулись Чат Наша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений. Технологический стек: Java 17+ Spring Boot Apache Kafka HTTP, WebSocket (реализация и протокол) noSQL databases (Redis, Cassandra) Docker / Kubernetes REST / gRPC Задачи: Разрабатывать тест-кейсы для API и Web Проводить ручное тестирование, в будущем переходить на автоматизацию тестирования. Анализировать метрики покрытия и стабильности, искать узкие места, оптимизировать процессы. Влиять на подходы к качеству и процессы в разработке ПО Требования: Опыт участия в разработке решений для бирж, банков. Желателен опыт работы с блочейн технологиями, криптой. Опыт работы с полным тестовым циклом от анализа требований до релиза и регресс-тестирования Умение анализировать бизнес и функциональные требования и приводить свои решения Опыт составления и поддержания актуальности сценариев тестирования, разработки тестовой документации (тест-кейсы, ПМИ, инструкции, справочная информация в confluence) Умение отделять баги фронта от бэка, понимание принципов работы API (REST, gRPC, webSocket), понимание форматов передач данных (JSON, XML) и путей (XPATH) Опыт работы с программами для доступа к API (swagger, postman, curl…) Опыт работы с БД и знание SQL на уровне написания несложных скриптов Опыт работы с системами контроля версий (git) Опыт работы с системами контейнеризации Опыт работы с брокером сообщений Kafka Опыт тестирования микр",
+   "buttons": [
+    {
+     "tag": "A",
+     "text": "Резюме и профиль 99+",
+     "qa": "profileAndResumes-button",
+     "href": "https://tula.hh.ru/applicant/profile/me",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Отклики",
+     "qa": "vacancyResponses-button",
+     "href": "https://tula.hh.ru/applicant/negotiations",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Подработка",
+     "qa": "partTime-button",
+     "href": "https://tula.hh.ru/search/vacancy?employment_form=PROJECT&work_format=ON_SITE&work_format=REMOTE&work_format=FIELD_WORK&work_schedule_by_days=FOUR_ON_THREE_OFF&work_schedule_by_days=FOUR_ON_TWO_OFF&work_schedule_by_days=THREE_ON_THREE_OFF&work_schedule_by_days=THREE_ON_TWO_OFF&work_schedule_by_days=TWO_ON_TWO_OFF&work_schedule_by_days=TWO_ON_ONE_OFF&work_schedule_by_days=ONE_ON_THREE_OFF&work_schedule_by_days=ONE_ON_TWO_OFF&work_schedule_by_days=WEEKEND&work_schedule_by_days=FLEXIBLE",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Сервисы",
+     "qa": "allServices-button",
+     "href": "https://tula.hh.ru/services",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера",
+     "qa": "careerhhru-button",
+     "href": "https://career.hh.ru/?hhtmFrom=vacancy&hhtmFromLabel=header",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Помощь",
+     "qa": "help-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Поиск",
+     "qa": "searchVacancy-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Тула",
+     "qa": "geoSwitcher-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Создать резюме",
+     "qa": "mainmenu_createResume",
+     "href": "https://tula.hh.ru/applicant/resumes/new?hhtmFrom=vacancy&hhtmFromLabel=create_resume_header",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Академия наук",
+     "qa": "link",
+     "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "На карте",
+     "qa": "vacancy-header-map-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Сколько займёт дорога",
+     "qa": "vacancy-route-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Академия наук",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Парк Челюскинцев",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/park_cheluskintsev",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Площадь Победы",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/ploshad_pobedy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Площадь Якуба Коласа",
+     "qa": "address-metro-station-name",
+     "href": "https://rabota.by/metro/moskovskaya/ploshad_ya_kolasa",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Пожаловаться на вакансию",
+     "qa": "employer-vacancy-complain-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Посмотреть курсы",
+     "qa": "cp-entrypoint__banner--link",
+     "href": "https://career.hh.ru/courses?category=COURSES&purpose=SKILL&professionIds=72&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Приложить сопроводительное",
+     "qa": "responded-success-attach-cover-letter-text",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Чат",
+     "qa": "vacancy-response-link-view-topic",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию ПО",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu_po",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA engineer",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa_engineer",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA специалист-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa-spetsialist-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/testirovshik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "QA инженер-тестировщик",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/qa-inzhener-testirovschik",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Test automation engineer",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/test-automation-engineer",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по тестированию мобильных приложений",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-po-testirovaniyu-mobilnyh-prilozhenij",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инженер по автоматизации тестирования",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancies/inzhener-po-avtomatizatsii-testirovaniya",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ЗАО ЗефирГлобал",
+     "qa": "vacancy-company-name",
+     "href": "https://tula.hh.ru/employer/12920777?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Хочу тут работать",
+     "qa": "vacancy-company__want-work-here",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Разработчик баз данных PostgreSQL (Junior+ / Middle-) з/п не указана",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancy/139879420?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТЛ Консалтинг",
+     "qa": "link",
+     "href": "https://tula.hh.ru/employer/205135?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Тестировщик-Автоматизатор/AQA (SDET) з/п не указана",
+     "qa": "link",
+     "href": "https://tula.hh.ru/vacancy/140857330?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИЦ АЙ-ТЕКО",
+     "qa": "link",
+     "href": "https://tula.hh.ru/employer/872178?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Еще 985 подходящих вакансий",
+     "qa": "related-vacancies-link",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "О компании",
+     "qa": "footer_copyright",
+     "href": "https://tula.hh.ru/article/28?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Наши вакансии",
+     "qa": "footer_hhCompanyInfo",
+     "href": "https://tula.hh.ru/employer/1455?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Реклама на сайте",
+     "qa": "footer_advertisingDescription",
+     "href": "https://tula.hh.ru/article/promoproducts?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Требования к ПО",
+     "qa": "footer_hardwareRequirements",
+     "href": "https://tula.hh.ru/article/176?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Безопасный HeadHunter",
+     "qa": "footer_safety",
+     "href": "https://tula.hh.ru/safety?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "HeadHunter API",
+     "qa": "footer_api",
+     "href": "https://dev.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Партнерам",
+     "qa": "footer_partners",
+     "href": "https://tula.hh.ru/partners?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Инвесторам",
+     "qa": "footer_investor",
+     "href": "https://investor.hh.ru/",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Каталог компаний",
+     "qa": "footer_employersSearch",
+     "href": "https://tula.hh.ru/employers_company?hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Поиск по вакансиям в Туле",
+     "qa": "footer_vacancySearchCatalogListMainWithArea",
+     "href": "https://tula.hh.ru/vacancies",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Сетка: соцсеть для нетворкинга",
+     "qa": "footer_setkaFooter",
+     "href": "https://setka.ru/",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "hh PRO",
+     "qa": "footer_hhpro",
+     "href": "https://tula.hh.ru/applicant-services/hhpro?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Готовое резюме",
+     "qa": "footer_expertresume",
+     "href": "https://tula.hh.ru/article/expert_resume?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Все сервисы",
+     "qa": "footer_allServices",
+     "href": "https://tula.hh.ru/services?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Хочу у вас работать",
+     "qa": "footer_wantwork",
+     "href": "https://tula.hh.ru/applicant-services/hhpro?rte=true&from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Производственный календарь",
+     "qa": "footer_calendar",
+     "href": "https://tula.hh.ru/calendar?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Экспертная рекомендация",
+     "qa": "footer_resumeAudit",
+     "href": "https://tula.hh.ru/article/resume_audit?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Блог",
+     "qa": "footer_blog",
+     "href": "https://hh.ru/blog?from=footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "О компаниях в игровой форме",
+     "qa": "footer_blogSpecialProjects",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/special-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Жизнь в компании",
+     "qa": "footer_articlesInsider",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/insider?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТ-проекты",
+     "qa": "footer_itproject",
+     "href": "https://tula.hh.ru/articles/guide-to-companies/it-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Рейтинг работодателей России",
+     "qa": "footer_employersRating",
+     "href": "https://rating.hh.ru/poll?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера для молодых специалистов",
+     "qa": "footer_career",
+     "href": "https://tula.hh.ru/youth_vacancies?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Школа программистов",
+     "qa": "footer_school",
+     "href": "http://school.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Карьера в некоммерческих организациях",
+     "qa": "footer_careerInNKO",
+     "href": "https://nko.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Этика и комплаенс",
+     "qa": "footer_compliance",
+     "href": "https://tula.hh.ru/article/compliance?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Оказание услуг",
+     "qa": "footer_conditions",
+     "href": "https://tula.hh.ru/conditions?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Использование сайтов",
+     "qa": "footer_terms",
+     "href": "https://tula.hh.ru/terms?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Защита персональных данных",
+     "qa": "footer_dataProtection",
+     "href": "https://tula.hh.ru/article/personal_data?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "Пользовательское соглашение",
+     "qa": "footer_agreement",
+     "href": "https://tula.hh.ru/account/agreement?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "ИТ аккредитация",
+     "qa": "footer_itAccreditation",
+     "href": "https://tula.hh.ru/article/it-accreditation?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "A",
+     "text": "применяются рекомендательные технологии",
+     "qa": "",
+     "href": "https://tula.hh.ru/article/recommendation_technologies?hhtmFrom=vacancy",
+     "visible": true,
+     "disabled": false
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Русский",
+     "qa": "lang-switch-button",
+     "href": "",
+     "visible": true,
+     "disabled": false
+    }
+   ],
+   "label": "after_second_click",
+   "links": [],
+   "storage": {
+    "localKeys": [
+     "_tads_init",
+     "appPromoBannerHiddenUntil",
+     "_tads12775_sid",
+     "magritteFontsNewFontVersion",
+     "_tads_lt_605353289",
+     "cpaVacancyTargetingByVacancyAreaId",
+     "_tads12775_cid",
+     "ss_incoming_params",
+     "_ym83135743:0_reqNum",
+     "HH-TAB-COUNT-ID-6.752135683872494",
+     "_ym83135743_lastHit",
+     "tmr_lvid",
+     "cfidsgib-w-hh",
+     "xhhFontsFont",
+     "_ym1579854_lsid",
+     "HH-TAB-COUNT-ID-6.620258035312929",
+     "_ym156828_lastHit",
+     "_tads12775_queue",
+     "tmr_reqNum",
+     "ss_webReferrer",
+     "vacancy_address_requested",
+     "_ym1579854:1_reqNum",
+     "chatik_debug_last_opened_data",
+     "rb_sync_id",
+     "profile_completeness_was_complete_160893326",
+     "chatik-message-drafts",
+     "tmr_trgfpid",
+     "vacancy_response_letter_139252670",
+     "SETKA_AFTER_RESUME_UPDATE_STATE_updates_since_last_show",
+     "__gitd",
+     "_ym_synced",
+     "tmr_lvidTS",
+     "_ym156828_il",
+     "profile_completeness_was_complete_resume_be85e523ff0f84f85d0039ed1f6f5238573166",
+     "magritteFontsNewFont",
+     "vacancy_response_letter_139579568",
+     "_ym_retryReqs",
+     "_ym156828:0_reqNum",
+     "uxfb_profile_without_setka_day",
+     "_ym83135743_il",
+     "__zzatgib-w-hh",
+     "__chatikIntegration_counterUpdater",
+     "vacancy_response_letter_140547895",
+     "vacancy_response_letter_139729040",
+     "setka-registration-info-183797827",
+     "_ym_wv2rf:156828:0",
+     "__pcode_freq_storage__",
+     "cpaVacancyTargetingByVacancyId",
+     "SETKA_AFTER_RESUME_UPDATE_STATE_total_shows",
+     "_ym93250637:0_reqNum",
+     "_ym93250637_lastHit",
+     "_tads12775_settings",
+     "vacancy_response_letter_139575038",
+     "_ym83135743_lsid",
+     "xhhFontsFontVersion",
+     "_ym93250637_il",
+     "vacancy_response_letter_139785976",
+     "vacancyTargeting",
+     "vacancy_response_letter_140616898",
+     "HH-TAB-COUNT-ID-9.857802069353218",
+     "_ym156828_lsid",
+     "vacancy_response_letter_140604061",
+     "vacancy_response_letter_139756160",
+     "_tads_v_-1516388459",
+     "_ym93250637_lsid",
+     "_ym_uid",
+     "setka-seamless-registration-key-183797827",
+     "vacancy_response_letter_139627144",
+     "_tads_uid"
+    ],
+    "sessionKeys": [
+     "__gti__",
+     "__pcode_page_visit_info_storage__",
+     "sentryReplaySession"
+    ],
+    "relocationLocal": [],
+    "relocationSession": []
+   },
+   "pages": [
+    "https://tula.hh.ru/vacancy/140541141"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/api/fl?u=340726d0-f3ff-11f1-9fd3-13b1210000001&cfidsgib-w-hh=cQsH%2FVflT85CkrtE9uNEZVbPrHNScYzGBK54oZDpFkYmJcy7aHTEry9cbNz4VCrepj3cpEJjlfhx7PnpNFUc6cCg8WkxJlCaBwjCWRJqSjqEiqzuiMbP0wiQE1F4FmpKhlT4DckuvLWkzgPJaHWohdmhWeB7%2BQIbNxjZJjE%3D"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://tula.hh.ru/api/fl?u=340726d0-f3ff-11f1-9fd3-13b1210000001&cfidsgib-w-hh=cQsH%2FVflT85CkrtE9uNEZVbPrHNScYzGBK54oZDpFkYmJcy7aHTEry9cbNz4VCrepj3cpEJjlfhx7PnpNFUc6cCg8WkxJlCaBwjCWRJqSjqEiqzuiMbP0wiQE1F4FmpKhlT4DckuvLWkzgPJaHWohdmhWeB7%2BQIbNxjZJjE%3D"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://cpa.hh.ru/api/tracker/hit?url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&ref=&sw=1680&sh=1050&rnd=0.6938239049457846&uid=f93f9d6d835c47c48381237775ab9458"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://eye.targetads.io/web/collect?dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&ref=&ul=ru-ru&ww=1680&wh=930&dt=%D0%92%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D0%B8%D1%8F+Middle+QA+Engineer+%D0%B2+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B5%2C+%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0+%D0%B2+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8+%D0%97%D0%B5%D1%84%D0%B8%D1%80%D0%93%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB&pid=12775&cid=12363878844201060811&yandexuid=&edttm=1797970043&sid=-301463839&ss=0"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://cpa.hh.ru/api/tracker/hit?url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&ref=&sw=1680&sh=1050&rnd=0.6938239049457846&uid=f93f9d6d835c47c48381237775ab9458"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867314700583&hittoken=1797970043_"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867314700583&hittoken=1797970043_"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867580776743&hittoken=179797004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867580776743&hittoken=179797004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867819590172&hittoken=179797004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867819590172&hittoken=179797004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867314700583&hittoken=1797970043_"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867314700583&hittoken=1797970043_"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867580776743&hittoken=179797004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867819590172&hittoken=179797004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867580776743&hittoken=179797004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867819590172&hittoken=179797004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://eye.targetads.io/web/collect?dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&ref=&ul=ru-ru&ww=1680&wh=930&dt=%D0%92%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D0%B8%D1%8F+Middle+QA+Engineer+%D0%B2+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B5%2C+%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0+%D0%B2+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8+%D0%97%D0%B5%D1%84%D0%B8%D1%80%D0%93%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB&pid=12775&cid=12363878844201060811&yandexuid=&edttm=1797970043&sid=-301463839&ss=0"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://sentry.hh.ru/api/607/envelope/?sentry_key=55d08dbf26984dd4b9206c097b9cc2ab&sentry_version=7&sentry_client=sentry.javascript.react%2F8.33.0"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&fpAppVersion=5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_15_7%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F159.0.0.0+Safari%2F537.36&userType=applicant&requestId=1797970042621610e152fd54962c0004&hhid=183797827&originalRequestId=179797004262"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://sentry.hh.ru/api/607/envelope/?sentry_key=55d08dbf26984dd4b9206c097b9cc2ab&sentry_version=7&sentry_client=sentry.javascript.react%2F8.33.0"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&fpAppVersion=5.0+%28Macintosh%3B+Intel+Mac+OS+X+10_15_7%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F159.0.0.0+Safari%2F537.36&userType=applicant&requestId=1797970042621610e152fd54962c0004&hhid=183797827&originalRequestId=179797004262"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=web_dsk_vacancy_header_b_v3&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&experiment=web_dsk_vacancy_header_c_v3&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=auth_setka_vacancy_employees&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=apps_vacancy_feedback_force&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://eye.targetads.io/web/collect?dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&ref=&ul=ru-ru&ww=1680&wh=930&dt=&pid=12775&cid=12363878844201060811&yandexuid=&edttm=1797970044&sid=-301463839"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=web_vacancy_banners_defer&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=initial-notifications-data&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=apps_profession_middle_ages&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828/1?page-url=goal%3A%2F%2Ftula.hh.ru%2Fapplicant_view-vacancy&page-ref=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Ac"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637/1?page-url=goal%3A%2F%2Ftula.hh.ru%2Fapplicant_view-vacancy&page-ref=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743/1?page-url=goal%3A%2F%2Ftula.hh.ru%2Fapplicant_view-vacancy&page-ref=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=web_dsk_vacancy_header_b_v3&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&experiment=web_dsk_vacancy_header_c_v3&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=auth_setka_vacancy_employees&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://widget-api.uxfeedback.ru/v7/widgets/vipcyfobvmjpxs33c0nszyyl?uid=1ef05460-fe0e-11f1-8f3d-65d3fb529632&uidType=old&firstVisit=false"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=apps_vacancy_feedback_force&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://eye.targetads.io/web/collect?dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&ref=&ul=ru-ru&ww=1680&wh=930&dt=&pid=12775&cid=12363878844201060811&yandexuid=&edttm=1797970044&sid=-301463839"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=web_vacancy_banners_defer&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=apps_profession_middle_ages&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=initial-notifications-data&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=element_shown&elementName=target_employer_banner&employerId=12920777&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=vacancy_header&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=element_shown&elementName=vacancy_header&conditionsShown=city%2Cmetro%2Caddress%2Cexperience%2Cschedule%2Cemployment%2Chours%2Cformat%2Cpublish_date%2Cviewing_count&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828/1?page-url=goal%3A%2F%2Ftula.hh.ru%2Fapplicant_view-vacancy&page-ref=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Ac"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743/1?page-url=goal%3A%2F%2Ftula.hh.ru%2Fapplicant_view-vacancy&page-ref=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637/1?page-url=goal%3A%2F%2Ftula.hh.ru%2Fapplicant_view-vacancy&page-ref=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://widget-api.uxfeedback.ru/v7/widgets/vipcyfobvmjpxs33c0nszyyl?uid=1ef05460-fe0e-11f1-8f3d-65d3fb529632&uidType=old&firstVisit=false"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=element_shown&elementName=target_employer_banner&employerId=12920777&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=vacancy_header&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=element_shown&elementName=vacancy_header&conditionsShown=city%2Cmetro%2Caddress%2Cexperience%2Cschedule%2Cemployment%2Chours%2Cformat%2Cpublish_date%2Cviewing_count&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=fingerprinting_done&executionTime=16.30000001192093&device_memory=16&hardware_concurrency=8&effective_type=4g&rtt=50&downlink=10&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&fingerprintFull=a669b04c23901de9dbd56cd92d5640bf&userType=applicant&requestId=1797970042621610e152fd54962c0004&hhid=183797827&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=fingerprinting_done&executionTime=16.30000001192093&device_memory=16&hardware_concurrency=8&effective_type=4g&rtt=50&downlink=10&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&fingerprintFull=a669b04c23901de9dbd56cd92d5640bf&userType=applicant&requestId=1797970042621610e152fd54962c0004&hhid=183797827&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=vacancy_feedback_response_result&screenShow=False&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=vacancy_feedback_response_result&screenShow=False&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=exp_38169_lm_applicant&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=user_in_experiment_check&source=xhh-js&not_in_experiment=exp_38169_lm_applicant&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://adsrv.hh.ru/hb/bids"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://adsrv.hh.ru/hb/bids"
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=1309291460&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.209%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867314700583&hittoken=1797970043_"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867580776743&hittoken=179797004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867819590172&hittoken=179797004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867580776743&hittoken=179797004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867314700583&hittoken=1797970043_"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743/1?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&uah=chu%0A%22Google%20Chrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Aarm%0Achb%0A64%0Achf%0A159.0.8154.113%0Achl%0A%22Google%20Chrome%22%3Bv%3D%22159.0.8154.113%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.113%22%0Achm%0A%3F0%0Achp%0AmacOS%0Achv%0A27.2.1&hidv2=7629135867819590172&hittoken=179797004"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=1309291460&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.209%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C"
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=3343107923&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.285%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C"
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/event?ad-session-id=9354051797970045224&adfox-version=1&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&duid=1797947202926007964&efc=1&esc=0&hash=43cb9e4a7b20afe4&initial-engine-id=pqw&laas_region_id=p&lts=fvimxab&p1=didmi&p2=jmyv&p5=bkjftp&pm=cyz&pr=lrhkmsh&puid1=1913%3A1002%3A92%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=web_applicant_career_banner%3Ahh_pro_cjm_negotiations_b%3Aweb_hh_pro_cancellation_promo_b%3Asetka_search_banner_exp%3Aweb_vacancy_status%3Aweb"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/event?ad-session-id=9354051797970045224&adfox-version=1&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&duid=1797947202926007964&efc=1&esc=0&hash=43cb9e4a7b20afe4&initial-engine-id=pqw&laas_region_id=p&lts=fvimxab&p1=didmi&p2=jmyv&p5=bkjftp&pm=cyz&pr=lrhkmsh&puid1=1913%3A1002%3A92%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=web_applicant_career_banner%3Ahh_pro_cjm_negotiations_b%3Aweb_hh_pro_cancellation_promo_b%3Asetka_search_banner_exp%3Aweb_vacancy_status%3Aweb"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=3343107923&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.285%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C"
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=744400842&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.336%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C%"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://adsrv.hh.ru/hb/bids"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://adsrv.hh.ru/hb/bids"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=744400842&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.336%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C%"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/api/fl?u=340726d0-f3ff-11f1-9fd3-13b1210000001&cfidsgib-w-hh=xIiGcZ3GTbqB1TRpANUducG4GD7dJe3CegK0gC4dKl1cHu3V1yjLshpEp%2BcBJ0LPePfG%2F7Tphqefn3XJIyl8ZQ%2FUHdCcaNHV2xtTES%2Fty9iEXUWOljgAUusN%2F0pxi%2FRMn9KdtC1%2B3Y%2BCPUYaNQsxLTVyyP%2BxYg3qQQiLvy8%3D"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://tula.hh.ru/api/fl?u=340726d0-f3ff-11f1-9fd3-13b1210000001&cfidsgib-w-hh=xIiGcZ3GTbqB1TRpANUducG4GD7dJe3CegK0gC4dKl1cHu3V1yjLshpEp%2BcBJ0LPePfG%2F7Tphqefn3XJIyl8ZQ%2FUHdCcaNHV2xtTES%2Fty9iEXUWOljgAUusN%2F0pxi%2FRMn9KdtC1%2B3Y%2BCPUYaNQsxLTVyyP%2BxYg3qQQiLvy8%3D"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://adsrv.hh.ru/hb/bids"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://adsrv.hh.ru/hb/bids"
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=1960666452&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.824%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=1960666452&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.824%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C"
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=2823232283&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.992%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/getBulk/v2?pr=3603440107&pr1=2823232283&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&prr=&extid_loader=MTc5Nzk0NzIwMjkyNjAwNzk2NA%3D%3D&extid_tag_loader=tula.hh.ru&fa=&date=2026-12-22T23%3A07%3A25.992%2B03%3A00&pd=22&pw=2&pv=23&pdw=1680&pdh=1050&ylv=0.1307753&ybv=0.1307753&ytt=57724360458245&is-turbo=0&skip-token=&ad-session-id=9354051797970045224&layout-config=%7B%22win_width%22%3A1680%2C%22win_height%22%3A843%2C%22pixel_ratio%22%3A2%2C%22bandwidth%22%3A10%2C"
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/event?ad-session-id=9354051797970045224&adfox-version=1&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&duid=1797947202926007964&efc=1&esc=0&hash=f05700368b4abaf6&initial-engine-id=pqw&laas_region_id=p&lts=fvimxab&p1=didmi&p2=jmyv&p5=bkjftp&pm=cza&pr=lrhkmsh&puid1=1913%3A1002%3A92%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=web_applicant_career_banner%3Ahh_pro_cjm_negotiations_b%3Aweb_hh_pro_cancellation_promo_b%3Asetka_search_banner_exp%3Aweb_vacancy_status%3Aweb"
+  },
+  {
+   "kind": "response",
+   "status": 302,
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/event?ad-session-id=9354051797970045224&adfox-version=1&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&duid=1797947202926007964&efc=1&esc=0&hash=f05700368b4abaf6&initial-engine-id=pqw&laas_region_id=p&lts=fvimxab&p1=didmi&p2=jmyv&p5=bkjftp&pm=cza&pr=lrhkmsh&puid1=1913%3A1002%3A92%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=web_applicant_career_banner%3Ahh_pro_cjm_negotiations_b%3Aweb_hh_pro_cancellation_promo_b%3Asetka_search_banner_exp%3Aweb_vacancy_status%3Aweb"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/api/fl?u=340726d0-f3ff-11f1-9fd3-13b1210000001&cfidsgib-w-hh=G8HCVDb0SfCSlTnVisryCapAdPaqXM3Te50i%2Fk5GdCcv8LZhqZKsGBq7V6dBUpbNtbiTGQBZPGf9J1oN4ylmooCQ2tT0MLCFbUANSScnH%2FOre781A%2F4tmGWtmrqlGq0j9DRxZsOkPHGkBMHuPy%2B%2BZBOsL88hipfl4VznhCI%3D"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://tula.hh.ru/api/fl?u=340726d0-f3ff-11f1-9fd3-13b1210000001&cfidsgib-w-hh=G8HCVDb0SfCSlTnVisryCapAdPaqXM3Te50i%2Fk5GdCcv8LZhqZKsGBq7V6dBUpbNtbiTGQBZPGf9J1oN4ylmooCQ2tT0MLCFbUANSScnH%2FOre781A%2F4tmGWtmrqlGq0j9DRxZsOkPHGkBMHuPy%2B%2BZBOsL88hipfl4VznhCI%3D"
+  },
+  {
+   "kind": "request",
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/event?ad-session-id=9354051797970045224&adfox-version=1&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&duid=1797947202926007964&efc=1&esc=0&hash=15d56239c7a6b0b8&initial-engine-id=pqw&laas_region_id=p&lts=fvimxab&p1=didmi&p2=jmyv&p5=bkjftp&pm=bmn&pr=lrhkmsh&puid1=1913%3A1002%3A92%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=web_applicant_career_banner%3Ahh_pro_cjm_negotiations_b%3Aweb_hh_pro_cancellation_promo_b%3Asetka_search_banner_exp%3Aweb_vacancy_status%3Aweb"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "GET",
+   "url": "https://yandex.ru/adfox/400505/event?ad-session-id=9354051797970045224&adfox-version=1&dl=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&duid=1797947202926007964&efc=1&esc=0&hash=15d56239c7a6b0b8&initial-engine-id=pqw&laas_region_id=p&lts=fvimxab&p1=didmi&p2=jmyv&p5=bkjftp&pm=bmn&pr=lrhkmsh&puid1=1913%3A1002%3A92%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=web_applicant_career_banner%3Ahh_pro_cjm_negotiations_b%3Aweb_hh_pro_cancellation_promo_b%3Asetka_search_banner_exp%3Aweb_vacancy_status%3Aweb"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=web_performance&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=web_performance&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=sp_fingerprinting_done&executionTime=8539.700000017881&device_memory=16&hardware_concurrency=8&effective_type=4g&rtt=50&downlink=10&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&fingerprintSP=22ae503b5750936ab63438ca4c281c007df2bc79&userType=applicant&requestId=1797970042621610e152fd54962c0004&hhid=183797827&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&fingerprintSP=22ae503b5750936ab63438ca4c281c007df2bc79&userType=applicant&requestId=1797970042621610e152fd54962c0004&hhid=183797827&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "response",
+   "status": 204,
+   "method": "POST",
+   "url": "https://tula.hh.ru/anatskytics?active=true&activeTab=main&archived=false&disabled=false&hhtmFrom=&hhtmFromLabel=&hhtmSource=vacancy&hhtmSourceLabel=&isBrandingPreview=false&needFix=false&proxyServiceName=without-proxy&vacancyId=140541141&waiting=false&event=sp_fingerprinting_done&executionTime=8539.700000017881&device_memory=16&hardware_concurrency=8&effective_type=4g&rtt=50&downlink=10&originalRequestId=1797970042621610e152fd54962c0004"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&hidv2=7629135867314700583&hittoken=1797970043_f639070928a891e1dbe4e7dab2282bd3251ef236894eade599db41098a5e63d2&browser-info=nb%3A1%3Acl%3A29%3Aar%3A1%3Avf%3Alu6tp7mopblvfgoy3xhs4vdxvjx6n%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A1%3Adp%3A1%3Als%3A804851759000%3Ahid%3A563839145%3Az%3A180%3Ai%3A20261222230738%3Aet%3A1797970059%3Aetms%3A1797970058725%3Ac%3A1%3Arn%3A324541631%3Arqn%3A50"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&hidv2=7629135867580776743&hittoken=1797970043_222c0f115f3df01469a496ceee68e1986da7242f07464d0b6f8b21e2218c7be9&browser-info=nb%3A1%3Acl%3A33%3Aar%3A1%3Avf%3Alu6tp7mopblvfgoy3xhs4vdxvjx6n%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A2%3Adp%3A1%3Als%3A1506154511113%3Ahid%3A563839145%3Az%3A180%3Ai%3A20261222230738%3Aet%3A1797970059%3Aetms%3A1797970058727%3Ac%3A1%3Arn%3A628759880%3Arqn%3"
+  },
+  {
+   "kind": "request",
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&hidv2=7629135867819590172&hittoken=1797970043_9eaecd56829b810c7ebbd4d39efca11cd6806a999c40ac8f3e5145bfaf4dd757&browser-info=nb%3A1%3Acl%3A35%3Aar%3A1%3Avf%3Alu6tp7mopblvfgoy3xhs4vdxvjx6n%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A3%3Adp%3A1%3Als%3A20179328176%3Ahid%3A563839145%3Az%3A180%3Ai%3A20261222230738%3Aet%3A1797970059%3Aetms%3A1797970058728%3Ac%3A1%3Arn%3A613516775%3Arqn%3A5"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/156828?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&hidv2=7629135867314700583&hittoken=1797970043_f639070928a891e1dbe4e7dab2282bd3251ef236894eade599db41098a5e63d2&browser-info=nb%3A1%3Acl%3A29%3Aar%3A1%3Avf%3Alu6tp7mopblvfgoy3xhs4vdxvjx6n%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A1%3Adp%3A1%3Als%3A804851759000%3Ahid%3A563839145%3Az%3A180%3Ai%3A20261222230738%3Aet%3A1797970059%3Aetms%3A1797970058725%3Ac%3A1%3Arn%3A324541631%3Arqn%3A50"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/93250637?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&hidv2=7629135867580776743&hittoken=1797970043_222c0f115f3df01469a496ceee68e1986da7242f07464d0b6f8b21e2218c7be9&browser-info=nb%3A1%3Acl%3A33%3Aar%3A1%3Avf%3Alu6tp7mopblvfgoy3xhs4vdxvjx6n%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A2%3Adp%3A1%3Als%3A1506154511113%3Ahid%3A563839145%3Az%3A180%3Ai%3A20261222230738%3Aet%3A1797970059%3Aetms%3A1797970058727%3Ac%3A1%3Arn%3A628759880%3Arqn%3"
+  },
+  {
+   "kind": "response",
+   "status": 200,
+   "method": "POST",
+   "url": "https://mc.yandex.ru/watch/83135743?page-url=https%3A%2F%2Ftula.hh.ru%2Fvacancy%2F140541141&charset=utf-8&hidv2=7629135867819590172&hittoken=1797970043_9eaecd56829b810c7ebbd4d39efca11cd6806a999c40ac8f3e5145bfaf4dd757&browser-info=nb%3A1%3Acl%3A35%3Aar%3A1%3Avf%3Alu6tp7mopblvfgoy3xhs4vdxvjx6n%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A3%3Adp%3A1%3Als%3A20179328176%3Ahid%3A563839145%3Az%3A180%3Ai%3A20261222230738%3Aet%3A1797970059%3Aetms%3A1797970058728%3Ac%3A1%3Arn%3A613516775%3Arqn%3A5"
+  }
+ ],
+ "state": {
+  "url": "https://tula.hh.ru/vacancy/140541141",
+  "already": true,
+  "sent": false,
+  "settingsVisible": false,
+  "captcha": false,
+  "captchaDialog": false,
+  "toggle": false,
+  "letterTa": false,
+  "submit": false,
+  "submitDisabled": null,
+  "tasks": [],
+  "onResp": false,
+  "snippet": "Резюме и профиль\n99+\nОтклики\nПодработка\nСервисы\nКарьера\nПомощь\nПоиск\nТула\nСоздать резюме\nОпубликована 22.12.2026\n·\nСейчас смотрят 10 человек\nMiddle QA Engineer\nуровень дохода не указан\nГде работать\n\nМинск   ·   улица Якуба Коласа, 37   Академия наук и ещё 3\n  \nНа карте\n\nГрафик\n\nПолная занятость   ·   График 5/2   ·   Рабочие часы 8\n\nУсловия\n\nОпыт 1–3 года   ·   Трудовой договор   ·   Удалённо\n\nВы откликнулись\nЧат\n\nНаша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений.\n\nТехнологический стек:\n\nJava 17+\nSpring Boot\nApache Kafka\nHTTP, WebSocket (реализация и протокол)\nnoSQL databases (Redis, Cassandra)\nDocker / Kubernetes\nREST / gRPC\n\nЗадачи:\n\nРазрабатывать тест-кейсы для API и Web\nПроводить ручное тестирование, в будущем переходить на автоматизацию тестирования.\nАнализировать метрики покрытия и стабильности, искать узкие места, оптимизировать процессы.\nВлиять на подходы к качеству и процессы в разработке ПО\n\nТребования:\n\nОпыт участия в разработке решений для бирж, банков.\nЖелателен опыт работы с блочейн технологиями, криптой.\nОпыт работы с полным тестовым циклом от анализа требований до релиза и регресс-тестирования\nУмение анализировать бизнес и функциональные требов"
+ }
+}

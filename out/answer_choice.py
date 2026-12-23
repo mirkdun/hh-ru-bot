@@ -7,7 +7,8 @@ import json
 import sys
 import time
 
-sys.path.insert(0, "/home/ubuntu/hh_bot")
+import os
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 from bot.session import HhSession
 from bot import respond as respond_mod
 

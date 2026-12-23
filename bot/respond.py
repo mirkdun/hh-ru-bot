@@ -159,10 +159,54 @@ def _answer_for(question, answers):
     return answers.get("default", "")
 
 
-def respond(page, vacancy_id, resume_hash, letter, answers=None, timeout_ms=30000):
+def _open_via_vacancy_page(page, vacancy_id, timeout_ms=30000):
+    """Открыть форму через кнопку вакансии и подтвердить foreign/relocation warning, если он есть."""
+    try:
+        page.goto(f"https://hh.ru/vacancy/{vacancy_id}", wait_until="domcontentloaded", timeout=timeout_ms)
+        page.wait_for_timeout(2500)
+        try:
+            cookie = page.query_selector('button[data-qa="cookies-policy-informer-accept"]')
+            if cookie:
+                cookie.click(timeout=1200)
+                page.wait_for_timeout(500)
+        except Exception:
+            pass
+        def first_visible(selector):
+            for el in page.query_selector_all(selector):
+                try:
+                    if el.is_visible():
+                        return el
+                except Exception:
+                    pass
+            return None
+
+        link = first_visible('[data-qa="vacancy-response-link-top"]')
+        if not link:
+            return False, "response link not found on vacancy page"
+        link.click(timeout=5000)
+        page.wait_for_timeout(2200)
+        confirm = first_visible('button[data-qa="relocation-warning-confirm"]')
+        if confirm:
+            confirm.click(timeout=5000)
+            page.wait_for_timeout(1800)
+            # hh закрывает warning без перехода: после подтверждения нужно повторно нажать «Откликнуться»
+            if "/vacancy/" in page.url:
+                link = first_visible('[data-qa="vacancy-response-link-top"]')
+                if link:
+                    link.click(timeout=5000)
+                    page.wait_for_timeout(3500)
+        return True, ""
+    except Exception as e:
+        return False, str(e)[:180]
+
+
+def respond(page, vacancy_id, resume_hash, letter, answers=None, timeout_ms=30000, employer_id=None):
     """Отклик на вакансию через веб-форму. Возвращает dict со статусом."""
     answers = answers or {}
     url = f"https://hh.ru/applicant/vacancy_response?vacancyId={vacancy_id}&resumeHash={resume_hash}"
+    if employer_id:
+        url += f"&employerId={employer_id}"
+    url += "&hhtmFrom=vacancy"
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
     except Exception as e:
@@ -185,7 +229,18 @@ def respond(page, vacancy_id, resume_hash, letter, answers=None, timeout_ms=3000
     if not st.get("onResp"):
         if st.get("already"):
             return {"status": "already", "detail": "redirected, already responded"}
-        return {"status": "no_form", "detail": f"redirected to {st.get('url','')[:80]}"}
+        opened, open_detail = _open_via_vacancy_page(page, vacancy_id, timeout_ms=timeout_ms)
+        if opened:
+            for attempt in range(3):
+                page.wait_for_timeout(2500)
+                st = _state(page)
+                if st.get("error"):
+                    return {"status": "error", "detail": st["error"]}
+                if st.get("onResp") or st.get("already"):
+                    break
+        if not st.get("onResp"):
+            suffix = f"; vacancy-page open failed: {open_detail}" if open_detail else ""
+            return {"status": "no_form", "detail": f"redirected to {st.get('url','')[:80]}{suffix}"}
 
     if st.get("already"):
         return {"status": "already", "detail": "already responded"}

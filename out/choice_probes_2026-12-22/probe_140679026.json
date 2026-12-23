@@ -1,0 +1,19 @@
+{
+ "url": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140679026&resumeHash=be85e523ff0f84f85d0039ed1f6f5238573166",
+ "totalNames": 1,
+ "groups": [
+  {
+   "name": "task_288902371",
+   "type": "radio",
+   "count": 5,
+   "q": "С чего начинается SQL запрос? SELECT def 0x010F OR 1-1 Свой вариант",
+   "opts": [
+    "SELECT",
+    "def",
+    "0x010F",
+    "OR 1-1",
+    "Свой вариант"
+   ]
+  }
+ ]
+}

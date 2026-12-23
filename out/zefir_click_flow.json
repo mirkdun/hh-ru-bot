@@ -1,0 +1,1752 @@
+{
+ "clicked": true,
+ "confirm_clicked": {
+  "qa": "relocation-warning-confirm",
+  "text": "Все равно откликнуться"
+ },
+ "before": {
+  "url": "https://tula.hh.ru/vacancy/140541141",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрят 11 человек Middle QA Engineer уровень дохода не указан Где работать Минск · улица Якуба Коласа, 37 Академия наук и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Откликнуться Наша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений. Технологический стек: Java 17+ Spring Boot Apache Kafka HTTP, WebSocket (реализация и протокол) noSQL databases (Redis, Cassandra) Docker / Kubernetes REST / gRPC Задачи: Разрабатывать тест-кейсы для API и Web Проводить ручное тестирование, в будущем переходить на автоматизацию тестирования. Анализировать метрики покрытия и стабильности, искать узкие места, оптимизировать процессы. Влиять на подходы к качеству и процессы в разработке ПО Требования: Опыт участия в разработке решений для бирж, банков. Желателен опыт работы с блочейн технологиями, криптой. Опыт работы с полным тестовым циклом от анализа требований до релиза и регресс-тестирования Умение анализировать бизнес и функциональные требования и приводить свои решения Опыт составления и поддержания актуальности сценариев тестирования, разработки тестовой документации (тест-кейсы, ПМИ, инструкции, справочная информация в confluence) Умение отделять баги фронта от бэка, понимание принципов работы API (REST, gRPC, webSocket), понимание форматов передач данных (JSON, XML) и путей (XPATH) Опыт работы с программами для доступа к API (swagger, postman, curl…) Опыт работы с БД и знание SQL на уровне написания несложных скриптов Опыт работы с системами контроля версий (git) Опыт работы с системами контейнеризации Опыт работы с брокером сообщений Kafka Опыт тестирования микросервис",
+  "buttons": [
+   {
+    "tag": "A",
+    "text": "Резюме и профиль 99+",
+    "qa": "profileAndResumes-button",
+    "href": "https://tula.hh.ru/applicant/profile/me",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "qa": "vacancyResponses-button",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Подработка",
+    "qa": "partTime-button",
+    "href": "https://tula.hh.ru/search/vacancy?employment_form=PROJECT&work_format=ON_SITE&work_format=REMOTE&work_format=FIELD_WORK&work_schedule_by_days=FOUR_ON_THREE_OFF&work_schedule_by_days=FOUR_ON_TWO_OFF&work_schedule_by_days=THREE_ON_THREE_OFF&work_schedule_by_days=THREE_ON_TWO_OFF&work_schedule_by_days=TWO_ON_TWO_OFF&work_schedule_by_days=TWO_ON_ONE_OFF&work_schedule_by_days=ONE_ON_THREE_OFF&work_schedule_by_days=ONE_ON_TWO_OFF&work_schedule_by_days=WEEKEND&work_schedule_by_days=FLEXIBLE",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Сервисы",
+    "qa": "allServices-button",
+    "href": "https://tula.hh.ru/services",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Карьера",
+    "qa": "careerhhru-button",
+    "href": "https://career.hh.ru/?hhtmFrom=vacancy&hhtmFromLabel=header",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Помощь",
+    "qa": "help-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Поиск",
+    "qa": "searchVacancy-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Тула",
+    "qa": "geoSwitcher-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Создать резюме",
+    "qa": "mainmenu_createResume",
+    "href": "https://tula.hh.ru/applicant/resumes/new?hhtmFrom=vacancy&hhtmFromLabel=create_resume_header",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Академия наук",
+    "qa": "link",
+    "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "На карте",
+    "qa": "vacancy-header-map-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "qa": "vacancy-response-link-top",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140541141&employerId=12920777&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Сколько займёт дорога",
+    "qa": "vacancy-route-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Академия наук",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Парк Челюскинцев",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/park_cheluskintsev",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Площадь Победы",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/ploshad_pobedy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Площадь Якуба Коласа",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/ploshad_ya_kolasa",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "qa": "vacancy-response-link-top",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140541141&employerId=12920777&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Пожаловаться на вакансию",
+    "qa": "employer-vacancy-complain-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Посмотреть курсы",
+    "qa": "cp-entrypoint__banner--link",
+    "href": "https://career.hh.ru/courses?category=COURSES&purpose=SKILL&professionIds=72&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по тестированию ПО",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu_po",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по тестированию",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "QA engineer",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/qa_engineer",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "QA специалист-тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/qa-spetsialist-testirovschik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер-тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener-testirovschik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/testirovshik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "QA инженер-тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/qa-inzhener-testirovschik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Test automation engineer",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/test-automation-engineer",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по тестированию мобильных приложений",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener-po-testirovaniyu-mobilnyh-prilozhenij",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по автоматизации тестирования",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener-po-avtomatizatsii-testirovaniya",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ЗАО ЗефирГлобал",
+    "qa": "vacancy-company-name",
+    "href": "https://tula.hh.ru/employer/12920777?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Хочу тут работать",
+    "qa": "vacancy-company__want-work-here",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Главный разработчик процессинга (Java) з/п не указана",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancy/140320161?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Азиатско-Тихоокеанский Банк",
+    "qa": "link",
+    "href": "https://tula.hh.ru/employer/176941?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Тестировщик-Автоматизатор/AQA (SDET) з/п не указана",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancy/140857330?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ИЦ АЙ-ТЕКО",
+    "qa": "link",
+    "href": "https://tula.hh.ru/employer/872178?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Еще 985 подходящих вакансий",
+    "qa": "related-vacancies-link",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "О компании",
+    "qa": "footer_copyright",
+    "href": "https://tula.hh.ru/article/28?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Наши вакансии",
+    "qa": "footer_hhCompanyInfo",
+    "href": "https://tula.hh.ru/employer/1455?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Реклама на сайте",
+    "qa": "footer_advertisingDescription",
+    "href": "https://tula.hh.ru/article/promoproducts?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Требования к ПО",
+    "qa": "footer_hardwareRequirements",
+    "href": "https://tula.hh.ru/article/176?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Безопасный HeadHunter",
+    "qa": "footer_safety",
+    "href": "https://tula.hh.ru/safety?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "HeadHunter API",
+    "qa": "footer_api",
+    "href": "https://dev.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Партнерам",
+    "qa": "footer_partners",
+    "href": "https://tula.hh.ru/partners?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инвесторам",
+    "qa": "footer_investor",
+    "href": "https://investor.hh.ru/",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Каталог компаний",
+    "qa": "footer_employersSearch",
+    "href": "https://tula.hh.ru/employers_company?hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Поиск по вакансиям в Туле",
+    "qa": "footer_vacancySearchCatalogListMainWithArea",
+    "href": "https://tula.hh.ru/vacancies",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Сетка: соцсеть для нетворкинга",
+    "qa": "footer_setkaFooter",
+    "href": "https://setka.ru/",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "hh PRO",
+    "qa": "footer_hhpro",
+    "href": "https://tula.hh.ru/applicant-services/hhpro?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Готовое резюме",
+    "qa": "footer_expertresume",
+    "href": "https://tula.hh.ru/article/expert_resume?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Все сервисы",
+    "qa": "footer_allServices",
+    "href": "https://tula.hh.ru/services?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Хочу у вас работать",
+    "qa": "footer_wantwork",
+    "href": "https://tula.hh.ru/applicant-services/hhpro?rte=true&from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Производственный календарь",
+    "qa": "footer_calendar",
+    "href": "https://tula.hh.ru/calendar?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Экспертная рекомендация",
+    "qa": "footer_resumeAudit",
+    "href": "https://tula.hh.ru/article/resume_audit?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Блог",
+    "qa": "footer_blog",
+    "href": "https://hh.ru/blog?from=footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "О компаниях в игровой форме",
+    "qa": "footer_blogSpecialProjects",
+    "href": "https://tula.hh.ru/articles/guide-to-companies/special-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Жизнь в компании",
+    "qa": "footer_articlesInsider",
+    "href": "https://tula.hh.ru/articles/guide-to-companies/insider?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ИТ-проекты",
+    "qa": "footer_itproject",
+    "href": "https://tula.hh.ru/articles/guide-to-companies/it-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Рейтинг работодателей России",
+    "qa": "footer_employersRating",
+    "href": "https://rating.hh.ru/poll?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Карьера для молодых специалистов",
+    "qa": "footer_career",
+    "href": "https://tula.hh.ru/youth_vacancies?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Школа программистов",
+    "qa": "footer_school",
+    "href": "http://school.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Карьера в некоммерческих организациях",
+    "qa": "footer_careerInNKO",
+    "href": "https://nko.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Этика и комплаенс",
+    "qa": "footer_compliance",
+    "href": "https://tula.hh.ru/article/compliance?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Оказание услуг",
+    "qa": "footer_conditions",
+    "href": "https://tula.hh.ru/conditions?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Использование сайтов",
+    "qa": "footer_terms",
+    "href": "https://tula.hh.ru/terms?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Защита персональных данных",
+    "qa": "footer_dataProtection",
+    "href": "https://tula.hh.ru/article/personal_data?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Пользовательское соглашение",
+    "qa": "footer_agreement",
+    "href": "https://tula.hh.ru/account/agreement?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ИТ аккредитация",
+    "qa": "footer_itAccreditation",
+    "href": "https://tula.hh.ru/article/it-accreditation?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "применяются рекомендательные технологии",
+    "qa": "",
+    "href": "https://tula.hh.ru/article/recommendation_technologies?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Русский",
+    "qa": "lang-switch-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   }
+  ]
+ },
+ "after_click": {
+  "url": "https://tula.hh.ru/vacancy/140541141",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрят 11 человек Middle QA Engineer уровень дохода не указан Где работать Минск · улица Якуба Коласа, 37 Академия наук и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Откликнуться Наша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений. Технологический стек: Java 17+ Spring Boot Apache Kafka HTTP, WebSocket (реализация и протокол) noSQL databases (Redis, Cassandra) Docker / Kubernetes REST / gRPC Задачи: Разрабатывать тест-кейсы для API и Web Проводить ручное тестирование, в будущем переходить на автоматизацию тестирования. Анализировать метрики покрытия и стабильности, искать узкие места, оптимизировать процессы. Влиять на подходы к качеству и процессы в разработке ПО Требования: Опыт участия в разработке решений для бирж, банков. Желателен опыт работы с блочейн технологиями, криптой. Опыт работы с полным тестовым циклом от анализа требований до релиза и регресс-тестирования Умение анализировать бизнес и функциональные требования и приводить свои решения Опыт составления и поддержания актуальности сценариев тестирования, разработки тестовой документации (тест-кейсы, ПМИ, инструкции, справочная информация в confluence) Умение отделять баги фронта от бэка, понимание принципов работы API (REST, gRPC, webSocket), понимание форматов передач данных (JSON, XML) и путей (XPATH) Опыт работы с программами для доступа к API (swagger, postman, curl…) Опыт работы с БД и знание SQL на уровне написания несложных скриптов Опыт работы с системами контроля версий (git) Опыт работы с системами контейнеризации Опыт работы с брокером сообщений Kafka Опыт тестирования микросервис",
+  "buttons": [
+   {
+    "tag": "A",
+    "text": "Резюме и профиль 99+",
+    "qa": "profileAndResumes-button",
+    "href": "https://tula.hh.ru/applicant/profile/me",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "qa": "vacancyResponses-button",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Подработка",
+    "qa": "partTime-button",
+    "href": "https://tula.hh.ru/search/vacancy?employment_form=PROJECT&work_format=ON_SITE&work_format=REMOTE&work_format=FIELD_WORK&work_schedule_by_days=FOUR_ON_THREE_OFF&work_schedule_by_days=FOUR_ON_TWO_OFF&work_schedule_by_days=THREE_ON_THREE_OFF&work_schedule_by_days=THREE_ON_TWO_OFF&work_schedule_by_days=TWO_ON_TWO_OFF&work_schedule_by_days=TWO_ON_ONE_OFF&work_schedule_by_days=ONE_ON_THREE_OFF&work_schedule_by_days=ONE_ON_TWO_OFF&work_schedule_by_days=WEEKEND&work_schedule_by_days=FLEXIBLE",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Сервисы",
+    "qa": "allServices-button",
+    "href": "https://tula.hh.ru/services",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Карьера",
+    "qa": "careerhhru-button",
+    "href": "https://career.hh.ru/?hhtmFrom=vacancy&hhtmFromLabel=header",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Помощь",
+    "qa": "help-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Поиск",
+    "qa": "searchVacancy-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Тула",
+    "qa": "geoSwitcher-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Создать резюме",
+    "qa": "mainmenu_createResume",
+    "href": "https://tula.hh.ru/applicant/resumes/new?hhtmFrom=vacancy&hhtmFromLabel=create_resume_header",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Академия наук",
+    "qa": "link",
+    "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "На карте",
+    "qa": "vacancy-header-map-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "qa": "vacancy-response-link-top",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140541141&employerId=12920777&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Сколько займёт дорога",
+    "qa": "vacancy-route-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Академия наук",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Парк Челюскинцев",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/park_cheluskintsev",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Площадь Победы",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/ploshad_pobedy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Площадь Якуба Коласа",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/ploshad_ya_kolasa",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "qa": "vacancy-response-link-top",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140541141&employerId=12920777&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Пожаловаться на вакансию",
+    "qa": "employer-vacancy-complain-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Посмотреть курсы",
+    "qa": "cp-entrypoint__banner--link",
+    "href": "https://career.hh.ru/courses?category=COURSES&purpose=SKILL&professionIds=72&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по тестированию ПО",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu_po",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по тестированию",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "QA engineer",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/qa_engineer",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "QA специалист-тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/qa-spetsialist-testirovschik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер-тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener-testirovschik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/testirovshik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "QA инженер-тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/qa-inzhener-testirovschik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Test automation engineer",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/test-automation-engineer",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по тестированию мобильных приложений",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener-po-testirovaniyu-mobilnyh-prilozhenij",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по автоматизации тестирования",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener-po-avtomatizatsii-testirovaniya",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ЗАО ЗефирГлобал",
+    "qa": "vacancy-company-name",
+    "href": "https://tula.hh.ru/employer/12920777?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Хочу тут работать",
+    "qa": "vacancy-company__want-work-here",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Главный разработчик процессинга (Java) з/п не указана",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancy/140320161?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Азиатско-Тихоокеанский Банк",
+    "qa": "link",
+    "href": "https://tula.hh.ru/employer/176941?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Тестировщик-Автоматизатор/AQA (SDET) з/п не указана",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancy/140857330?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ИЦ АЙ-ТЕКО",
+    "qa": "link",
+    "href": "https://tula.hh.ru/employer/872178?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Еще 985 подходящих вакансий",
+    "qa": "related-vacancies-link",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "О компании",
+    "qa": "footer_copyright",
+    "href": "https://tula.hh.ru/article/28?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Наши вакансии",
+    "qa": "footer_hhCompanyInfo",
+    "href": "https://tula.hh.ru/employer/1455?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Реклама на сайте",
+    "qa": "footer_advertisingDescription",
+    "href": "https://tula.hh.ru/article/promoproducts?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Требования к ПО",
+    "qa": "footer_hardwareRequirements",
+    "href": "https://tula.hh.ru/article/176?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Безопасный HeadHunter",
+    "qa": "footer_safety",
+    "href": "https://tula.hh.ru/safety?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "HeadHunter API",
+    "qa": "footer_api",
+    "href": "https://dev.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Партнерам",
+    "qa": "footer_partners",
+    "href": "https://tula.hh.ru/partners?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инвесторам",
+    "qa": "footer_investor",
+    "href": "https://investor.hh.ru/",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Каталог компаний",
+    "qa": "footer_employersSearch",
+    "href": "https://tula.hh.ru/employers_company?hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Поиск по вакансиям в Туле",
+    "qa": "footer_vacancySearchCatalogListMainWithArea",
+    "href": "https://tula.hh.ru/vacancies",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Сетка: соцсеть для нетворкинга",
+    "qa": "footer_setkaFooter",
+    "href": "https://setka.ru/",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "hh PRO",
+    "qa": "footer_hhpro",
+    "href": "https://tula.hh.ru/applicant-services/hhpro?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Готовое резюме",
+    "qa": "footer_expertresume",
+    "href": "https://tula.hh.ru/article/expert_resume?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Все сервисы",
+    "qa": "footer_allServices",
+    "href": "https://tula.hh.ru/services?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Хочу у вас работать",
+    "qa": "footer_wantwork",
+    "href": "https://tula.hh.ru/applicant-services/hhpro?rte=true&from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Производственный календарь",
+    "qa": "footer_calendar",
+    "href": "https://tula.hh.ru/calendar?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Экспертная рекомендация",
+    "qa": "footer_resumeAudit",
+    "href": "https://tula.hh.ru/article/resume_audit?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Блог",
+    "qa": "footer_blog",
+    "href": "https://hh.ru/blog?from=footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "О компаниях в игровой форме",
+    "qa": "footer_blogSpecialProjects",
+    "href": "https://tula.hh.ru/articles/guide-to-companies/special-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Жизнь в компании",
+    "qa": "footer_articlesInsider",
+    "href": "https://tula.hh.ru/articles/guide-to-companies/insider?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ИТ-проекты",
+    "qa": "footer_itproject",
+    "href": "https://tula.hh.ru/articles/guide-to-companies/it-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Рейтинг работодателей России",
+    "qa": "footer_employersRating",
+    "href": "https://rating.hh.ru/poll?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Карьера для молодых специалистов",
+    "qa": "footer_career",
+    "href": "https://tula.hh.ru/youth_vacancies?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Школа программистов",
+    "qa": "footer_school",
+    "href": "http://school.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Карьера в некоммерческих организациях",
+    "qa": "footer_careerInNKO",
+    "href": "https://nko.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Этика и комплаенс",
+    "qa": "footer_compliance",
+    "href": "https://tula.hh.ru/article/compliance?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Оказание услуг",
+    "qa": "footer_conditions",
+    "href": "https://tula.hh.ru/conditions?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Использование сайтов",
+    "qa": "footer_terms",
+    "href": "https://tula.hh.ru/terms?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Защита персональных данных",
+    "qa": "footer_dataProtection",
+    "href": "https://tula.hh.ru/article/personal_data?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Пользовательское соглашение",
+    "qa": "footer_agreement",
+    "href": "https://tula.hh.ru/account/agreement?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ИТ аккредитация",
+    "qa": "footer_itAccreditation",
+    "href": "https://tula.hh.ru/article/it-accreditation?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "применяются рекомендательные технологии",
+    "qa": "",
+    "href": "https://tula.hh.ru/article/recommendation_technologies?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Русский",
+    "qa": "lang-switch-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Все равно откликнуться",
+    "qa": "relocation-warning-confirm",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Отменить",
+    "qa": "relocation-warning-abort",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   }
+  ]
+ },
+ "after_confirm": {
+  "url": "https://tula.hh.ru/vacancy/140541141",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрят 11 человек Middle QA Engineer уровень дохода не указан Где работать Минск · улица Якуба Коласа, 37 Академия наук и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Откликнуться Наша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений. Технологический стек: Java 17+ Spring Boot Apache Kafka HTTP, WebSocket (реализация и протокол) noSQL databases (Redis, Cassandra) Docker / Kubernetes REST / gRPC Задачи: Разрабатывать тест-кейсы для API и Web Проводить ручное тестирование, в будущем переходить на автоматизацию тестирования. Анализировать метрики покрытия и стабильности, искать узкие места, оптимизировать процессы. Влиять на подходы к качеству и процессы в разработке ПО Требования: Опыт участия в разработке решений для бирж, банков. Желателен опыт работы с блочейн технологиями, криптой. Опыт работы с полным тестовым циклом от анализа требований до релиза и регресс-тестирования Умение анализировать бизнес и функциональные требования и приводить свои решения Опыт составления и поддержания актуальности сценариев тестирования, разработки тестовой документации (тест-кейсы, ПМИ, инструкции, справочная информация в confluence) Умение отделять баги фронта от бэка, понимание принципов работы API (REST, gRPC, webSocket), понимание форматов передач данных (JSON, XML) и путей (XPATH) Опыт работы с программами для доступа к API (swagger, postman, curl…) Опыт работы с БД и знание SQL на уровне написания несложных скриптов Опыт работы с системами контроля версий (git) Опыт работы с системами контейнеризации Опыт работы с брокером сообщений Kafka Опыт тестирования микросервис",
+  "buttons": [
+   {
+    "tag": "A",
+    "text": "Резюме и профиль 99+",
+    "qa": "profileAndResumes-button",
+    "href": "https://tula.hh.ru/applicant/profile/me",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "qa": "vacancyResponses-button",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Подработка",
+    "qa": "partTime-button",
+    "href": "https://tula.hh.ru/search/vacancy?employment_form=PROJECT&work_format=ON_SITE&work_format=REMOTE&work_format=FIELD_WORK&work_schedule_by_days=FOUR_ON_THREE_OFF&work_schedule_by_days=FOUR_ON_TWO_OFF&work_schedule_by_days=THREE_ON_THREE_OFF&work_schedule_by_days=THREE_ON_TWO_OFF&work_schedule_by_days=TWO_ON_TWO_OFF&work_schedule_by_days=TWO_ON_ONE_OFF&work_schedule_by_days=ONE_ON_THREE_OFF&work_schedule_by_days=ONE_ON_TWO_OFF&work_schedule_by_days=WEEKEND&work_schedule_by_days=FLEXIBLE",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Сервисы",
+    "qa": "allServices-button",
+    "href": "https://tula.hh.ru/services",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Карьера",
+    "qa": "careerhhru-button",
+    "href": "https://career.hh.ru/?hhtmFrom=vacancy&hhtmFromLabel=header",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Помощь",
+    "qa": "help-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Поиск",
+    "qa": "searchVacancy-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Тула",
+    "qa": "geoSwitcher-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Создать резюме",
+    "qa": "mainmenu_createResume",
+    "href": "https://tula.hh.ru/applicant/resumes/new?hhtmFrom=vacancy&hhtmFromLabel=create_resume_header",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Академия наук",
+    "qa": "link",
+    "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "На карте",
+    "qa": "vacancy-header-map-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "qa": "vacancy-response-link-top",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140541141&employerId=12920777&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Сколько займёт дорога",
+    "qa": "vacancy-route-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Академия наук",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/akademiya_nauk",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Парк Челюскинцев",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/park_cheluskintsev",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Площадь Победы",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/ploshad_pobedy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Площадь Якуба Коласа",
+    "qa": "address-metro-station-name",
+    "href": "https://rabota.by/metro/moskovskaya/ploshad_ya_kolasa",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "qa": "vacancy-response-link-top",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140541141&employerId=12920777&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Пожаловаться на вакансию",
+    "qa": "employer-vacancy-complain-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Посмотреть курсы",
+    "qa": "cp-entrypoint__banner--link",
+    "href": "https://career.hh.ru/courses?category=COURSES&purpose=SKILL&professionIds=72&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по тестированию ПО",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu_po",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по тестированию",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener_po_testirovaniyu",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "QA engineer",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/qa_engineer",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "QA специалист-тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/qa-spetsialist-testirovschik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер-тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener-testirovschik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/testirovshik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "QA инженер-тестировщик",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/qa-inzhener-testirovschik",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Test automation engineer",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/test-automation-engineer",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по тестированию мобильных приложений",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener-po-testirovaniyu-mobilnyh-prilozhenij",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инженер по автоматизации тестирования",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancies/inzhener-po-avtomatizatsii-testirovaniya",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ЗАО ЗефирГлобал",
+    "qa": "vacancy-company-name",
+    "href": "https://tula.hh.ru/employer/12920777?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Хочу тут работать",
+    "qa": "vacancy-company__want-work-here",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Главный разработчик процессинга (Java) з/п не указана",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancy/140320161?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Азиатско-Тихоокеанский Банк",
+    "qa": "link",
+    "href": "https://tula.hh.ru/employer/176941?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Тестировщик-Автоматизатор/AQA (SDET) з/п не указана",
+    "qa": "link",
+    "href": "https://tula.hh.ru/vacancy/140857330?hhtmFromLabel=suitable_vacancies_sidebar&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ИЦ АЙ-ТЕКО",
+    "qa": "link",
+    "href": "https://tula.hh.ru/employer/872178?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Еще 985 подходящих вакансий",
+    "qa": "related-vacancies-link",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "О компании",
+    "qa": "footer_copyright",
+    "href": "https://tula.hh.ru/article/28?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Наши вакансии",
+    "qa": "footer_hhCompanyInfo",
+    "href": "https://tula.hh.ru/employer/1455?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Реклама на сайте",
+    "qa": "footer_advertisingDescription",
+    "href": "https://tula.hh.ru/article/promoproducts?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Требования к ПО",
+    "qa": "footer_hardwareRequirements",
+    "href": "https://tula.hh.ru/article/176?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Безопасный HeadHunter",
+    "qa": "footer_safety",
+    "href": "https://tula.hh.ru/safety?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "HeadHunter API",
+    "qa": "footer_api",
+    "href": "https://dev.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Партнерам",
+    "qa": "footer_partners",
+    "href": "https://tula.hh.ru/partners?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Инвесторам",
+    "qa": "footer_investor",
+    "href": "https://investor.hh.ru/",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Каталог компаний",
+    "qa": "footer_employersSearch",
+    "href": "https://tula.hh.ru/employers_company?hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Поиск по вакансиям в Туле",
+    "qa": "footer_vacancySearchCatalogListMainWithArea",
+    "href": "https://tula.hh.ru/vacancies",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Сетка: соцсеть для нетворкинга",
+    "qa": "footer_setkaFooter",
+    "href": "https://setka.ru/",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "hh PRO",
+    "qa": "footer_hhpro",
+    "href": "https://tula.hh.ru/applicant-services/hhpro?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Готовое резюме",
+    "qa": "footer_expertresume",
+    "href": "https://tula.hh.ru/article/expert_resume?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Все сервисы",
+    "qa": "footer_allServices",
+    "href": "https://tula.hh.ru/services?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Хочу у вас работать",
+    "qa": "footer_wantwork",
+    "href": "https://tula.hh.ru/applicant-services/hhpro?rte=true&from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Производственный календарь",
+    "qa": "footer_calendar",
+    "href": "https://tula.hh.ru/calendar?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Экспертная рекомендация",
+    "qa": "footer_resumeAudit",
+    "href": "https://tula.hh.ru/article/resume_audit?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Блог",
+    "qa": "footer_blog",
+    "href": "https://hh.ru/blog?from=footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "О компаниях в игровой форме",
+    "qa": "footer_blogSpecialProjects",
+    "href": "https://tula.hh.ru/articles/guide-to-companies/special-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Жизнь в компании",
+    "qa": "footer_articlesInsider",
+    "href": "https://tula.hh.ru/articles/guide-to-companies/insider?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ИТ-проекты",
+    "qa": "footer_itproject",
+    "href": "https://tula.hh.ru/articles/guide-to-companies/it-projects?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Рейтинг работодателей России",
+    "qa": "footer_employersRating",
+    "href": "https://rating.hh.ru/poll?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Карьера для молодых специалистов",
+    "qa": "footer_career",
+    "href": "https://tula.hh.ru/youth_vacancies?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Школа программистов",
+    "qa": "footer_school",
+    "href": "http://school.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Карьера в некоммерческих организациях",
+    "qa": "footer_careerInNKO",
+    "href": "https://nko.hh.ru/?utm_source=hh.ru&utm_medium=referral&utm_campaign=from_footer_new",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Этика и комплаенс",
+    "qa": "footer_compliance",
+    "href": "https://tula.hh.ru/article/compliance?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Оказание услуг",
+    "qa": "footer_conditions",
+    "href": "https://tula.hh.ru/conditions?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Использование сайтов",
+    "qa": "footer_terms",
+    "href": "https://tula.hh.ru/terms?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Защита персональных данных",
+    "qa": "footer_dataProtection",
+    "href": "https://tula.hh.ru/article/personal_data?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "Пользовательское соглашение",
+    "qa": "footer_agreement",
+    "href": "https://tula.hh.ru/account/agreement?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "ИТ аккредитация",
+    "qa": "footer_itAccreditation",
+    "href": "https://tula.hh.ru/article/it-accreditation?from=footer_new&hhtmFromLabel=footer_new&hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "A",
+    "text": "применяются рекомендательные технологии",
+    "qa": "",
+    "href": "https://tula.hh.ru/article/recommendation_technologies?hhtmFrom=vacancy",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Русский",
+    "qa": "lang-switch-button",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "English",
+    "qa": "captcha-language",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Отправить",
+    "qa": "",
+    "href": "",
+    "visible": true,
+    "disabled": false
+   }
+  ]
+ },
+ "state": {
+  "url": "https://tula.hh.ru/vacancy/140541141",
+  "already": false,
+  "sent": false,
+  "settingsVisible": false,
+  "captcha": true,
+  "captchaDialog": true,
+  "toggle": false,
+  "letterTa": false,
+  "submit": true,
+  "submitDisabled": false,
+  "tasks": [],
+  "onResp": false,
+  "snippet": "Резюме и профиль\n99+\nОтклики\nПодработка\nСервисы\nКарьера\nПомощь\nПоиск\nТула\nСоздать резюме\nОпубликована 22.12.2026\n·\nСейчас смотрят 11 человек\nMiddle QA Engineer\nуровень дохода не указан\nГде работать\n\nМинск   ·   улица Якуба Коласа, 37   Академия наук и ещё 3\n  \nНа карте\n\nГрафик\n\nПолная занятость   ·   График 5/2   ·   Рабочие часы 8\n\nУсловия\n\nОпыт 1–3 года   ·   Трудовой договор   ·   Удалённо\n\nОткликнуться\n\nНаша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений.\n\nТехнологический стек:\n\nJava 17+\nSpring Boot\nApache Kafka\nHTTP, WebSocket (реализация и протокол)\nnoSQL databases (Redis, Cassandra)\nDocker / Kubernetes\nREST / gRPC\n\nЗадачи:\n\nРазрабатывать тест-кейсы для API и Web\nПроводить ручное тестирование, в будущем переходить на автоматизацию тестирования.\nАнализировать метрики покрытия и стабильности, искать узкие места, оптимизировать процессы.\nВлиять на подходы к качеству и процессы в разработке ПО\n\nТребования:\n\nОпыт участия в разработке решений для бирж, банков.\nЖелателен опыт работы с блочейн технологиями, криптой.\nОпыт работы с полным тестовым циклом от анализа требований до релиза и регресс-тестирования\nУмение анализировать бизнес и функциональные требования и "
+ }
+}

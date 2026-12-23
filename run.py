@@ -137,10 +137,10 @@ def cmd_collect(cfg_path):
     return 0
 
 
-def respond_with_captcha(page, vid, resume_hash, letter, answers, log=print):
+def respond_with_captcha(page, vid, resume_hash, letter, answers, employer_id=None, log=print):
     """respond() с ожиданием ручного ввода капчи пользователем (до 2 попыток)."""
     for attempt in range(2):
-        res = respond_mod.respond(page, vid, resume_hash, letter, answers=answers)
+        res = respond_mod.respond(page, vid, resume_hash, letter, answers=answers, employer_id=employer_id)
         if res.get("status") != "captcha_required":
             return res
         log(f"  [CAPTCHA] {vid}: жду ввода кода от пользователя (до 8 мин)...")
@@ -213,7 +213,10 @@ def cmd_respond(cfg_path, approved_path, max_override=None):
             continue
 
         answers = cfg.get("answers", {})
-        res = respond_with_captcha(page, vid, cfg["profile"]["resume_hash"], letter, answers)
+        res = respond_with_captcha(
+            page, vid, cfg["profile"]["resume_hash"], letter, answers,
+            employer_id=item.get("companyId") or item.get("employerId")
+        )
         status = res.get("status")
         extra = ""
         if res.get("answered"):

@@ -1,0 +1,1832 @@
+{
+ "139799984": {
+  "url": "https://tula.hh.ru/vacancy/139799984",
+  "title": "Вакансия QA manual (в банк) в Санкт-Петербурге, работа в компании DCloud",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 24.11.2026 · Сейчас смотрят 3 человека QA manual (в банк) до 180 000 ₽ за месяц, на руки Где работать Санкт-Петербург График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вы откликнулись Чат Стек проекта: REST API, Swagger/OpenAPI, Postman, DevTools, Jira, TestIT/TFS, Insomnia, Kibana, SQL, PostgreSQL/MySQL, Kafka/RabbitMQ, CI/CD, Git/Bitbucket, Kubernetes/OpenShift. Команда: Вы будете работать в составе кросс-функциональной команды разработки, тесно взаимодействуя с аналитиками, бэкенд-и фронтенд-разработчиками. Soft-skills: -Ответственность и самодисциплина; -Умение эффективно использовать своё время и время команды; -Понимание рабочей этики (в общении с командой и заказчиком). Hard-skills: -Коммерческий опыт в тестировании от 3-х лет -Опыт в финтехе/бигтехе/телекоме -Понимание жизненного цикла разработки ПО (SDLC) -Опыт работы в Agile-командах (Scrum/Kanban) -Глубокое понимание микросервисной и клиент-серверной архитектуры -Опыт тестирования REST API (HTTP/HTTPS методы, валидация ответов) -Знание форматов передачи данных JSON и XML -Понимание при",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=3013871797969167176&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=9a5e398e171a3b23&initial-engine-id=rbu&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=crvivrp&puid1=113%3A92%3A1913%3A230%3A2%3A113%3A230%3A1913%3A92&puid10=web_setka_good_resume%3Aapplicant_vkid_auth_v2%3Aweb_hhpro_rte%3Anew_applicant_skills_test_result%3Aweb_vacancy_response_magritte%3Aadvice_in_profile_mvp2_d%3Aweb_vacancy_search_tabs_select%3Aprofile_documents%3Aweb_dsk_vacancy_header_c_v3%3Aapps_profile_tuning%3Acp_ml_course_ranking%3Adiscard_reasons_for_applicant%3Acp_chat_list%3Aweb_vacancy_status%3Ahhpro_resume_renewal%3Aresume_profile_completeness_b%3Aapplicant_blue_simplified_flow%3Aexperience_recommendations_v2%3Aweb_hh_pro_lite_tariff%3Ahh_pro_cjm_negotiations_b%3Aan_negotiations_with_rating%3Acp_banner_v2_catalog_top%3Aweb_applicant_career_banner%3Aapplicant_vacancy_contacts_qr%3Avacancy_statistics_freemium%3Asite_setka_add_contacts_c%3Acp_banner_v2_catalog_list%3Aportfolio_62663_anon_resume_hint%3Asetka_resume_respects_full%3Ahhpro_profile_entry_web_c%3Asetka_search_banner_exp%3Acp_managers_courses_carousel%3Acp_promo_c%3Amarketplace_filter_prices%3Aportfolio_62308_test_exp%3Apayment_assist_oldpage%3Ahhpro_lite_tariff_c%3Atech_marketplace_pre_sale_chat%3Acp_banner_v2_lk%3Aweb_vacancy_favorite_magritte%3Ahhpro_resume_target_employer_b%3Anew_model_experience_duties_rec%3Ahhpro_ai_cover_letter_v3%3Aweb_portfolio_magritte%3Ahhpro_autoresponse%3Asetka_vacancies_banner_reg%3Ahhpro_ai_cover_letter_v2%3Aweb_redesign_vacancy_contacts_b%3Acp_catalog_search_hidden%3Amax_auth_code_warning%3Atrudvsem_serp%3Aweb_hh_pro_cancellation_promo_b%3Aweb_hhpro_cjm_profile%3Amarketplace_main_redesign_2026%3Asite_setka_profile_icon%3Acareer-ru-personalization-v2%3Ahhpro_price_codes_five&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A231%3A2&puid24=null&puid25=4770322&puid26=null&puid27=180000&puid28=RUR&puid29=27&puid3=ru_RU&puid30=40&puid31=between3And6&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=lizhdsa&rqs=Qsf32GlNlDsP1SpreePJs2VW7UR61nid&sj=Fw14MFa9rak_BKfck3jbeXXx25hKHOSlMfED0J9iBc2bz6moUAA8S548l-XFoCzn_uVWT8Y5-EaeMDG2hzeWG1AEg6Gn0imQUpIFqcHtORq_iT1Zld1LJYM1oAWcTAXtdGVmIDuE55bnN8xbMqNQQy3b7BPTOwP01z4h9nnvgRllrPipBxsKl5C3x6byboq0IVgEQZxMJKwO9HJU0UlAb55WKFF3SrWW6R38l8bV5SXnI6vHrh4yV90LSdcxQz-qMlmf8J_N09iXBTu8qZb1llThCOQfhJPr6DVfT61K1v7ckIWVXavAekPrT77dWGyjY7aapXegy5flQXA05SnU2jKOffwxvYRZLSBOwhHQIx_0GddQAKFBA_ayoAPwyff9mA0g7KfEELWnb7wLiqq5GBGgcVKBwoNSdX2rs0sWBR0KantMT54hvIo7bnzFfSS9ZV_sApIrt3x86PB_UMLhdrfh0L61iGEtrXY9yQkYxiy0Hd0NkiYmjPChcKYV-ko4rkhk5s4d56Zby4gMikXLaouC2Ijhl0rRt7y5PvOm0HK3WuC_lzuuaDQ_0gRMyDExVqtuUlPe-aVwwsh2wFHiIDJSpLiLMPGG2yjjW6mlks-w3_8JvGBiRosWbzGTto08V37Ytp9WjWPsS-1dRPfJuUVeM8Dr88B6uiJeCvn2JHmj1BqJABntFcdCZp8y3aMJ00Nys64n-TIw55LPhdlwvYaYeRYa1CpXU-XUBgAEI0Vox6CgvMrny7ytI4qlcNTsZVWoPi1U12QnMqdfB6ySssbuXy1U9XqroaKDfVA1TDkrV4Fs7BYL_X7QbIDAz7JzQN00CqI-IgyPtl92uXME35RwVf82EnGLdAVYTw%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "nual (в банк) до 180 000 ₽ за месяц, на руки Где работать Санкт-Петербург График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вы откликнулись Чат Стек проекта: REST API, Swagger/OpenAPI, Postman, DevTools, Jira, TestIT/TFS, Insomnia, Kibana, SQL, PostgreSQL/MySQL, Kafka/RabbitMQ, CI/CD, Git/Bitbucket, Kubernetes/OpenShift. Команда: Вы будете работать в составе кросс-функциональной команды разработки, тесно взаимодействуя с"
+  }
+ },
+ "139563252": {
+  "url": "https://tula.hh.ru/vacancy/139563252",
+  "title": "Вакансия QA Инженер (Java) в Москве, работа в компании Decart IT-production (вакансия в архиве c 17 декабря 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 17.11.2026 QA Инженер (Java) от 200 000 ₽ за месяц, до вычета налогов · Выплаты раз в месяц Где работать Москва График Частичная занятость · График 5/2 · Рабочие часы 4, 5, 6, 7 или 8 Условия Опыт более 6 лет · Договор ГПХ с самозанятым, ИП · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотес",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=337591797969174498&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=7963afb2e365021c&initial-engine-id=rbu&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=zmrbem&puid1=92%3A113%3A1%3A230%3A1913%3A113%3A230%3A1913%3A92&puid10=cp_banner_v2_lk%3Acp_catalog_search_hidden%3Aweb_hhpro_cjm_profile%3Amax_auth_code_warning%3Aan_negotiations_with_rating%3Acp_banner_v2_catalog_top%3Amarketplace_filter_prices%3Aapps_profile_tuning%3Aapplicant_vacancy_contacts_qr%3Ahhpro_ai_cover_letter_v3%3Ahhpro_resume_renewal%3Ahhpro_profile_entry_web_c%3Aweb_vacancy_status%3Asetka_resume_respects_full%3Aresume_profile_completeness_b%3Ahhpro_ai_cover_letter_v2%3Acp_ml_course_ranking%3Acp_managers_courses_carousel%3Acp_chat_list%3Aweb_vacancy_response_magritte%3Asetka_vacancies_banner_reg%3Apayment_assist_oldpage%3Aweb_hhpro_rte%3Acp_banner_v2_catalog_list%3Ahh_pro_cjm_negotiations_b%3Adiscard_reasons_for_applicant%3Aportfolio_62308_test_exp%3Ahhpro_price_codes_five%3Acareer-ru-personalization-v2%3Aweb_dsk_vacancy_header_c_v3%3Aexperience_recommendations_v2%3Anew_applicant_skills_test_result%3Aapplicant_blue_simplified_flow%3Aweb_vacancy_favorite_magritte%3Aweb_redesign_vacancy_contacts_b%3Aprofile_documents%3Ahhpro_resume_target_employer_b%3Aweb_applicant_career_banner%3Aweb_portfolio_magritte%3Aapplicant_vkid_auth_v2%3Anew_model_experience_duties_rec%3Asetka_search_banner_exp%3Aweb_hh_pro_cancellation_promo_b%3Atrudvsem_serp%3Aweb_setka_good_resume%3Asite_setka_add_contacts_c%3Aweb_vacancy_search_tabs_select%3Aweb_hh_pro_lite_tariff%3Aadvice_in_profile_mvp2_d%3Amarketplace_main_redesign_2026%3Atech_marketplace_pre_sale_chat%3Aportfolio_62663_anon_resume_hint%3Avacancy_statistics_freemium%3Ahhpro_autoresponse%3Acp_promo_c%3Asite_setka_profile_icon%3Ahhpro_lite_tariff_c&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=null&puid25=1918903&puid26=200000&puid27=null&puid28=RUR&puid29=11&puid3=ru_RU&puid30=124&puid31=moreThan6&puid32=Java%3AAtlassian%20Jira%3ASQL&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=mprstgf&rqs=Qsf32GlNlDsW1SprEKtDGZ3EcqoQey1f&sj=JXlq6aUIq4bBpUVrK6X7_OsIi4t-ikM4-G4y4es9HGxJttTziDCPN10otCMfhdLnrsmZVgiBySRHxSUE_9G1QH0NyhTZytCiMd4A_DRuuPzpJImPol465PKNKVCqajLccGPwMozUfyth9IH2Brx2k6ghFArpqD78tXjnYiRIjy8XrFQSurz-Ig2xotu8ETWaS8N804wBlbxRj9u3SEXn2c7U80PG7g548imT1A9HahLY9touJLWiCNp4pjrRC-oTnJ9NDN3SSPE33r7UMqQm4exxgIwtn8PlEUSJdhYxCl7NIPSENGRN7PKSW7A5wnzmAcBMHoqlJ0VA6xzIbcIw5sIncesyli72t7vFtxYajIJMp3r3Ped1vwtdV-zvFJG2gddRWSWbZMfd1gErLq-KKVOZwCJkDRwKDIqBSSOlXPaWvn3wVEhguM84uFZVInNmghe2QwLU7DO2sbKUX-wLxjfb55GdaE1dlTNCIyuqKGmFItEdimaWLUpwXzKk64vHBtB8cN6SSLphDSI9d5Tkvq6L3yXNqqV1wOymZu4H4xZ-1ieuLnqHkPVi0H5Ko4NdItgupvDk_lRb1RpXNjA70oD19LPynXTfwe5-zLC7v3_H2gcHbDgGfgnrGdmnRoAXY-pIhChN9xN_ME9Kyty38HF8g1I-CqLz82LcypZ4ItIgWHWOAoRQp5vYRomEu-Sa2VkedqwfxAXvgDnrj6_6DESIM2YzB_JPdosNsTui-Pmw_Hkkt2l9FHFvM5tXln_7Xf7DPqOoxY8RRYjoAUOQRC9sJIP1qjdZ6rjQkr23AYO9u0l_8GUoF43su42iMOFrtEzLGSojRt6Is3IFEsWFEEAo_L0DTVnDMGf-Ng%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования.",
+   "в архиве": "Рабочие часы 4, 5, 6, 7 или 8 Условия Опыт более 6 лет · Договор ГПХ с самозанятым, ИП · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отве",
+   "Вакансия в архиве": "ик 5/2 · Рабочие часы 4, 5, 6, 7 или 8 Условия Опыт более 6 лет · Договор ГПХ с самозанятым, ИП · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, кот"
+  }
+ },
+ "139442497": {
+  "url": "https://tula.hh.ru/vacancy/139442497",
+  "title": "Вакансия Тестировщик Fullstack Java в Минске, работа в компании Бэлл Интегратор (вакансия в архиве c 12 декабря 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 09.12.2026 Тестировщик Fullstack Java уровень дохода не указан Где работать Минск График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования. Нахождение и фиксирование багов. Имеете опыт в тестировании от 3-х лет. Р",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=5094011797969181691&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=9bb5d7499bfdab20&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=ffukgkr&puid1=113%3A230%3A1913%3A1002%3A92%3A113%3A230%3A1913%3A92&puid10=payment_assist_oldpage%3Aportfolio_62663_anon_resume_hint%3Aweb_portfolio_magritte%3Asite_setka_profile_icon%3Asetka_vacancies_banner_reg%3Aweb_hhpro_cjm_profile%3Aweb_dsk_vacancy_header_c_v3%3Avacancy_statistics_freemium%3Ahh_pro_cjm_negotiations_b%3Aweb_applicant_career_banner%3Anew_applicant_skills_test_result%3Ahhpro_profile_entry_web_c%3Ahhpro_lite_tariff_c%3Asetka_search_banner_exp%3Ahhpro_ai_cover_letter_v2%3Acp_banner_v2_catalog_top%3Aweb_redesign_vacancy_contacts_b%3Aweb_hhpro_rte%3Aexperience_recommendations_v2%3Ahhpro_resume_renewal%3Aan_negotiations_with_rating%3Acp_catalog_search_hidden%3Asite_setka_add_contacts_c%3Aapps_profile_tuning%3Aweb_hh_pro_lite_tariff%3Aweb_vacancy_favorite_magritte%3Atrudvsem_serp%3Ahhpro_price_codes_five%3Acp_managers_courses_carousel%3Ahhpro_ai_cover_letter_v3%3Amarketplace_main_redesign_2026%3Aportfolio_62308_test_exp%3Aadvice_in_profile_mvp2_d%3Aresume_profile_completeness_b%3Aapplicant_vkid_auth_v2%3Acp_promo_c%3Ahhpro_autoresponse%3Asetka_resume_respects_full%3Ahhpro_resume_target_employer_b%3Aweb_hh_pro_cancellation_promo_b%3Amarketplace_filter_prices%3Acp_chat_list%3Aapplicant_blue_simplified_flow%3Aweb_vacancy_search_tabs_select%3Anew_model_experience_duties_rec%3Acp_banner_v2_lk%3Atech_marketplace_pre_sale_chat%3Adiscard_reasons_for_applicant%3Aapplicant_vacancy_contacts_qr%3Acp_ml_course_ranking%3Aweb_vacancy_status%3Aweb_setka_good_resume%3Aweb_vacancy_response_magritte%3Amax_auth_code_warning%3Aprofile_documents%3Acareer-ru-personalization-v2%3Acp_banner_v2_catalog_list&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=16%3A1002&puid24=null&puid25=1074015&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=96&puid31=between3And6&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=cxyjawi&rqs=Qsf32GlNlDsd1SprULsKgbhCZYnS5K1c&sj=FazBuej8UybctFsQSvDYq0htQGan_g-iCH-_u5jku2Ez190Gxs04qZ_UcPMj155Bf6ry-KxQ5zI5jvGxk12BtN2QpmwMdbUhAiAwP7XiFJh9Lj-TzMhyMbc2dW2ChcMr5bPp49587paPQBbMNF4TnpCf2JDtX4zFTdeYNDovsvjrplYPruBn4wWdjQjJ8pkoLxDQiGtHKZ92n3Tg1uqWOfwcrduiGqwFaQAl7NhtTv6vdyTwAPZ7LneSwjPwdN5p0YG_299iHOgygEB3Pdv9T3pxMdH8tYe72sYSOL4eKdqsfh7ik9InySbgZkViXqV3Smp6Yyg0WEcbO-73L9pa_nyN3sS2MqZme4LI22ZUA82mXgkc2fjlW3facMM_6_7Q-2WASYe93rx-bWsNnI2A4sgVEEYk1zXswo21cTGAUItwgNQpryNng9ltfU3ZCiH3Zt5No5rXbnp0Fz6OQiD1So2EVq6qanOQ45ysaufRGfgya8S5ulsjMPbk3oQhT5hYiuQ1w5cIcJ6uqSdrFNgNlODXKE6OP4i0pUEYqUdxr5uJ9-Acy4ZquDoRGhtdongPkJZPMxkBqWh_JtV2R3M2F276l9Lc4Kl3LPLt1JucaEc3YKc1wIMi2tK8KMyvKiVZCg08f8LkiFfPb8Lm_eyYkzH4F-WdKx9j_d_c5c3ninQw400m_tPXoxB-EBTh1YEr3ih6eoOsLv_asRI1S_8g0ZmyvQ44Qhf35SZvItfqEAquf_WvOOAyWznIuDBzlBLLNKW2ClBVqsCr_L7PTgLK_3ljr2l6cMQdLX7o_4jwihrwN4TCtn9jrvK5yNI-xo-NemYW5qp_wS4NJkzBRYpizRLPD4c4g1YxGMYgyw%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования.",
+   "в архиве": "отать Минск График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отве",
+   "Вакансия в архиве": "н Где работать Минск График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, кот"
+  }
+ },
+ "135721205": {
+  "url": "https://tula.hh.ru/vacancy/135721205",
+  "title": "Вакансия QA-инженер fullstack (Java) в Москве, работа в компании Национальная Лотерея",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 14.12.2026 · Сейчас смотрят 3 человека QA-инженер fullstack (Java) уровень дохода не указан Где работать Москва · Кожевническая улица, 14 Павелецкая и ещё 2 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вы откликнулись Чат НАША КОМПАНИЯ Мы — новая государственная лотерея, организованная Министерством финансов Российской Федерации. Оператор лотереи: ООО «Спортивные Лотереи». Наша задача — развитие лотерейной культуры в России. Сделать лотереи по-настоящему национальной традицией, объединяющей поколения, где каждый сможет найти свою игру. В связи с развитием компании ищем в нашу команду QA-инженера с навыками автотестирования на Java. ЧЕМ ПРЕДСТОИТ ЗАНИМАТЬСЯ: Анализ требований и написание тестовых сценариев; Контроль выполнения тестовых сценариев; Проведение функционального, регрессионного тестирования на различных стендах в рамках регулярных релизов; Локализация и регистрация дефектов, подготовка отчетов по результатам проделанной работы; Распределение задач между тестировщикам",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "и ещё 2 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вы откликнулись Чат НАША КОМПАНИЯ Мы — новая государственная лотерея, организованная Министерством финансов Российской Федерации. Оператор лотереи: ООО «Спортивные Лотереи». Наша задача — развитие лотерейной культуры в России. Сделать лотереи по-настоящему национальной традицией, объединяющей поколе"
+  }
+ },
+ "129947738": {
+  "url": "https://tula.hh.ru/vacancy/129947738",
+  "title": "HeadHunter",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме У вас нет доступа к этой вакансии Возможные причины: · Работодатель ограничил доступ к вакансии К подходящим вакансиям Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования. Нахождение и фиксирование багов. Имеете опыт в тестировании от 3-х лет. Работали в автоматизации тестирования и желаете развиваться далее в этом направлении Vanessa... Откликнуться QA инженер (ЦФТ) Опыт 3-6 лет Можно удалённо Ит компания,Аутстафф Онлайн Москва Анализировать техническую документацию разного уровня зрелости и готов",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=8214781797969196028&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=71404f8e188e1ab7&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=bwcfcdb&puid1=113%3A1913%3A230%3A92%3A113%3A230%3A1913%3A92&puid10=cp_banner_v2_lk%3Asetka_vacancies_banner_reg%3Aweb_dsk_vacancy_header_c_v3%3Acareer-ru-personalization-v2%3Apayment_assist_oldpage%3Aweb_vacancy_search_tabs_select%3Acp_ml_course_ranking%3Ahhpro_lite_tariff_c%3Aweb_vacancy_status%3Aapplicant_vacancy_contacts_qr%3Acp_banner_v2_catalog_top%3Aportfolio_62308_test_exp%3Asite_setka_add_contacts_c%3Anew_applicant_skills_test_result%3Ahhpro_resume_renewal%3Ahhpro_resume_target_employer_b%3Aweb_hh_pro_cancellation_promo_b%3Anew_model_experience_duties_rec%3Aweb_hhpro_cjm_profile%3Acp_managers_courses_carousel%3Aweb_vacancy_response_magritte%3Amarketplace_main_redesign_2026%3Aportfolio_62663_anon_resume_hint%3Aapps_profile_tuning%3Aprofile_documents%3Avacancy_statistics_freemium%3Amax_auth_code_warning%3Acp_catalog_search_hidden%3Aapplicant_vkid_auth_v2%3Aweb_vacancy_favorite_magritte%3Acp_promo_c%3Ahh_pro_cjm_negotiations_b%3Adiscard_reasons_for_applicant%3Aweb_portfolio_magritte%3Ahhpro_ai_cover_letter_v3%3Aan_negotiations_with_rating%3Asetka_resume_respects_full%3Aweb_hhpro_rte%3Asite_setka_profile_icon%3Aweb_hh_pro_lite_tariff%3Atech_marketplace_pre_sale_chat%3Ahhpro_price_codes_five%3Ahhpro_profile_entry_web_c%3Acp_chat_list%3Aweb_applicant_career_banner%3Aapplicant_blue_simplified_flow%3Aexperience_recommendations_v2%3Aweb_setka_good_resume%3Aadvice_in_profile_mvp2_d%3Aweb_redesign_vacancy_contacts_b%3Acp_banner_v2_catalog_list%3Atrudvsem_serp%3Aresume_profile_completeness_b%3Ahhpro_autoresponse%3Amarketplace_filter_prices%3Ahhpro_ai_cover_letter_v2%3Asetka_search_banner_exp&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid3=ru_RU&puid36=27%3A11&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=galtniz&rqs=Qsf32GlNlDss1SprdcKGRd6ZsJ16Ugh6&sj=RsOcpKIv7RCgAlEB74IPNX43T_gGbTpzXGjWiXjkoKSZaLU-UY-B6Cd7SuBA94p3QLdrmF7C0cKtDl0LWLqwceY-E-9GjD4vFyc6wA3Jsl0Hbb9j8s4sU3fkCDC5o4iEx18lrUNI6ohkRfbvouWhZiTlQ1vuqGdYJ9-YUTqIIMe0-79Q_WW1-RJMw14YZchaNbPqH_miRbYiGRK5b2khYXl3LdZcsIudJLPc0yyv4yKtTJibp3_rA9DM-A55hWXWY2qUnnx50pq1pGQdK5ITX-83A4p9Pon3WJ1LVwfSnsUyskGrz3LPhUR0T-Ukx518bOUKY1XnxrvVNkZF9E7yB2sot0OrVou5mkAwQnSOo1p9JqmSOd-sFzni6NwcW1Fmly5yCNk8s5jOqgqaM2zCMdZkZl5Phvm11rEcJ5KuKWlJnq-R6yuMuFWunTyQILFSuvU4UCkKUNHRizZQ-tBRXP9xqZusQRXnEW_lGb8eHZmK5yyLX7-jpgC3Tt6qM-f_nBNF8AxWQILKvxowHbY_Q0BIwS33wocK8iD2Par5docUpj3Wb0qsb8I1rqDsICrQYs_F1c-TL-Iwyws6lW1BH9nWFJA-zf7bYaFzSQxIzaCzsPu_7xepuWPqLvfIGlykX1bKTP7qF-MDbRsH9yA34xJkJ8DP8IU7bONP3iSoZYCAHr6QVhGbpEpXxSKuItz6Ld0EU1rbYOB38wZYCIQCNJ3XiCdRVL79DC4OzYc01agbuvQxgDouvuE3zY05jwb2WmD6h475Ci5HfjDQgoPzwi4yBscb2ucQ2HWgm3hTE_mcUB875k1PVEjB5hcPRwlmfsd-BYiZNDKdtZCdBBx3-VIE7otjlmSmp0XQAQ%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования."
+  }
+ },
+ "139760644": {
+  "url": "https://tula.hh.ru/vacancy/139760644",
+  "title": "Вакансия QA Automation Engineer в Москве, работа в компании Ventra",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 23.11.2026 · Сейчас смотрят 2 человека QA Automation Engineer до 300 000 ₽ за месяц, до вычета налогов Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вы откликнулись Связаться Ищем QA Automation Engineer, который будет заниматься автоматизацией тестирования и развитием автотестов в команде крупного технологического продукта. Чем предстоит заниматься Разрабатывать и поддерживать автоматизированные тесты. Автоматизировать функциональные и интеграционные проверки. Поддерживать и развивать существующий набор автотестов. Анализировать результаты автоматизированных прогонов, локализовывать причины падений. Интегрировать автотесты в CI/CD-процессы. Работать с API и интеграциями между сервисами. Анализировать логи и результаты тестирования для поиска дефектов. Участвовать в разборе требований и подготовке тестовых сценариев. Взаимодействовать с разработчиками, аналитиками и другими участниками команды. Участвовать в повышении стабильности и качества автоматизированного тестирования. Что важно Коммерческий опыт именно в автоматизаци",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=289501797969203786&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=bafc511605207e9c&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=cosxrqy&puid1=1%3A1913%3A92%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=career-ru-personalization-v2%3Aweb_vacancy_favorite_magritte%3Aweb_portfolio_magritte%3Aweb_redesign_vacancy_contacts_b%3Aapplicant_blue_simplified_flow%3Amarketplace_filter_prices%3Ahh_pro_cjm_negotiations_b%3Asetka_resume_respects_full%3Aan_negotiations_with_rating%3Acp_banner_v2_catalog_top%3Acp_ml_course_ranking%3Aweb_applicant_career_banner%3Ahhpro_ai_cover_letter_v3%3Aapps_profile_tuning%3Ahhpro_profile_entry_web_c%3Aweb_vacancy_status%3Aweb_hh_pro_lite_tariff%3Acp_chat_list%3Ahhpro_autoresponse%3Aweb_setka_good_resume%3Aweb_hh_pro_cancellation_promo_b%3Ahhpro_resume_target_employer_b%3Apayment_assist_oldpage%3Acp_promo_c%3Aapplicant_vkid_auth_v2%3Atrudvsem_serp%3Asite_setka_add_contacts_c%3Aresume_profile_completeness_b%3Aprofile_documents%3Asetka_vacancies_banner_reg%3Acp_catalog_search_hidden%3Aweb_vacancy_response_magritte%3Atech_marketplace_pre_sale_chat%3Amarketplace_main_redesign_2026%3Aexperience_recommendations_v2%3Asite_setka_profile_icon%3Avacancy_statistics_freemium%3Aweb_dsk_vacancy_header_c_v3%3Ahhpro_ai_cover_letter_v2%3Aadvice_in_profile_mvp2_d%3Aweb_hhpro_rte%3Acp_managers_courses_carousel%3Acp_banner_v2_catalog_list%3Ahhpro_price_codes_five%3Acp_banner_v2_lk%3Aweb_hhpro_cjm_profile%3Amax_auth_code_warning%3Ahhpro_lite_tariff_c%3Aapplicant_vacancy_contacts_qr%3Aportfolio_62308_test_exp%3Asetka_search_banner_exp%3Aportfolio_62663_anon_resume_hint%3Anew_model_experience_duties_rec%3Adiscard_reasons_for_applicant%3Ahhpro_resume_renewal%3Anew_applicant_skills_test_result%3Aweb_vacancy_search_tabs_select&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=null&puid25=1838&puid26=null&puid27=300000&puid28=RUR&puid29=11&puid3=ru_RU&puid30=124&puid31=between3And6&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=nioownu&rqs=Qsf32GlNlDsz1SpruYbAbbRJ_Ljl5-1I&sj=Z7upJco9n0Z7p7k1dwz6tIvRyyUHJhSCLsfKhEMBVhBBgK-4Nk31_V_ezpDDI717tiQZ6xcYBNKJjpUR60q1MHMOJ5EaMC3Q_SDO6cqVHLx1a57w0P_md86WekWUshyFu1hMehRj36-RKWoNYFYzUi0O20WahMIUgTe8dpTXS_Ku9-566ukhaGoHaYkOdo-nrzPhtqqHkiv7wj0rjpSTWPnHvPwTsxk7jiVb-Xe51YdUK0N_FkVxCqwZpT7sVDhgBgLdE6nTWl6y5xkqYY05SUE_QtXzPzQcCZl_0NesY-v9LXbzoCJ6TGQPCH90chmAlvO_X0g90RWezjRsTjqcN-p6Pej37ElqCkEngWSobCb07fwRKCAZJJGIZoM15Kza66d1ForbzEqFHAXJ5c6l91xCXhck15XAGWRN4mEBRmKRs12jtqseUH6zcllBl2oZ98McOy7-k_LyDVPg_cDFJvsuwo9KiaJdBBtQl36PEEmFG-HcvCzGPCidF1rD6Taw4PueWzxFUJF_l4bjVjHyRSnm4ZDrR4aKBiiip3HihyRVWGbjTWoShVGbwNuJVb7d7wN08lwH0rcLsC_qs9dPcoWA3D1SFD59yA-0qHnqH-5NZhfKHHOhAyhYXpmbgqKmFGwmerBYcy75yoOZMropS9JWMrvZFBPm9qZ84BB5q9DkA0HbT3USyDrlXkJhmQIQR25REpfE34WU7POKDmFjxdH9HvOBNxgruOSL7E5XBSKVLeYMhL8ZfBHSG6bNqEeCrsG6H6sISpDgilqcvf8aGHW-b0S8r9jOEVXGrnw4084Uzi4Bj70XjjeHhMfImj8n1kPqehcCOdLJSkGqLyhE7LKY4T7f_OYmYWDUyA%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "ion Engineer до 300 000 ₽ за месяц, до вычета налогов Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вы откликнулись Связаться Ищем QA Automation Engineer, который будет заниматься автоматизацией тестирования и развитием автотестов в команде крупного технологического продукта. Чем предстоит заниматься Разрабатывать и поддерживать автоматизированные тесты. Автоматизировать функциональные и интеграци"
+  }
+ },
+ "139857706": {
+  "url": "https://tula.hh.ru/vacancy/139857706",
+  "title": "Вакансия Тестировщик-автоматизатор (Java) в Рязани, работа в компании Синьор Софт",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 25.11.2026 · Сейчас смотрят 2 человека Тестировщик-автоматизатор (Java) уровень дохода не указан Где работать Москва Библиотека им.Ленина и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Договор ГПХ с самозанятым, ИП, физлицом · Удалённо Вы откликнулись Чат Senior Soft - аккредитованная IT-компания, которая автоматизирует бизнес на рынке РФ. Наши клиенты – это компании среднего и крупного бизнеса, а также «фирмы-гиганты» в авиационной и нефтегазовой промышленности, крупном машиностроении, финансовых и торговых отраслях. Мы на рынке более 10 лет и способны обеспечить стабильность не только нашим клиентам, но и каждому нашему сотруднику. У нас дружная и амбициозная команда, мы ценим твой вклад и поддерживаем твой рост. В данный момент мы находимся в поиске AQA Engineer (Java). Обязанности: Проектировать, разрабатывать, отлаживать и поддерживать автотесты (API, UI), развивать тестовый фреймворк. Проводить ручное тестирование (функциональное, интеграционное, e2e, регрессионное) в связке с автоматизацией. Разрабатывать и актуализировать тесто",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=2539551797969211417&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=2c6d7eecdfbc3555&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=csvwid&puid1=1913%3A113%3A230%3A92%3A77%3A113%3A230%3A1913%3A92&puid10=web_hhpro_cjm_profile%3Ahhpro_price_codes_five%3Acp_managers_courses_carousel%3Apayment_assist_oldpage%3Aweb_vacancy_favorite_magritte%3Adiscard_reasons_for_applicant%3Asite_setka_add_contacts_c%3Aapps_profile_tuning%3Acp_ml_course_ranking%3Amax_auth_code_warning%3Aapplicant_vacancy_contacts_qr%3Acareer-ru-personalization-v2%3Asite_setka_profile_icon%3Atech_marketplace_pre_sale_chat%3Ahhpro_autoresponse%3Asetka_search_banner_exp%3Aweb_redesign_vacancy_contacts_b%3Ahhpro_profile_entry_web_c%3Ahhpro_ai_cover_letter_v3%3Aportfolio_62663_anon_resume_hint%3Aexperience_recommendations_v2%3Aapplicant_vkid_auth_v2%3Anew_applicant_skills_test_result%3Aweb_applicant_career_banner%3Aprofile_documents%3Avacancy_statistics_freemium%3Acp_banner_v2_catalog_top%3Atrudvsem_serp%3Aweb_vacancy_status%3Aresume_profile_completeness_b%3Acp_banner_v2_lk%3Acp_catalog_search_hidden%3Amarketplace_filter_prices%3Aadvice_in_profile_mvp2_d%3Ahhpro_lite_tariff_c%3Aapplicant_blue_simplified_flow%3Aweb_setka_good_resume%3Aan_negotiations_with_rating%3Aweb_hhpro_rte%3Aweb_hh_pro_cancellation_promo_b%3Ahhpro_resume_target_employer_b%3Amarketplace_main_redesign_2026%3Anew_model_experience_duties_rec%3Aportfolio_62308_test_exp%3Acp_chat_list%3Asetka_resume_respects_full%3Aweb_dsk_vacancy_header_c_v3%3Acp_banner_v2_catalog_list%3Ahhpro_resume_renewal%3Ahh_pro_cjm_negotiations_b%3Aweb_vacancy_search_tabs_select%3Aweb_vacancy_response_magritte%3Ahhpro_ai_cover_letter_v2%3Aweb_portfolio_magritte%3Asetka_vacancies_banner_reg%3Acp_promo_c%3Aweb_hh_pro_lite_tariff&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A228%3A1704%3A77&puid24=biblioteka_imeni_lenina%3Aokhotny_ryad%3Aploschad_revolutsii%3Ateatralnaya&puid25=5704326&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=96&puid31=between3And6&puid32=Java%3A%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5%20%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3ASQL%3AREST%20API%3AJUnit%3ASelenium%3AApache%20Kafka%3AGit%3ATestNG%3ATestOps%3APrometheus&puid36=27%3A11&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=nglplui&rqs=Qsf32GlNlDs71Spr_wjhguxYeA5HLpYp&sj=spd2Vhm_jrI4Z4ziHSu_6dC7jrno4_Za6HFwmhEoPj85ly-YZzJSbHX3fFld3lcvBUKd3dxwczfgIc0Nb_8KOxjW3ZZ7kIo_IqQlPSISHxiYroiPRfwt1712OICh7dG0j-1sJkUUkN4lD_wp9DPYy1iZs-IaR5oEIbrxKUU2TycOrowcYvC_Ewtfzj_avWQaTEEG0Tt_KNJlc7JJq2FCksBnFIs7LBfXqS6vzx4V4fH_TQkhU4kkFbs3YOu5gLCs706FgNXWLffqjhcwBeLbv0gor9pIonQ-s4dJQcGMC2hOTHhKoG2X6ft0JF9bxE2wQdJAGd5MnDd1_6jZ3jCxoojj0tKRj98zUAj_UZTke5CT4J3Q0DaYiEgWzDrliMxRtpBCBWRwxU1Bl-Fg0jV9CDXIJVl7sYuu3FDl_HKuysC8XdKls26bILUVua9E-U4n5Lva84E4CDcYwd8jqqoBSYDYKxfLGDUoIoh3dJLt6jYitb2yUQb2UjHP63txL2YGN7RnvgTxXQC-fZXoq_xd7-4Odeb7DOMejNuCIWjaJoy3-cHtZNSmskFKa9TnU_BxCVtmq0B-5COx3O85fBwt3zQTOFiScAyN9rPCh-GubCYKHFnoxql7G9ZFANMVvMW5gaFfZ7G6l1BhajCwNB3dIpGOiiik0XVkGuzPhxoBmWc_SaMGGuAOtirH45xn0F8fJyOjd1TfoG1B2Xijszl6z7tbWktw0Z6CJDNCRvtamc3u6glVj-OlGG0uiRAjEgQpX9MWJkf9xnQQlB3f_pS1kn303Il2Rt9YgF-_IzUUa7d3Uy21yGL8o0XuZltXLbCBDrtfzoae88U6Q7BCsq9XB-f9LTlfRwDo-B3d1g%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "тека им.Ленина и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Договор ГПХ с самозанятым, ИП, физлицом · Удалённо Вы откликнулись Чат Senior Soft - аккредитованная IT-компания, которая автоматизирует бизнес на рынке РФ. Наши клиенты – это компании среднего и крупного бизнеса, а также «фирмы-гиганты» в авиационной и нефтегазовой промышленности, крупном машиностроении, финансовых и торговых отраслях. Мы на рынке "
+  }
+ },
+ "139629759": {
+  "url": "https://tula.hh.ru/vacancy/139629759",
+  "title": "Вакансия Middle QA Engineer (функциональное тестирование, Сбер) в Москве, работа в компании ИЦ АЙ-ТЕКО (вакансия в архиве c 7 декабря 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 18.11.2026 Middle QA Engineer (функциональное тестирование, Сбер) уровень дохода не указан Где работать Москва Библиотека им.Ленина и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Подходящие вакансии в этой компании Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по нагрузочному тестированию Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Знание методологий нагрузочного тестирования. Опыт нагрузочного тестирования высокопроизводительных систем. Уверенное знание SQL. Понимание методологии разработки програм",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=133942754&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=139960119&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=139849609&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=139960132&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по нагрузочному тестированию Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Знание методологий нагрузочного тестирования. Опыт нагрузочного тестирования высокопроизводительных систем. Уверенное знание SQL. Понимание методологии разработки программно",
+   "в архиве": " 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Подходящие вакансии в этой компании Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, ко",
+   "Вакансия в архиве": "ина и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Подходящие вакансии в этой компании Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: ин"
+  }
+ },
+ "138879304": {
+  "url": "https://tula.hh.ru/vacancy/138879304",
+  "title": "Вакансия Инженер-тестировщик (сессионный антифрод) в Москве, работа в компании Фаззи Лоджик Лабс (вакансия в архиве c 26 ноября 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 23.11.2026 Инженер-тестировщик (сессионный антифрод) до 190 000 ₽ за месяц, до вычета налогов · Выплаты 2 раза в месяц Где работать Москва · Сокольническая линия, метро Проспект Вернадского Проспект Вернадского На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тест",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=7043481797969226138&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=d35f7f62d350d0d9&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=ifbswdm&puid1=92%3A230%3A1%3A113%3A1913%3A113%3A230%3A1913%3A92&puid10=advice_in_profile_mvp2_d%3Ahhpro_resume_target_employer_b%3Avacancy_statistics_freemium%3Acareer-ru-personalization-v2%3Ahhpro_autoresponse%3Aresume_profile_completeness_b%3Adiscard_reasons_for_applicant%3Amarketplace_filter_prices%3Ahhpro_lite_tariff_c%3Asite_setka_add_contacts_c%3Anew_applicant_skills_test_result%3Aweb_applicant_career_banner%3Acp_chat_list%3Ahhpro_profile_entry_web_c%3Aweb_redesign_vacancy_contacts_b%3Aweb_vacancy_status%3Amax_auth_code_warning%3Asetka_search_banner_exp%3Asetka_vacancies_banner_reg%3Aweb_hh_pro_lite_tariff%3Aweb_setka_good_resume%3Acp_catalog_search_hidden%3Aweb_vacancy_response_magritte%3Acp_ml_course_ranking%3Aapps_profile_tuning%3Aweb_vacancy_search_tabs_select%3Aexperience_recommendations_v2%3Aweb_dsk_vacancy_header_c_v3%3Aapplicant_vacancy_contacts_qr%3Ahhpro_ai_cover_letter_v2%3Aweb_vacancy_favorite_magritte%3Ahhpro_resume_renewal%3Aportfolio_62663_anon_resume_hint%3Amarketplace_main_redesign_2026%3Anew_model_experience_duties_rec%3Aweb_portfolio_magritte%3Aweb_hhpro_cjm_profile%3Aapplicant_blue_simplified_flow%3Acp_promo_c%3Atech_marketplace_pre_sale_chat%3Acp_banner_v2_catalog_list%3Atrudvsem_serp%3Aweb_hhpro_rte%3Asetka_resume_respects_full%3Asite_setka_profile_icon%3Acp_managers_courses_carousel%3Apayment_assist_oldpage%3Acp_banner_v2_catalog_top%3Aweb_hh_pro_cancellation_promo_b%3Aportfolio_62308_test_exp%3Ahhpro_price_codes_five%3Acp_banner_v2_lk%3Ahhpro_ai_cover_letter_v3%3Ahh_pro_cjm_negotiations_b%3Aprofile_documents%3Aapplicant_vkid_auth_v2%3Aan_negotiations_with_rating&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=prospekt_vernadskogo&puid25=2583967&puid26=null&puid27=190000&puid28=RUR&puid29=11&puid3=ru_RU&puid30=124&puid31=between1And3&puid32=Postman%3ASoapUI%3AJS%20CD%3ASDK%3AJira%3ATestIT%3ATestRail%3APostgreSQL%3AClickhouse%3AREST%3ASOAP%3AAPI%3AKafka%3A%D0%B0%D0%BD%D1%82%D0%B8%D1%84%D1%80%D0%BE%D0%B4&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=enibuvm&rqs=Qsf32GlNlDtK1SprRYbMqs1MSRNZpgeV&sj=nxs4np-g8Ho0MiMCCkRjR5far6RXc4c9yaIQjxFg_AAwXSHL1LErNID6U15y4gHr9F4EKhI8umI1z0jynuLdEv6oaCD5Ah9Bn23HJWnNqCuwZ597CtJZKckLPVrCSTy_cVAozO6vX0ZJGd7F1j-A5_0Kumol3Bf8UkakW1pUTn9bfCDgFcxejl4pcBF3NkUQsRtqZ9LNHZymjdpA2AuADJH-SHRPUW-2AHvHphS_LwiBFVH44WpxHRj7enlS-Jsa_k8w4mIjzb28VMf9PMIUzCUfsn8CcbVu9zjJvRmVe67UJ7Jrye6OSjuFPxc9Sgb_ZY8XEEOqy7t1BbW20H0X2AUHTkACzFpyAcLyxsGCxnAhkY9XaLxrYZi48jSwx-CVhBhCa9VzW2ZICC94yaUBKfa_09bSGC0BwCyVzbP6xer8VuBb9NWtSTiHriwNvAVbwIrfsB6tiIWwgfBN_5CLb0S1ZLWSPHnrO1Ps_7AyJ2kjNW2Ubm-sZyq7U3bmXn4ntLygKee7trQ08tH6S0Mvws-qdGbfaEG-ZMTM64B-tfckPfGmeZuG0Z0gE9aOTn68cPTkU8CA9dDKLF9bfzMZI2dHo26AoOmZFC2BxkRN2GXuvzUVIiymvIeMHMHoq7He1dF2wjoywJiM79Rp0ABqhl7lls3HBL1FfmomVQ5TswwsUOgdf9o6rPHFCU81zv-MRaSv3_FQs3mM7qOGZKhP4lQSSLNRJ_4gLgJwDEPqfFbSlV8xOpuVpAY7cGJeZe1OIARXdS4Ux-3GUeee0KCj3o4SImniLgAecQKFKyNfY0D0MTIn0oBWFlxgackm_9AiluG5i_z-bzfpchtQJ0rFm7ykj3LNeM4WmR9vww%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования.",
+   "в архиве": "олная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отве",
+   "Вакансия в архиве": " График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, кот"
+  }
+ },
+ "138972461": {
+  "url": "https://tula.hh.ru/vacancy/138972461",
+  "title": "Вакансия Senior QA Engineer(back) в Санкт-Петербурге, работа в компании iFuture (вакансия в архиве c 28 ноября 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 25.11.2026 Senior QA Engineer(back) уровень дохода не указан Где работать Санкт-Петербург · Липовая аллея, 9 Комендантский проспект и ещё 2 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инстр",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=3587451797969233552&adfox-version=1&duid=1797947202926007964&efc=1&esc=0&hash=b6ebcca05bb0ddac&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bklpkf&pr=dhinnwc&puid1=113%3A230%3A2%3A92%3A1913%3A113%3A230%3A1913%3A92&puid10=site_setka_profile_icon%3Aweb_portfolio_magritte%3Asetka_search_banner_exp%3Ahhpro_ai_cover_letter_v2%3Amarketplace_main_redesign_2026%3Ahhpro_resume_renewal%3Adiscard_reasons_for_applicant%3Ahhpro_resume_target_employer_b%3Anew_applicant_skills_test_result%3Aweb_hhpro_rte%3Asite_setka_add_contacts_c%3Acp_catalog_search_hidden%3Aapplicant_blue_simplified_flow%3Aprofile_documents%3Aweb_vacancy_status%3Acareer-ru-personalization-v2%3Aweb_vacancy_search_tabs_select%3Aweb_hhpro_cjm_profile%3Aweb_vacancy_favorite_magritte%3Aapplicant_vacancy_contacts_qr%3Acp_promo_c%3Aresume_profile_completeness_b%3Ahhpro_autoresponse%3Acp_banner_v2_catalog_top%3Aadvice_in_profile_mvp2_d%3Aweb_redesign_vacancy_contacts_b%3Aportfolio_62663_anon_resume_hint%3Asetka_vacancies_banner_reg%3Ahhpro_profile_entry_web_c%3Acp_banner_v2_lk%3Aapplicant_vkid_auth_v2%3Aweb_vacancy_response_magritte%3Asetka_resume_respects_full%3Aapps_profile_tuning%3Aportfolio_62308_test_exp%3Aweb_hh_pro_cancellation_promo_b%3Acp_managers_courses_carousel%3Amarketplace_filter_prices%3Atrudvsem_serp%3Ahh_pro_cjm_negotiations_b%3Acp_banner_v2_catalog_list%3Acp_chat_list%3Apayment_assist_oldpage%3Aexperience_recommendations_v2%3Ahhpro_price_codes_five%3Ahhpro_ai_cover_letter_v3%3Aweb_applicant_career_banner%3Avacancy_statistics_freemium%3Aweb_hh_pro_lite_tariff%3Anew_model_experience_duties_rec%3Aan_negotiations_with_rating%3Acp_ml_course_ranking%3Amax_auth_code_warning%3Aweb_setka_good_resume%3Atech_marketplace_pre_sale_chat%3Ahhpro_lite_tariff_c%3Aweb_dsk_vacancy_header_c_v3&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A231%3A2&puid24=komendantskiy_prospekt%3Astaraya_derevnya%3Achyornaya_rechka&puid25=1573351&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=124&puid31=between3And6&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=flilvpx&rqs=Qsf32GlNlDtR1SprznkUYit6M0pFMeau&sj=ikJyUDYEq-KLinidm3YM50KXRGhTCC5RQotLF6jAULlsqfkmOGL9DbNlIZx32sbCue4WLys8wtQlv9YsoFJtnPHHUTXrdk9wn7gez2iQoR37iaRTWOsF8xBxmjMo98WfcAeZr4zVFGKnHDHOrxf70dCUBzyHPFiEYFTH3OllhVLcxAiil_9HmpVrFR7GyDCjRMY058e89uosyi-Kkl0h3cch5gCcx07BH5dogaKKwSxSU9v-MwS__RRyxmtqguyu7iTUDJ03n_d1ha-32xOLC06PVqKVquCIwKEdgKRsepqCgwZyvmE_2zf7-8mbA1pzw0W5NQT0rZNiRv4fwHYu9BFwh4H9p61OqVJXmB_78V0IbsJ2oRsaf9A8LHGkJbHVEPQmehbWLBkoGdDpVurdmVAiY90kR13eNSI7x6m6pALnK4gGJlwOF6zf3kqnoX_xutLExkNXIh7pnijfoUG2qL8jfiY64IvQVFZve-TZbj9962lND7W5GE18irgQspQAq-snViuikcM8xYGAhTmurxbEBxRgIzK3Xl1QlQBnVlyESm1YA-ver3gQp8ggj6UnDCpLN2je7rKaJOtmV3UNLrI9Ij-k2FicI2Hn8XhL0B2jNm5pxKpJ_SUczcgh5WqcmZlfJJxmGmvBZ9t3hsJHfu6wTAcYPqYcDLNMxfQbGZRTemdaXwaaKFOHvEvYsOrapyKHtnpPXGcQY1qBjNlK-RgsOGJczd8Q7MhEs6y81GU1n_gEZo9RmNhIFaMkDe0iDOU3ShBlruli-fsTwQpXi-yr9G8vVmojxNfRTiaRNgzGiL2M_GWKs-40bQixDBYKKJoLOhrY6vGgYyOw9zqB-6c3iHy2HcHpryy9Gg%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fhh.ru%2Fblog%2Fprofession-report%3Futm_source%3Dheadhunter%26utm_medium%3Dbanner%26utm_campaign%3Dadtech_professionreport_banner-450x375-vac%26utm_content%3Dcreative1",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования.",
+   "в архиве": "е часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отве",
+   "Вакансия в архиве": " · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, кот"
+  }
+ },
+ "138962594": {
+  "url": "https://tula.hh.ru/vacancy/138962594",
+  "title": "Вакансия Senior QA engineer(fullstack) в Санкт-Петербурге, работа в компании iFuture (вакансия в архиве c 28 ноября 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 25.11.2026 Senior QA engineer(fullstack) уровень дохода не указан Где работать Санкт-Петербург · Липовая аллея, 9 Комендантский проспект и ещё 2 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение ",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=942441797969240826&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSVnnh5L&esc=0&hash=9746e5a43ce65c69&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkgerz&pr=fvbtmqt&puid1=92%3A113%3A1913%3A2%3A230%3A113%3A230%3A1913%3A92&puid10=career-ru-personalization-v2%3Ahhpro_price_codes_five%3Asetka_resume_respects_full%3Aexperience_recommendations_v2%3Aweb_applicant_career_banner%3Aweb_dsk_vacancy_header_c_v3%3Ahhpro_ai_cover_letter_v2%3Acp_banner_v2_catalog_top%3Apayment_assist_oldpage%3Ahhpro_resume_target_employer_b%3Asite_setka_profile_icon%3Acp_banner_v2_catalog_list%3Acp_ml_course_ranking%3Aadvice_in_profile_mvp2_d%3Aan_negotiations_with_rating%3Adiscard_reasons_for_applicant%3Asetka_search_banner_exp%3Atrudvsem_serp%3Atech_marketplace_pre_sale_chat%3Aapplicant_blue_simplified_flow%3Aweb_hh_pro_lite_tariff%3Aweb_redesign_vacancy_contacts_b%3Aweb_portfolio_magritte%3Anew_applicant_skills_test_result%3Aportfolio_62308_test_exp%3Ahhpro_ai_cover_letter_v3%3Aweb_hhpro_cjm_profile%3Acp_chat_list%3Aweb_vacancy_status%3Ahh_pro_cjm_negotiations_b%3Acp_catalog_search_hidden%3Ahhpro_profile_entry_web_c%3Aapplicant_vacancy_contacts_qr%3Amarketplace_main_redesign_2026%3Aweb_vacancy_search_tabs_select%3Aweb_hhpro_rte%3Aapplicant_vkid_auth_v2%3Aapps_profile_tuning%3Anew_model_experience_duties_rec%3Acp_managers_courses_carousel%3Asetka_vacancies_banner_reg%3Avacancy_statistics_freemium%3Acp_banner_v2_lk%3Ahhpro_resume_renewal%3Aweb_vacancy_response_magritte%3Amarketplace_filter_prices%3Aprofile_documents%3Aportfolio_62663_anon_resume_hint%3Asite_setka_add_contacts_c%3Aweb_hh_pro_cancellation_promo_b%3Aresume_profile_completeness_b%3Ahhpro_autoresponse%3Acp_promo_c%3Amax_auth_code_warning%3Aweb_vacancy_favorite_magritte%3Aweb_setka_good_resume%3Ahhpro_lite_tariff_c&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A231%3A2&puid24=komendantskiy_prospekt%3Astaraya_derevnya%3Achyornaya_rechka&puid25=1573351&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=124&puid31=between3And6&puid36=27%3A11&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=vfkxry&rqs=Qsf32GlNlDtY1SprJss-JqFVL4d_MmgJ&sj=edLWmjraV4Nnlb7r-F-U9NuBiLUq-K5_reT2dajmyPhdDDaN_SZ2r0zLKhvx7fShBTB_zpDxvhr3xmqg_hTfblVbNejD4C9VAN0ni7JADoeqflonm0QwPburPb75DH7kEqFKbAU8G44bjox6HUv_gzZRgbRzIG5kffiVyxug2Zt3vcPzb0eyy4X--4s0iQUe3p_v3NbXtr1eegK_u20hV-SH5Kbu_NEiDZuAhgrv1yN4LIkY-60t5CQzaXC6X6pTGzVqpVojN-yogkk9-9uJ2h1f8T04CYjvi2nRcTTUA9IJJ0tX-Sz8DpJY8yRv3SlbZG3-Z11k0NtOFNQ7YtsvTSGy73ZYY5Ni1RCrQBMpYvoCf0Lyv0jCMoqVp_sR-v5H-J3w86duAQpbDAuYekF9qKTY7sI6V1owUqULC7ob26nEwG4gG_I8b_LZE-bJwPCBfhQsaTyvCM2mx56JQCuOTyiTgd9BEM09uGoFeQhtfcvOwsOjgVZiAqvBWuuo6MAo0ytuEKKhX3TTqalPBBmQAyUAzIjq5jZ-3PdhoYhOWi0B0-7VGndVOGskUkUTeask2B7-qPfr13GxAcTSOgS6oinbrr95zHiz7r2RPa1XDU7vewghINvt4STKf_38WaRx8g82xYGCyxE34Ll7r0POfnB0wut8B0VaOt4khEzjqzsGBQUhTwFNqgYWWyvhTl73jYiZj8lZxodpyhHMdJ-amC_epWpELBPbY_bFY1KMxZaYwXOsNX-GAUlm-6El8GKAfNh5hJIzWO5sfZI4dQxizd7SNIP3CT8xmRX86LUV5XNb5m8JoshRrKZYwCV5MGyVt2xezZtSWDvpsxdifQOwUTYzys4eTSkxIG6uuQ%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fhh.ru%2Femployer%2F196621%3Futm_source%3Dheadhunter%26utm_medium%3Dbanner%26utm_campaign%3Dadtech_fixprice_banner-450x375-vac%26utm_content%3Dcreative1",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования.",
+   "в архиве": "е часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отве",
+   "Вакансия в архиве": " · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, кот"
+  }
+ },
+ "138440441": {
+  "url": "https://tula.hh.ru/vacancy/138440441",
+  "title": "Вакансия Инженер по ручному тестированию (c навыками АТ) в Москве, работа в компании Перфоманс Лаб",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 21.12.2026 · Сейчас смотрят 5 человек Инженер по ручному тестированию (c навыками АТ) до 100 000 ₽ за месяц, на руки · Выплаты 2 раза в месяц Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Вам отказали Чат Приветствуем тебя, дорогой соискатель! :) Перфоманс Лаб – эксперт в области тестирования и обеспечения качества. На рынке с 2008. Тестируем IT-продукты и повышаем их качество. Занимаемся этим пятнадцать лет, очень любим свое дело! Всегда находимся в поиске –– идеальных решений, лучших методик и профессионалов, которые умеют стратегически мыслить и идти к общей цели. У нас ты можешь развиваться в разных направлениях, изучать новые инструменты и прокачивать свои навыки! Формат работы: удаленный из Москвы или МО Обязанности: Основной фокус: тестирование бэкенд (java + postman/insomnia) Написание и актуализация тест-кейсов заведение, локализация и мониторинг дефектов Коммуникации с разработчиками, аналитиками, владельцами продуктов и менеджерами в рамках работы (с релизами, дефектами и т.д.) Отчетность в р",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=2346901797969248430&adfox-version=1&duid=1797947202926007964&efc=1&esc=0&hash=248114350f6b8d91&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bklpkf&pr=eublrlo&puid1=92%3A1%3A1913%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=web_vacancy_status%3Aweb_hh_pro_cancellation_promo_b%3Aweb_hhpro_cjm_profile%3Aweb_setka_good_resume%3Aweb_hh_pro_lite_tariff%3Acp_banner_v2_catalog_list%3Ahhpro_ai_cover_letter_v3%3Ahhpro_resume_renewal%3Asite_setka_add_contacts_c%3Anew_model_experience_duties_rec%3Acp_banner_v2_catalog_top%3Aweb_portfolio_magritte%3Aan_negotiations_with_rating%3Ahhpro_ai_cover_letter_v2%3Aapplicant_vkid_auth_v2%3Asetka_search_banner_exp%3Ahhpro_resume_target_employer_b%3Anew_applicant_skills_test_result%3Aweb_vacancy_favorite_magritte%3Ahhpro_price_codes_five%3Asetka_resume_respects_full%3Aresume_profile_completeness_b%3Aweb_vacancy_search_tabs_select%3Aadvice_in_profile_mvp2_d%3Aweb_applicant_career_banner%3Aportfolio_62308_test_exp%3Atrudvsem_serp%3Aapplicant_blue_simplified_flow%3Ahhpro_lite_tariff_c%3Avacancy_statistics_freemium%3Atech_marketplace_pre_sale_chat%3Aapps_profile_tuning%3Amarketplace_filter_prices%3Aweb_vacancy_response_magritte%3Aportfolio_62663_anon_resume_hint%3Amax_auth_code_warning%3Acp_chat_list%3Adiscard_reasons_for_applicant%3Aweb_redesign_vacancy_contacts_b%3Acp_promo_c%3Asetka_vacancies_banner_reg%3Asite_setka_profile_icon%3Aweb_hhpro_rte%3Apayment_assist_oldpage%3Ahhpro_autoresponse%3Ahhpro_profile_entry_web_c%3Acp_catalog_search_hidden%3Aprofile_documents%3Aexperience_recommendations_v2%3Aweb_dsk_vacancy_header_c_v3%3Acp_banner_v2_lk%3Ahh_pro_cjm_negotiations_b%3Acp_ml_course_ranking%3Acp_managers_courses_carousel%3Amarketplace_main_redesign_2026%3Acareer-ru-personalization-v2%3Aapplicant_vacancy_contacts_qr&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=null&puid25=622296&puid26=null&puid27=100000&puid28=RUR&puid29=11&puid3=ru_RU&puid30=124&puid31=between1And3&puid32=%D0%A0%D0%B5%D0%B3%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5%20%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3A%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3ACucumber%3A%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5%20%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3APostman%3AJava&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=mpbfoyh&rqs=Qsf32GlNlDtg1SprAl98c1qZ9JTQj_5W&sj=oZgvUscWEmQkxGMNOh5WDvYHgL1oUktDWNfXY1cMbTXh25jO5hfNXNqGfYlickeHQY680OfcSYP8qkNnHHk2yb3JSQPfrXxCQHCt915O5bvjsxFAOG7vZvJDvhpH5TX74JUgKLkIG0EuLbW7V-bCYfFy-jmnQveJqrFGp2oiMn0Apz6OiEijN3fUPfq7l_3kXVO8uRe-x25OdzioKS4KrsOoLMGUPWOX6KSo_jOVP-R-5iuttUgfRo6NARtmhldnBYkN0gGp-mUaCgL_a2JiYYN9q_JegClyshrfauMC_cTtSwo2PbRuSorqjHRnrMVzIQBL708CEU-WCv0Hibe9hreokGxYUKA-zuZp8dMwQA1wJfBuF1mqa0Nm93lQYYZtxiXngcLrBkmSCHQjAqyTAuaPyqxqrmThCxARmwER6BtgVA5LyyPJn9sFdGcIDp9WLy8-6pMeFdrC6TONMD86kuoQWt4uzCCxruGJ5u6wrADqG7BFsF1cM-Wa96uwtcd-jp7SVKyxC1PBFvDsIoy3nqXayDYpQiolHTY7BsGYsDJ6TfKNTmxmqFxhTofqfQsNRFJ-2metiKvxoBbMkUugOq7n5X1g1-z62nZJBvd4QRg_CbOIpkMAZwYcucQugL-k_4uRImGnVgraWGBIUllTJusilf-XXUAPbP7dgMQ-PLzby44PeK7LYTFjfqfweH9QUp1GeErIhId5U6LlS-iiHEw8r3V26TIbSFsFPMT9h5LmVtOYLbI8tE8DVCRL51PhOE2h563cEStOMHZLirHoNSxl_wuaOMgE-EqkIuRCD3ZD1UY6F41DZp4qq_eqpZ3iiGBeBA7j6JmPOLJ6u-G90gZZ40gJaoiZZMZ7qw%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fhh.ru%2Fblog%2Fprofession-report%3Futm_source%3Dheadhunter%26utm_medium%3Dbanner%26utm_campaign%3Dadtech_professionreport_banner-450x375-vac%26utm_content%3Dcreative1",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {}
+ },
+ "139859449": {
+  "url": "https://tula.hh.ru/vacancy/139859449",
+  "title": "HeadHunter",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме У вас нет доступа к этой вакансии Возможные причины: · Работодатель ограничил доступ к вакансии К подходящим вакансиям Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования. Нахождение и фиксирование багов. Имеете опыт в тестировании от 3-х лет. Работали в автоматизации тестирования и желаете развиваться далее в этом направлении Vanessa... Откликнуться QA инженер (ЦФТ) Опыт 3-6 лет Можно удалённо Ит компания,Аутстафф Онлайн Москва Анализировать техническую документацию разного уровня зрелости и готов",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=4353501797969255629&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSVnnh5L&esc=0&hash=cdfe490869e8caeb&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkgerz&pr=dixfrfs&puid1=1913%3A113%3A92%3A230%3A113%3A230%3A1913%3A92&puid10=experience_recommendations_v2%3Acp_chat_list%3Aportfolio_62308_test_exp%3Aweb_vacancy_search_tabs_select%3Asetka_resume_respects_full%3Ahhpro_resume_target_employer_b%3Adiscard_reasons_for_applicant%3Acp_banner_v2_catalog_top%3Ahhpro_autoresponse%3Asite_setka_add_contacts_c%3Aweb_vacancy_response_magritte%3Amarketplace_main_redesign_2026%3Aweb_hhpro_cjm_profile%3Avacancy_statistics_freemium%3Acp_catalog_search_hidden%3Aweb_hhpro_rte%3Aweb_portfolio_magritte%3Aapps_profile_tuning%3Aweb_dsk_vacancy_header_c_v3%3Acareer-ru-personalization-v2%3Asetka_vacancies_banner_reg%3Amarketplace_filter_prices%3Apayment_assist_oldpage%3Ahh_pro_cjm_negotiations_b%3Atrudvsem_serp%3Aweb_redesign_vacancy_contacts_b%3Ahhpro_lite_tariff_c%3Aweb_hh_pro_cancellation_promo_b%3Acp_managers_courses_carousel%3Aapplicant_blue_simplified_flow%3Acp_banner_v2_catalog_list%3Anew_applicant_skills_test_result%3Ahhpro_resume_renewal%3Aadvice_in_profile_mvp2_d%3Aprofile_documents%3Acp_banner_v2_lk%3Ahhpro_price_codes_five%3Ahhpro_profile_entry_web_c%3Aweb_vacancy_favorite_magritte%3Amax_auth_code_warning%3Aresume_profile_completeness_b%3Ahhpro_ai_cover_letter_v3%3Aapplicant_vacancy_contacts_qr%3Aweb_hh_pro_lite_tariff%3Acp_promo_c%3Anew_model_experience_duties_rec%3Aweb_setka_good_resume%3Aweb_applicant_career_banner%3Aapplicant_vkid_auth_v2%3Aan_negotiations_with_rating%3Aweb_vacancy_status%3Aportfolio_62663_anon_resume_hint%3Atech_marketplace_pre_sale_chat%3Asite_setka_profile_icon%3Acp_ml_course_ranking%3Ahhpro_ai_cover_letter_v2%3Asetka_search_banner_exp&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid3=ru_RU&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=femoxuj&rqs=Qsf32GlNlDtn1Spr_3tc4sKkl1E2cLH9&sj=c2kOdneZgzBP7rlvsW0__o68CD7GGtw_X90Z_qi5TdsPj20gCFwFPrpldQOIz_9f2I_2g37cD7IU_3R2A4-BXZy2JO4RydYDxdMzr-8L_E0a6S2cWVYoYDamZZX2DYBtfLgw2e1kxmQ9LNfQWpiGkRstbi-GRgUNmTcwma3IsCP-KbSLYg3J1bmVMqsK2XINNmRlfOS8A3Nn_44MklhlLklJX_HkwK4VyuCH3mqa_7Mo7Sg9TZn_fzRdut-FWjiNaaosH9wWEKWf5LanuKvxjbRWlpqq5Qfv9bzY-jTMlnFBg9EpR4_5yJdybyRpmgKjG8ZW3ypBGiPbWgec869rsM67P2dRxaNB0oJ68REs0GuvPQMmbwbLL4RuU9jm1HgzVo6xGO4I4SG3h6MsZin_B6KNmmkwyOiOxktpKSIsnsLLOeQJRz_N0QJUMBVXZe1T2yDrNBaQWQ-XULECcfk0AsI7SylSk39-FYLv-N2AXihoakSjgz6kJW_7uBa4po5aEso_J3Lnn1-By6qssN6DmncIROsnyiSYc-kcStASBMK0yDoM_VMvOSDHcAlXAlTZwtmSE9AHyHqYPw4OJvl7rVwPnRTVpeCBzJAs-yBO0vSa4-snvdJrAcydnW0LxzAvvNLm5KH5Q7OxyeM4JtfDWfE-te6nR0nNG072SZ_gdaLEBUHVr37XmBmjCquX0BKuDy6USBvDOKgwmgVap9z0db0TupqGn_S_WBw6yxYmkBnNXx_i5IhHgSHJ2-m794zkrjgW_oNBzKMdMlN5zoTjGxWJ6tO1J1j2WUEeJ4OzRKTUCzyhMfYfiIh8pc8mTYtdC3yhCxIdn6Ekox-mkwE4_dXiEemtZrudc7hbCQ%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fhh.ru%2Femployer%2F196621%3Futm_source%3Dheadhunter%26utm_medium%3Dbanner%26utm_campaign%3Dadtech_fixprice_banner-450x375-vac%26utm_content%3Dcreative1",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования."
+  }
+ },
+ "139652272": {
+  "url": "https://tula.hh.ru/vacancy/139652272",
+  "title": "Вакансия Senior QA Automation Engineer (Java, API/UI, Kafka) в Москве, работа в компании Альфа-Селлер Технологии (вакансия в архиве c 30 ноября 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 28.11.2026 Senior QA Automation Engineer (Java, API/UI, Kafka) уровень дохода не указан Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт более 6 лет · Трудовой договор · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования. Нахождение и фиксировани",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=4297601797969263362&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=694ffd52e80b33ff&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=hlnnciv&puid1=1913%3A1%3A92%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=new_applicant_skills_test_result%3Aweb_vacancy_favorite_magritte%3Aweb_setka_good_resume%3Asetka_resume_respects_full%3Avacancy_statistics_freemium%3Ahhpro_ai_cover_letter_v3%3Aweb_applicant_career_banner%3Aresume_profile_completeness_b%3Acp_banner_v2_lk%3Acp_promo_c%3Acp_chat_list%3Acp_managers_courses_carousel%3Aportfolio_62663_anon_resume_hint%3Aapplicant_blue_simplified_flow%3Amarketplace_main_redesign_2026%3Ahhpro_resume_renewal%3Aweb_hh_pro_cancellation_promo_b%3Aweb_vacancy_status%3Aprofile_documents%3Aweb_vacancy_search_tabs_select%3Aan_negotiations_with_rating%3Aportfolio_62308_test_exp%3Aweb_hhpro_cjm_profile%3Amarketplace_filter_prices%3Aapps_profile_tuning%3Ahhpro_profile_entry_web_c%3Acareer-ru-personalization-v2%3Aapplicant_vacancy_contacts_qr%3Aweb_portfolio_magritte%3Ahhpro_autoresponse%3Aexperience_recommendations_v2%3Aweb_vacancy_response_magritte%3Adiscard_reasons_for_applicant%3Acp_banner_v2_catalog_list%3Acp_ml_course_ranking%3Asite_setka_add_contacts_c%3Amax_auth_code_warning%3Ahhpro_price_codes_five%3Anew_model_experience_duties_rec%3Atrudvsem_serp%3Aweb_hhpro_rte%3Ahhpro_resume_target_employer_b%3Aweb_hh_pro_lite_tariff%3Aadvice_in_profile_mvp2_d%3Ahh_pro_cjm_negotiations_b%3Aweb_redesign_vacancy_contacts_b%3Aweb_dsk_vacancy_header_c_v3%3Aapplicant_vkid_auth_v2%3Asetka_search_banner_exp%3Apayment_assist_oldpage%3Acp_banner_v2_catalog_top%3Ahhpro_ai_cover_letter_v2%3Asite_setka_profile_icon%3Asetka_vacancies_banner_reg%3Ahhpro_lite_tariff_c%3Acp_catalog_search_hidden%3Atech_marketplace_pre_sale_chat&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=null&puid25=8936669&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=124&puid31=moreThan6&puid32=Java%3Akafka%3AJUnit%205%3ARestAssured%3AJenkins%3AAllure%3AAssertJ%3AREST%20API%3AGit%3AGrafana%3APostgreSQL%3APostman&puid36=27%3A11&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=lkeapwd&rqs=Qsf32GlNlDtv1SpryyVKWTUObmDaFuuI&sj=fQ4VGuLDi6j7-GvTWvohx66A0u6WqyD9C0wEwZSRLl2vkV6JgvFbVyX0k1YRD7TEpT6uxhxiMdQPX1fnMwEjTHxREoiFE-GbbQqylIM-fOtCShjeaPNR940mGHqI4cNaza_ys823dF-272hyyEIl8VivKm3OtSGMmDjzIxg0SJJO2qkQ62K6L0WuQiFHhc5hcEsmnrTm7kD9taQyhdkzSOTXDLX1DEXpY1P8C585Ii1Jj-PMt2IqrmYXKz5s-sN1p82Jy1iOwlRjJB9MS41Jb7T_XcB1t1thLnEN_nLKKvdS1egOkyFk85Qkbvk40wqa6js00WSaiXKsOcxUiR_gaDKSKFQPV8ZyZGo0V0BpbmLdfHKvj6JjigOzVfoCO8U7K3hznrM2ZH2sjabaiGWHAAWi4rAg3ET2iDYK2sXOBtAYv1WcsNF6ybNKB-tBIAd8JKy2oTaLuqBQ3_fmnlg0q4cmLp7Z-WiZlQgWsM-SeIeJUGpcZUjbHxqYdT3vWMqsLSj0JMIZtQjFcj3xd6SqqDFJXifc3LlriqTvg-hxvql6xD5kuMtdIeda17eM6HM6Lb64a9BwmYQZX81kZr5KAtUMQKid3ljL-f0oA0jb-6bfOuTSmf5UlNieJCuE8x9tyxzgDdbq_YyZ53BhH-jvOJ8AoYsCEy4VGtyHNHsFnb3JWDkNo8kkW9htQssvZlQX1TIjyEv3XFxBd22tkf9BHQAu1jNCGv-PMvrBju4QQbZjNHuv_jCW3VVWvODmf013lB6uNCrxFkoya7ssOY92vtzc1PoBHBJ0C-tKv1L6x05_KXWXGn3GZ4ARwxn7aFofZAeEc-6lTFAdwH4rGyEIHt8hYl4UiGIkcwuggw%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования.",
+   "в архиве": "ая занятость · График 5/2 · Рабочие часы 8 Условия Опыт более 6 лет · Трудовой договор · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отве",
+   "Вакансия в архиве": "афик Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт более 6 лет · Трудовой договор · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, кот"
+  }
+ },
+ "139627908": {
+  "url": "https://tula.hh.ru/vacancy/139627908",
+  "title": "Вакансия QA инженер в Москве, работа в компании НКО ПЛАТЕЖИ И РАСЧЕТЫ (вакансия в архиве c 18 декабря 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 18.11.2026 QA инженер 140 000 – 180 000 ₽ за месяц, до вычета налогов · Выплаты 2 раза в месяц Где работать Москва · Стремянный переулок, 26 Добрынинская и ещё 2 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов монитори",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=9728561797969270822&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfvvdpFhz&esc=0&hash=1de6c0bdad2fc2c2&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkjfut&pr=ksqrveh&puid1=230%3A1913%3A1%3A113%3A92%3A113%3A230%3A1913%3A92&puid10=experience_recommendations_v2%3Acp_chat_list%3Aportfolio_62308_test_exp%3Aweb_vacancy_search_tabs_select%3Asetka_resume_respects_full%3Ahhpro_resume_target_employer_b%3Adiscard_reasons_for_applicant%3Acp_banner_v2_catalog_top%3Ahhpro_autoresponse%3Asite_setka_add_contacts_c%3Aweb_vacancy_response_magritte%3Amarketplace_main_redesign_2026%3Aweb_hhpro_cjm_profile%3Avacancy_statistics_freemium%3Acp_catalog_search_hidden%3Aweb_hhpro_rte%3Aweb_portfolio_magritte%3Aapps_profile_tuning%3Aweb_dsk_vacancy_header_c_v3%3Acareer-ru-personalization-v2%3Asetka_vacancies_banner_reg%3Amarketplace_filter_prices%3Apayment_assist_oldpage%3Ahh_pro_cjm_negotiations_b%3Atrudvsem_serp%3Aweb_redesign_vacancy_contacts_b%3Ahhpro_lite_tariff_c%3Aweb_hh_pro_cancellation_promo_b%3Acp_managers_courses_carousel%3Aapplicant_blue_simplified_flow%3Acp_banner_v2_catalog_list%3Anew_applicant_skills_test_result%3Ahhpro_resume_renewal%3Aadvice_in_profile_mvp2_d%3Aprofile_documents%3Acp_banner_v2_lk%3Ahhpro_price_codes_five%3Ahhpro_profile_entry_web_c%3Aweb_vacancy_favorite_magritte%3Amax_auth_code_warning%3Aresume_profile_completeness_b%3Ahhpro_ai_cover_letter_v3%3Aapplicant_vacancy_contacts_qr%3Aweb_hh_pro_lite_tariff%3Acp_promo_c%3Anew_model_experience_duties_rec%3Aweb_setka_good_resume%3Aweb_applicant_career_banner%3Aapplicant_vkid_auth_v2%3Aan_negotiations_with_rating%3Aweb_vacancy_status%3Aportfolio_62663_anon_resume_hint%3Atech_marketplace_pre_sale_chat%3Asite_setka_profile_icon%3Acp_ml_course_ranking%3Ahhpro_ai_cover_letter_v2%3Asetka_search_banner_exp&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=dobryninskaya%3Apaveletskaya%3Aserpukhovskaya&puid25=16747&puid26=140000&puid27=180000&puid28=RUR&puid29=11&puid3=ru_RU&puid30=124&puid31=between3And6&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=ktgtsrw&rqs=Qsf32GlNlDt21SprxVumrYqN5yuG7axF&sj=0CGe-VS-jg5LcrXuhImuoIR9vY2DbSZ4Zsza9WqwrhGyI0805OkKY4k3F-bXtzFkB_mkDK-8TCOqmzLlM113Le1fX0K7v3nrNxSc7pg7B_d6wsSK5OUcOHb7YU2cCUPwihXX7azg1PVDX1MGKsv5QSYt321KSvgVzs4RaYAIboGEn8inJltk1RnsRriaUed6eBCdFu71sbT-AhROISJ4Mf0_XuglhXWaXb1UTgkw5QYEnNdHp6ClnxoI1-p-cGGv9pBb32d2ZB1OWKykqvXocplNz01bpVIoexOXbzl0at_IT-Z1Uswa3OgriTEHb3kAFItrHSN02zDo2aG_ZWCnjz5gEmSEIXv936vEdBLxpyr4xv_t_jtjXQMD87yZ9C7HvrMCpNrgZPiNDURMzYphoYc4jbsrJ23vv2KhnTgQFF3i1RLFQsvz_BbM0-JKIBkopWnsFzIk2q1VdH1GVWsxoIth_Lvrp9kOVF-naobjkCFN2qTIlZjLqswZLrTefmD9czezuy2junuivKDEnVXovAp1rLeivYbbK2Kh_Yseq-gzjjf8K1djaIARZd8SorULkS_fj_67raG2Ld3TPP7TzNyEWUI1ZurQHpx2XQboc_1IFz6b4niGTTySkzboWlt6A6HCD_0vQSf6iXV2yHfmoc-tUX4qUPSLocW0lMmF4b3oBmUVGlXZp_8J9cyU1_UCoM7X1nZIn7YhjAmCWYGHiXra5DMMuSKVgsp0gn48f4e5mpj-C36aOyVS8uSOXp7ugzr0dO0AlGZ8pqTUUiRyCts-YyzU7nqveWFBCr8mes2x9wAmqqPhp8iBscLHHx4YHgC9uObDg-BLYJoX4xqw4bBVH9fkhV0APMuWJw%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fwcm.weborama-tech.ru%2Ffcgi-bin%2Fdispatch.fcgi%3Fa.A%3Dcl%26erid%3D%5BERID%5D%26a.ycp%3D%7Byclid%7D%26er%3D1%26a.si%3D9670%26a.te%3D840%26a.ra%3D%5BRANDOM%5D%26g.lu%3D",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования.",
+   "в архиве": "Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отве",
+   "Вакансия в архиве": "е График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, кот"
+  }
+ },
+ "139480121": {
+  "url": "https://tula.hh.ru/vacancy/139480121",
+  "title": "Вакансия Ведущий инженер ручного тестирования (РСХБ-Автоматизация) в Москве, работа в компании РСХБ-Интех (вакансия в архиве c 13 декабря 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 13.11.2026 Ведущий инженер ручного тестирования (РСХБ-Автоматизация) уровень дохода не указан Где работать Москва · Профсоюзная улица, 125А Теплый Стан На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Работа на месте работодателя, удалённо, гибрид Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Подходящие вакансии в этой компании QA-автоматизатор Python, Инвестиционное направление (РСХБ-Автоматизация) Опыт 3-6 лет Можно удалённо ООО РСХБ-Интех Онлайн 4.2 • 326 отзывов МоскваТеплый Стан Автоматизация тестирования (БД Oralce\\PostgreSQL, desktop приложения,очередей IBM MQ). Разработка и модернизация фреймворков автоматизации тестирования на Python. Опыт работы в сфере автоматизации тестирования от 3-х лет. Практический опыт программирования на Python. Понимание и применение паттернов проектирования... Откликнуться Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=139739170&employerId=3131901&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "on. Опыт работы в сфере автоматизации тестирования от 3-х лет. Практический опыт программирования на Python. Понимание и применение паттернов проектирования... Откликнуться Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. ",
+   "в архиве": "График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Работа на месте работодателя, удалённо, гибрид Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Подходящие вакансии в этой компании QA-автоматизатор Python, Инвестиционное направление (РСХБ-Автоматизация) Опыт 3-6 лет Можно удалённо ООО РСХБ-Интех Онлайн 4.2 • 3",
+   "Вакансия в архиве": "ятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Работа на месте работодателя, удалённо, гибрид Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Подходящие вакансии в этой компании QA-автоматизатор Python, Инвестиционное направление (РСХБ-Автоматизация) Опыт 3-6 лет Можно удалённо ООО РСХБ-Интех Онлай"
+  }
+ },
+ "137203001": {
+  "url": "https://tula.hh.ru/vacancy/137203001",
+  "title": "Вакансия Senior AQA, QA Automation Engineer (Java) в Санкт-Петербурге, работа в компании ЦРТ | Группа компаний",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 02.12.2026 · Сейчас смотрят 3 человека Senior AQA, QA Automation Engineer (Java) уровень дохода не указан Где работать Санкт-Петербург · Выборгская набережная, 45Е Выборгская и ещё 2 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт более 6 лет · Трудовой договор · Удалённо, гибрид Вам отказали Чат Глобальный разработчик продуктов и решений на основе разговорного искусственного интеллекта, машинного обучения и компьютерного зрения Технологический эксперт в области речевых технологий, генеративного искусственного интеллекта, лицевой и голосовой биометрии. В России решения ЦРТ работают в крупнейших банках, телеком-компаниях, ТЭК, госсекторе, АПК «Безопасный город». Технологии распознавания речи, голосовой биометрии и выявления дипфейков, разработанные в ЦРТ, занимают лидирующие позиции на российском рынке*. лет на рынке технологий ИИ сотрудников в штате компании офиса: в Москве и Санкт-Петербурге проектов по всему миру, в т.ч. проекты национального масштаба Мы запустили новый продукт - LLM-платформу для наших клиентов из госсектора и enterprise-сегмента. Сей",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   }
+  ],
+  "snippets": {}
+ },
+ "139779760": {
+  "url": "https://tula.hh.ru/vacancy/139779760",
+  "title": "Вакансия AQA Java Engineer в Москве, работа в компании Bell Integrator Регионы (вакансия в архиве c 15 декабря 2026)",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 24.11.2026 AQA Java Engineer уровень дохода не указан Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт более 6 лет · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования. Нахождение и фиксирование багов. Имеете опыт в тестировании от 3-х лет. Работ",
+  "already": false,
+  "archived": true,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=4024821797969293117&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=2a014d5b39b07754&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=ngqjrtm&puid1=230%3A1%3A92%3A113%3A1913%3A113%3A230%3A1913%3A92&puid10=web_vacancy_favorite_magritte%3Aresume_profile_completeness_b%3Aweb_vacancy_response_magritte%3Asetka_resume_respects_full%3Asite_setka_add_contacts_c%3Aweb_hhpro_cjm_profile%3Ahhpro_ai_cover_letter_v3%3Asite_setka_profile_icon%3Aweb_vacancy_status%3Aweb_vacancy_search_tabs_select%3Acp_promo_c%3Apayment_assist_oldpage%3Aweb_hh_pro_cancellation_promo_b%3Aprofile_documents%3Aadvice_in_profile_mvp2_d%3Asetka_search_banner_exp%3Aweb_portfolio_magritte%3Amarketplace_main_redesign_2026%3Aweb_setka_good_resume%3Aportfolio_62308_test_exp%3Avacancy_statistics_freemium%3Acp_banner_v2_lk%3Aweb_applicant_career_banner%3Ahhpro_lite_tariff_c%3Acp_catalog_search_hidden%3Adiscard_reasons_for_applicant%3Aweb_redesign_vacancy_contacts_b%3Aexperience_recommendations_v2%3Ahhpro_resume_target_employer_b%3Aapplicant_vacancy_contacts_qr%3Aapps_profile_tuning%3Atrudvsem_serp%3Aapplicant_blue_simplified_flow%3Ahhpro_price_codes_five%3Aweb_hh_pro_lite_tariff%3Atech_marketplace_pre_sale_chat%3Ahhpro_autoresponse%3Asetka_vacancies_banner_reg%3Anew_model_experience_duties_rec%3Aan_negotiations_with_rating%3Acp_banner_v2_catalog_list%3Acp_managers_courses_carousel%3Aweb_hhpro_rte%3Ahh_pro_cjm_negotiations_b%3Aportfolio_62663_anon_resume_hint%3Acp_chat_list%3Amax_auth_code_warning%3Aweb_dsk_vacancy_header_c_v3%3Ahhpro_resume_renewal%3Ahhpro_ai_cover_letter_v2%3Ahhpro_profile_entry_web_c%3Acp_banner_v2_catalog_top%3Amarketplace_filter_prices%3Acp_ml_course_ranking%3Aapplicant_vkid_auth_v2%3Acareer-ru-personalization-v2%3Anew_applicant_skills_test_result&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=null&puid25=10569584&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=96&puid31=moreThan6&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=cjowxfq&rqs=Qsf32GlNlDuN1SprwI5BxIZ8SPEDT6g4&sj=hN8eH4GznMs71FITuEhb4aZCdLo4BG4Zd_bhWQD52VfX_x_OQOso5CXnh8kAxgXzzT2coDqzRQLMjosLRD0VjWSgNTZwUP2O_8aFyHYS_kGjXbNe8XncPXmJ55xSwM8Kmori7mQ20MwA73Gm92BTqtMKiXbKWB9WsYNhIuqGnr0vlcj0KuVkv956OqQbVYoSVcYiXRNBCoyKqgSw972iftn3r99Hul9P9DtC59Hx3PeExWYscZhg9sF5zo8AMdXUIKpVvvpCrHqi8JeOKJWXOIxlXWxwQ10iy8mbBFRUtxAc02WEXma1idbKXZlgr0LhnzzmEtupsPSG_Sz3X_5ThAJE5FLnXZba_a3uj_Y6OwCprL5Z7PmCDM7PMKvXWC0Rx8Cg_sKsujDfVxNlNzuEt2BwiNbJAy6_SoJzZ1IpWbGu67ZglFJQREHhd4RpOmhpplR8OcHxFfDQhJArjDA65iY_yyRxfh9pEPOLCYEmhC4RLWYZnZb6B9TLNS00gZMroRbYazXta3FDW4HaI5-jnz8GmA2PX4WsIP-uJZoBE-kDQvuPXvi7nIa16Pxib8HFmIc1JEm5inRTrwNdv_1TtwDybtuo77G7Ij2An5wrVrXUC-qtBV03MhVkck5YHbMjtE1liPnzAHJd1McnbtX4X0GbT57PglC1b781hxGj3DJsO6hca-SxuVspuEEDkE_4v4YCXRV71iiNYXBJLAtb9QTwspeNH4N9Lp2TUSbJPSDHPM9RcJyZhjlj1KbGrE5k54yu5CiAuPubqhBvw4F488q373aqFgs7wevXo1qDTB6vRgizP0bZYjxOIx5XR9bfhCBhWYIxiAZttpI-MkePalauNa1BIFma-a-f0g%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования.",
+   "в архиве": " Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт более 6 лет · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отве",
+   "Вакансия в архиве": " работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт более 6 лет · Удалённо Вакансия перенесена в архив Пожаловаться на вакансию Вакансия в архиве Работодатель, вероятно, уже нашел нужного кандидата и больше не принимает отклики на эту вакансию Показать описание вакансии Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, кот"
+  }
+ },
+ "139766319": {
+  "url": "https://tula.hh.ru/vacancy/139766319",
+  "title": "HeadHunter",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме У вас нет доступа к этой вакансии Возможные причины: · Работодатель ограничил доступ к вакансии К подходящим вакансиям Вам подойдут эти вакансии Тестировщик-Автоматизатор/AQA (SDET) Опыт 3-6 лет Можно удалённо ООО ИЦ АЙ-ТЕКО 4.2 • 97 отзывов Москва Описание роли: инженер, который отвечает за ускорение доставки продукта с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования. Нахождение и фиксирование багов. Имеете опыт в тестировании от 3-х лет. Работали в автоматизации тестирования и желаете развиваться далее в этом направлении Vanessa... Откликнуться QA инженер (ЦФТ) Опыт 3-6 лет Можно удалённо Ит компания,Аутстафф Онлайн Москва Анализировать техническую документацию разного уровня зрелости и готов",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=3177751797969300404&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSqPusBn&esc=0&hash=0e15a6a10afb0b39&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkhvxh&pr=edztcpq&puid1=1913%3A230%3A92%3A113%3A113%3A230%3A1913%3A92&puid10=hhpro_resume_target_employer_b%3Aprofile_documents%3Ahhpro_resume_renewal%3Adiscard_reasons_for_applicant%3Ahhpro_price_codes_five%3Amax_auth_code_warning%3Acp_banner_v2_catalog_list%3Aapps_profile_tuning%3Aadvice_in_profile_mvp2_d%3Atrudvsem_serp%3Aweb_vacancy_status%3Aan_negotiations_with_rating%3Aapplicant_vacancy_contacts_qr%3Asetka_vacancies_banner_reg%3Asite_setka_profile_icon%3Ahhpro_ai_cover_letter_v3%3Amarketplace_main_redesign_2026%3Ahh_pro_cjm_negotiations_b%3Acp_promo_c%3Ahhpro_ai_cover_letter_v2%3Aweb_hh_pro_lite_tariff%3Acp_catalog_search_hidden%3Aweb_vacancy_search_tabs_select%3Asite_setka_add_contacts_c%3Anew_model_experience_duties_rec%3Asetka_resume_respects_full%3Aweb_vacancy_favorite_magritte%3Acp_managers_courses_carousel%3Aweb_vacancy_response_magritte%3Aapplicant_vkid_auth_v2%3Aapplicant_blue_simplified_flow%3Aweb_applicant_career_banner%3Acareer-ru-personalization-v2%3Aweb_hh_pro_cancellation_promo_b%3Acp_banner_v2_lk%3Acp_ml_course_ranking%3Atech_marketplace_pre_sale_chat%3Ahhpro_lite_tariff_c%3Aweb_setka_good_resume%3Asetka_search_banner_exp%3Anew_applicant_skills_test_result%3Ahhpro_profile_entry_web_c%3Ahhpro_autoresponse%3Aweb_portfolio_magritte%3Aportfolio_62308_test_exp%3Aportfolio_62663_anon_resume_hint%3Avacancy_statistics_freemium%3Aweb_hhpro_rte%3Apayment_assist_oldpage%3Aresume_profile_completeness_b%3Acp_banner_v2_catalog_top%3Aweb_redesign_vacancy_contacts_b%3Aexperience_recommendations_v2%3Aweb_dsk_vacancy_header_c_v3%3Aweb_hhpro_cjm_profile%3Amarketplace_filter_prices%3Acp_chat_list&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid3=ru_RU&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=galuevp&rqs=Qsf32GlNlDuU1SprPWKkmua86QJCUEh0&sj=NhAebBdS2-YUG2n1wTk9uBMAeZkMU0o6_i72eMQ21MB4vw7pB0IY38Z28FB1outWXXttCMZG1pz38iXCNO8v5a7MygwbeKfjaZmrWam4MLX-m_TajXV8E4xOLjwhpRA2Afkr4hIYbrbx77nBJQg7IQmmb_XmRg5THXTJjM2d4VoKmwZeqed7_vlX7bJ1-okxI8KphyI-FQMytynznkhbNUkAnnmSWGn7GkpkJV_0VIBx2DwOtwBRufOxxPs0Wdu1zsYnBudajXWmaiLz_4yvdyGSXi4LcZ4KpRyJyfYpEyJS6rjttB1J6MIVDdV17YNxaJw2bLjlZDp7dVW3uQop1belckgwQCdiP-mUXgqSym0urYnuFbr1A5zLvv8fx-vmPHTWhla2cB0_y_idt_G8HVZHC37bAkcPCK25uPTYrwrwZBGa6qWTg0VscbayUYA_ah-vISFww72__YAAeN70_AwFfB5dTgWlZk0M6GfiZB4itxGr-fC2mAi074MnlHSy7rUssp5tSaw60IskCsJz5mRqvYC0ZdnLLC9Fxy_ZXfcxd-DFzgs6wzmNbFtp_sPUFOMjUAQgoyeYF03K1SIVmTF2Rf0fV-rDVKM8mMzNBGhY-H7msfgKUvxDSdh9eYe3tFLTpMJYEXSajIW3glRti_fu-uy3mP4rtVZ5KD6WmEEfv6m1vkX9la9tIIvo6yMTDn1k7tfmEK-8Z37WbNFBMfUsUyMgmfA5Q_S1Cc24c9tL_XIZT8IeQRP_MwAbBznfQI19AhlK5jCunX_woql0RPKuDs1vUAgmmPOu2uKSUtm28kVxYI31bRr4Ty4H574QdzZAo3y5Kp7mNK_sYG1qcj9Xu6fChj_1LReZdg%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fhh.ru%2Farticle%2F34537%3Futm_source%3Dheadhunter%26utm_medium%3Dbanner%26utm_campaign%3Dadtech_pyaterechka_banner-450x375-vac%26utm_content%3Dcreative1",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "а с помощью автоматизации процессов обеспечения качества. Фреймворки для тестирования. От 3х лет коммерческого опыта. Есть коммерческий опыт в SDET от 3-х лет: Откликнуться Связаться Инженер по автоматизированному тестированию 1С Опыт 3-6 лет Можно удалённо MERLION TECH 3.7 • 1926 отзывов КрасногорскВолоколамская и еще 3 Автоматизация тестирования API Автоматизация E2E тестов. Развитие и сопровождение инструментов мониторинга и отчетности автотестирования."
+  }
+ },
+ "139746732": {
+  "url": "https://tula.hh.ru/vacancy/139746732",
+  "title": "Вакансия Fullstack QA Engineer в Москве, работа в компании Smart Dev",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 20.12.2026 · Сейчас смотрят 3 человека Fullstack QA Engineer уровень дохода не указан Где работать Москва · набережная Академика Туполева, 15к22 Бауманская и ещё 3 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Договор ГПХ с физлицом · Удалённо, гибрид Вам отказали Чат Smart Dev — эксперты в области ИТ-решений. Мы помогаем компаниям навести порядок в ИТ-бюджетах и запускать проекты без сюрпризов: проводим аудит затрат на ИТ и оценку проектов, а также разрабатываем ПО на основе спецификаций. Наш ИИ-агент разбирает техническое задание и рассчитывает трудоёмкость в человеко-днях, сроки, план работ и потребность в FTE — по коэффициентам, откалиброванным на фактических данных ваших прошлых проектов. Это значит, что оценки опираются не на усреднённые отраслевые бенчмарки, а на реальную статистику заказчика: как команда работала раньше, где возникали отклонения и какие задачи занимали больше времени, чем планировалось. Заказчик: один из крупнейших банков РФ. Что Вам предстоит делать? - Участие в написании и ревью тест-кейсов и автоматизация их на Pyt",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140991040&employerId=816&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604455&employerId=160748&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=5955371797969307925&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfvvdpFhz&esc=0&hash=aacbb690d583416a&initial-engine-id=rby&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkjfut&pr=kdxqigy&puid1=92%3A1%3A1913%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=trudvsem_serp%3Acp_ml_course_ranking%3Ahhpro_autoresponse%3Asite_setka_add_contacts_c%3Ahhpro_ai_cover_letter_v3%3Aapplicant_vacancy_contacts_qr%3Acp_banner_v2_lk%3Aweb_hhpro_cjm_profile%3Aapps_profile_tuning%3Ahhpro_ai_cover_letter_v2%3Ahh_pro_cjm_negotiations_b%3Ahhpro_resume_target_employer_b%3Ahhpro_price_codes_five%3Asetka_vacancies_banner_reg%3Aapplicant_vkid_auth_v2%3Acareer-ru-personalization-v2%3Aweb_dsk_vacancy_header_c_v3%3Asetka_resume_respects_full%3Aweb_applicant_career_banner%3Amarketplace_main_redesign_2026%3Acp_promo_c%3Acp_chat_list%3Atech_marketplace_pre_sale_chat%3Aportfolio_62663_anon_resume_hint%3Acp_banner_v2_catalog_list%3Amarketplace_filter_prices%3Aan_negotiations_with_rating%3Aadvice_in_profile_mvp2_d%3Avacancy_statistics_freemium%3Aweb_setka_good_resume%3Aweb_vacancy_response_magritte%3Aresume_profile_completeness_b%3Aweb_hh_pro_cancellation_promo_b%3Aprofile_documents%3Anew_applicant_skills_test_result%3Asite_setka_profile_icon%3Aportfolio_62308_test_exp%3Ahhpro_resume_renewal%3Aweb_vacancy_search_tabs_select%3Aexperience_recommendations_v2%3Ahhpro_profile_entry_web_c%3Anew_model_experience_duties_rec%3Aapplicant_blue_simplified_flow%3Aweb_vacancy_status%3Amax_auth_code_warning%3Aweb_hh_pro_lite_tariff%3Aweb_hhpro_rte%3Acp_banner_v2_catalog_top%3Asetka_search_banner_exp%3Acp_managers_courses_carousel%3Aweb_vacancy_favorite_magritte%3Aweb_redesign_vacancy_contacts_b%3Acp_catalog_search_hidden%3Apayment_assist_oldpage%3Adiscard_reasons_for_applicant%3Aweb_portfolio_magritte%3Ahhpro_lite_tariff_c&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=150to200&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=baumanskaya%3Akurskaya%3Akurskaya%3Akurskaya&puid25=13134785&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=124&puid31=between3And6&puid32=Python%3AJenkins%3ASQL%3AGit%3APytest%3ABDD%3AGherkin%3A%D0%A0%D1%83%D1%87%D0%BD%D0%BE%D0%B5%20%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3A%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%3AAtlassian%20Confluence%3AAtlassian%20Jira&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=22&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=isznym&rqs=Qsf32GlNlDub1SpruLdyk6Cba9Olyt_4&sj=RzlnvguNQsdWoJaQw9OGhQpxG591r6kAIdvnIPhwJamjZ6hV3qg8XAtHdmoANMmHeuhb8UwQdFvqEuYcJmby01bt6vHGXs20u_-_E_CjVIEqH9jV6RGx4Y_e1G8XCcgMWV0R2ghO-10XHa2gsM8BgYvgFTmV7Sr_b2fgbvUQZ9qtKw4jY7UNuIJCuDgjy85qCBk__tg5DKYbfpQwdM7h8zei-lX38y3ScuQ0li8VW16vsx9FeRKzBRIKzKIVamURAsOHMphTEQU-4ZXhE6IVmGeyvd3CzDZkbN4K4bFZIYKRtNsuc6yZ0nVWRRwm_5cXnseoVugQ_c570PSgZG4dXXMB8iMa64JyboQyOAevXUJHbrCpyQSZbv1i5-j0ammVgdQYg9h2xEAPPzuA-L0MHMrDgvXld9kXuTMzNaTXppXYH-0LvCB-hjG6phdK6h5-vDaYEKUarSt-AqyvsU_PZj3dmpFyrHaVYMl6KGkWnER4esCGze0XqiOrbIoIjtnKdSVulai4D6EMsR6nGeXGTQuM9tRW3-yqUS3mbWLszLtZRStOnrIbaHGh3xYBg5wK-_eYa-WdHI-giHaASBeYJP3oym3dWPx20rKjPBg7jaqZPfahrqvPUiDJdVsm2pEpjj6HeTGpHrtd2f-Iaj3-sU8UWrFjgRmIoKbqGMrPW8At8uijKbZS-gGBv7U9zj4jxDP8F1-P8boFLm2HDi3SAmx8HiNDHejSrZqAM11GkswNBMk0epLY-D1q8Nogw7myzYpwQ7IPT1o3U0BabTwrr5lf6Ncw93RJhtE3nnP84Bt5QDKXWa8vgmWrHq7jiXU0pvpZbBuRhj-XGK5Gt8NMa_RLrakcpwlpReZqiA%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fwcm.weborama-tech.ru%2Ffcgi-bin%2Fdispatch.fcgi%3Fa.A%3Dcl%26erid%3D%5BERID%5D%26a.ycp%3D%7Byclid%7D%26er%3D1%26a.si%3D9670%26a.te%3D840%26a.ra%3D%5BRANDOM%5D%26g.lu%3D",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {}
+ }
+}
