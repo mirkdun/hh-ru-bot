@@ -8,6 +8,7 @@ Use the `hh-ru-apply` skill whenever the user asks to: search hh.ru vacancies, r
 
 - **Use the provided tool/skill flow, never ad-hoc commands.** Do not hand-write one-off Playwright/fetch scripts when `tools/hh-ru-apply/hh_ru_apply.py` or the documented `run.py` flow covers the operation. Extend the tool instead of bypassing it.
 - **Never bypass anti-bot protection.** CAPTCHAs are solved by the user manually — hand over and wait; never auto-fill, retry-storm, or rotate anything to evade them.
+- **Raise the user's resume in hh.ru search before every application batch** ("прогон") using the standard hh.ru "поднять резюме" action when it is already available. Do not buy paid promotion or change account settings to enable it; if boosting is unavailable, note it in the batch report.
 - **Never change the user's hh.ru account settings** (resume visibility, searchability, notifications). If a vacancy form demands it, skip the vacancy and note it in the report.
 - **Stop-companies are absolute**: Ростелеком, РТК/RTK and subsidiaries, Ак Барс Банк — never apply, no exceptions without an explicit user override for that specific vacancy.
 - **Never invent resume facts.** Letters and chat answers use only verified facts from the resume (see `config.yaml` and knowledge doc).

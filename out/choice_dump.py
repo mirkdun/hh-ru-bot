@@ -2,7 +2,8 @@
 """Дамп вопросов-выбор (radio/checkbox) формы отклика для vacancyId из argv[1]."""
 import json
 import sys
-sys.path.insert(0, "/home/ubuntu/hh_bot")
+import os
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 from bot.session import HhSession
 
 HASH = "be85e523ff0f84f85d0039ed1f6f5238573166"

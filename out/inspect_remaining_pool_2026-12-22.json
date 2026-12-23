@@ -1,0 +1,1753 @@
+{
+ "140616898": {
+  "url": "https://tula.hh.ru/vacancy/140616898",
+  "title": "Вакансия Инженер по тестированию OLTP в Алматы, работа в компании БПС Инновационные Программные Решения",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 17.12.2026 · Сейчас смотрят 6 человек Инженер по тестированию OLTP уровень дохода не указан Где работать Москва · улица Земляной Вал, 50а На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо, гибрид Откликнуться «БПС» - IT компания, лидер в области решений для платежной индустрии. Компания основана в 1996 году. «БПС» является разработчиком и дистрибьютором семейства продуктов SmartVista, которые обеспечивают поддержку и оптимизацию бизнес-процессов в сфере платежей. Сейчас мы активно расширяемся и ищем опытного тестировщика для работы с продуктом SmartVista FrontEnd – фронтальная система, предназначенная для обработки авторизационных запросов в режиме онлайн. Чем предстоит заниматься: Написанием и документированием текст-кейсов для внутренней системы автоматизированного тестирования Тестированием программных продуктов (ручное, функциональное, регрессионное) Классификацией, регистрацией и контролем за состоянием выявленных проблем; взаимодействием с группой разработки и аналитиками Подготовкой и эксплуатацией тестовых стен",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140616898&employerId=2722&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140616898&employerId=2722&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140616898&employerId=2722&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=139879420&employerId=205135&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "тать Москва · улица Земляной Вал, 50а На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо, гибрид Откликнуться «БПС» - IT компания, лидер в области решений для платежной индустрии. Компания основана в 1996 году. «БПС» является разработчиком и дистрибьютором семейства продуктов SmartVista, которые обеспечивают поддержку и оптимизацию бизнес-процессов в сфере платежей. Сейчас мы активно расширяемс"
+  }
+ },
+ "140867447": {
+  "url": "https://tula.hh.ru/vacancy/140867447",
+  "title": "Вакансия QA Fullstack Engineer в Москве, работа в компании USETECH",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 21.12.2026 · Сейчас смотрят 7 человек QA Fullstack Engineer уровень дохода не указан Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо Откликнуться Юзтех – группа аккредитованных ИТ-компаний полного цикла разработки с многолетней экспертизой в передовых технологиях: DWH, BigData, AI/ML, Blockchain, BI, предиктивная аналитика, цифровые двойники производства и рисков. ГК Юзтех является технологическим партнером таких компаний, как Mail.ru, 2Gis, НЛМК, Еврохим, ГоИнвест, Альфа-Банк, Сбер, ВТБ, МКБ, Самолет, Х5 retail Group, Газпромнефть, Леруа Мерлен, Ситилинк, Ланит, IBS. Также, ГК разрабатывает собственные ИТ-продукты (Юзбас, Октопус, Тил Эйчар) и флагманские проекты, которыми пользуется 70% населения страны. Сфера: Ищем QA Fullstack Engineer в одну из двух команд, занимающихся развитием цифровых сервисов для юридических лиц, сбором клиентской обратной связи, управлением ограничениями и обеспечением безопасности пользователей. Формат: удалёнка. Мы ожидаем: Коммерческий опыт работы в QA от 5 лет. Опыт тестиров",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140867447&employerId=681672&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140867447&employerId=681672&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140867447&employerId=681672&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140038128&employerId=1623367&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=2562921797971411410&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfvvdpFUk&esc=0&hash=6b43d3d8ebdc08bd&initial-engine-id=pqw&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkjftp&pr=ibydjvw&puid1=113%3A1%3A92%3A230%3A1913%3A113%3A230%3A1913%3A92&puid10=setka_search_banner_exp%3Acp_managers_courses_carousel%3Aportfolio_62308_test_exp%3Aweb_vacancy_favorite_magritte%3Avacancy_statistics_freemium%3Aweb_hh_pro_lite_tariff%3Anew_applicant_skills_test_result%3Aan_negotiations_with_rating%3Aprofile_documents%3Asite_setka_add_contacts_c%3Aapps_profile_tuning%3Aweb_vacancy_status%3Aapplicant_vkid_auth_v2%3Acp_banner_v2_catalog_top%3Ahhpro_lite_tariff_c%3Anew_model_experience_duties_rec%3Ahhpro_profile_entry_web_c%3Asetka_vacancies_banner_reg%3Aweb_hh_pro_cancellation_promo_b%3Aapplicant_vacancy_contacts_qr%3Atech_marketplace_pre_sale_chat%3Asetka_resume_respects_full%3Aweb_vacancy_response_magritte%3Acp_promo_c%3Aweb_redesign_vacancy_contacts_b%3Amax_auth_code_warning%3Atrudvsem_serp%3Aweb_hhpro_cjm_profile%3Ahhpro_ai_cover_letter_v2%3Acp_chat_list%3Ahhpro_ai_cover_letter_v3%3Acp_catalog_search_hidden%3Aapplicant_blue_simplified_flow%3Ahhpro_resume_target_employer_b%3Aweb_applicant_career_banner%3Amarketplace_main_redesign_2026%3Aexperience_recommendations_v2%3Aweb_dsk_vacancy_header_c_v3%3Amarketplace_filter_prices%3Ahh_pro_cjm_negotiations_b%3Aportfolio_62663_anon_resume_hint%3Ahhpro_resume_renewal%3Aadvice_in_profile_mvp2_d%3Ahhpro_autoresponse%3Aweb_vacancy_search_tabs_select%3Acp_ml_course_ranking%3Ahhpro_price_codes_five%3Adiscard_reasons_for_applicant%3Aweb_hhpro_rte%3Aresume_profile_completeness_b%3Asite_setka_profile_icon%3Acp_banner_v2_catalog_list%3Aweb_portfolio_magritte%3Aweb_setka_good_resume%3Acareer-ru-personalization-v2%3Apayment_assist_oldpage%3Acp_banner_v2_lk&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=100to150&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=null&puid25=681672&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=96&puid31=between3And6&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=23&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=bwlrfka&rqs=Qsf32GlNlDvT3Sprr0QjHMLlV2N0pZMO&sj=76K_r3ObvzYN-fHp1q8PjACq_1HbM4dyxc9DdATmc1S1Pq1r5zH4nrzArkDTUaTnDVnAObRzcHzVJxWLBxfqCSEVr_33JmbYH98M0uUrSONSjVyfZf0EEu5ebvqU7cSpJ5jOx6JD_MJ2S9k062gQZjv_E9Z-tfrwmqRBisCXrNw31dUu38SvzTr1xg0bw5pyZDGQT3u0_3-OPhLCFrh_-jqE4XQeCNKfi3DILtVecPmIipKyb-5XNJLJ0GmmsNaN99-x5cEhdoPvzEvN6L1LFdml9c1yvtLMx_V2dnya_9Wb-06mULDPil6u5Kru1K6A_izyS0l4hkgr5PCZdImTOBAEFbpCri2tVg84wGysddGa2RzEeHFnUH2-IH5Wz7T4lknr0Skktkl24Yd-yaUnCCyY6pW6kw55Zsb-t84Kzp2tDN2RUh1Sts3ldCZ3TxMwSrxkh2cI2DaMoPcXOPq40AVTzYSLwBlmFJWS4Jzgasz-F6dNzHtfMgPda9SWQvV29hm-9YCI8uQ0hVzJTNZnRJ-5EYxku8AJsPmQH2dFMttFKJtbJ-0GehFEovmy-p1yYhKxJ6vHjOQlH2PPVB-umTZTJ3xcbi_2G3I_g__hBY0TFcb3nMFDR-gsnMKbkJaAUai0QQlDOTyNlaz4URbz-VncM2pu3noQSzGFXyxI5wvShEl5CPKzjYcbTLNCJqgDOin7M3Ujbvr9xGx0jhl_lcYe5OL7SCbjNmfsTdtm2lSESutqEMioxs9pIV9wEuqP_wG8mFe5ifpgR5RZ-TFopZA3WROiCniqS5BjHHMCjQJugPLjUR73GxH0w8TwwivEfoN5gP6uyLYnyjAuOy5xC3xEcptY2PTBcO8Fvw%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fwcm.weborama-tech.ru%2Ffcgi-bin%2Fdispatch.fcgi%3Fa.A%3Dcl%26erid%3D%5BERID%5D%26a.ycp%3D%7Byclid%7D%26er%3D1%26a.si%3D9670%26a.te%3D840%26a.ra%3D%5BRANDOM%5D%26g.lu%3D",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": " Engineer уровень дохода не указан Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо Откликнуться Юзтех – группа аккредитованных ИТ-компаний полного цикла разработки с многолетней экспертизой в передовых технологиях: DWH, BigData, AI/ML, Blockchain, BI, предиктивная аналитика, цифровые двойники производства и рисков. ГК Юзтех является технологическим партнером таких компаний, как Ma"
+  }
+ },
+ "140024672": {
+  "url": "https://tula.hh.ru/vacancy/140024672",
+  "title": "Вакансия QA Engineer в Москве, работа в компании NM Technologies HK Limited",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрят 10 человек QA Engineer от 200 000 ₽ за месяц, на руки Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Удалённо Вы откликнулись Чат Мы NM Technologies – команда профессионалов, разрабатываем и поддерживаем ПО в рамках международного финтех проекта. Проект специализируется на предоставлении доступа к инструментам финансовых рынков для трейдинга и инвестиций. Активно развиваемся и пополняем количество рынков присутствия, в число которых уже входят Европа, Юго-Восточная Азия, Ближний Восток, Африка и Латинская Америка. Для поддержания и развития текущих проектов и реализации в ближайшем будущем новых проектов мы расширяем свою команду и ищем QA Engineer! Чем предстоит заниматься: Выстраивать и совершенствовать процесс тестирования на проекте; Проводить тест-дизайн: определять, что и почему нужно проверять, приоритизировать сценарии по рискам; Тестировать API (Postman/Insomnia/curl, DevTools), веб-интерфейсы и мобильные приложения на iOS и Android; Работать с микросервисной архитектурой и брокерами сообщений; ",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=139932325&employerId=2014445&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=6894991797971418727&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfvvdpFUk&esc=0&hash=1ed0b75e10d61148&initial-engine-id=pqw&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkjftp&pr=dtapihr&puid1=113%3A1%3A92%3A230%3A1913%3A113%3A230%3A1913%3A92&puid10=setka_search_banner_exp%3Ahhpro_ai_cover_letter_v3%3Atech_marketplace_pre_sale_chat%3Acp_banner_v2_catalog_top%3Acp_managers_courses_carousel%3Ahhpro_resume_renewal%3Amarketplace_main_redesign_2026%3Aresume_profile_completeness_b%3Aweb_vacancy_status%3Acp_banner_v2_catalog_list%3Acareer-ru-personalization-v2%3Asetka_resume_respects_full%3Aweb_vacancy_search_tabs_select%3Aprofile_documents%3Aweb_vacancy_favorite_magritte%3Aadvice_in_profile_mvp2_d%3Apayment_assist_oldpage%3Aweb_portfolio_magritte%3Adiscard_reasons_for_applicant%3Aportfolio_62663_anon_resume_hint%3Ahhpro_lite_tariff_c%3Asetka_vacancies_banner_reg%3Acp_ml_course_ranking%3Acp_chat_list%3Aweb_hh_pro_cancellation_promo_b%3Acp_catalog_search_hidden%3Aapplicant_vkid_auth_v2%3Asite_setka_profile_icon%3Aexperience_recommendations_v2%3Ahhpro_ai_cover_letter_v2%3Ahhpro_profile_entry_web_c%3Aweb_applicant_career_banner%3Aapplicant_blue_simplified_flow%3Aweb_dsk_vacancy_header_c_v3%3Asite_setka_add_contacts_c%3Aweb_vacancy_response_magritte%3Aapplicant_vacancy_contacts_qr%3Aweb_setka_good_resume%3Acp_banner_v2_lk%3Ahh_pro_cjm_negotiations_b%3Atrudvsem_serp%3Amarketplace_filter_prices%3Aweb_hhpro_rte%3Aapps_profile_tuning%3Amax_auth_code_warning%3Aweb_hh_pro_lite_tariff%3Avacancy_statistics_freemium%3Ahhpro_autoresponse%3Aportfolio_62308_test_exp%3Aan_negotiations_with_rating%3Anew_model_experience_duties_rec%3Acp_promo_c%3Aweb_hhpro_cjm_profile%3Ahhpro_price_codes_five%3Anew_applicant_skills_test_result%3Ahhpro_resume_target_employer_b%3Aweb_redesign_vacancy_contacts_b&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=100to150&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=null&puid25=12132508&puid26=200000&puid27=null&puid28=RUR&puid29=11&puid3=ru_RU&puid30=124&puid31=between1And3&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=23&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=mqcyuvh&rqs=Qsf32GlNlDva3SprE75Iijr5Bk-hBs_V&sj=yl0kwd317zW9Y9x85_7Hyi8AMgMWaHjXizicRuBk0HpkqhVTuGV8bcxBoqApqAGGtpOgykldZqo83cygdZ1YtoXkqEKjM5UZyTU2lLS0nUB1wyHD_ylwdjd4RO58zZdBtj1g3NQGMnpNv04VPEa6BvcI7DhE2fXEv3kgRD9xEovzriu2-AxVbZatA5XIbJ9FNbH3F9Peu6A78KqHv77l15ajZU029rHr4fzacKfot7z-v1bY4d1td8ecXENxRJN0sCdU-0pGeUmb5bJi1I1ak1dbKAS-COsSPScafKP0Wi8S0ePsJZZO2ppuKilrmClYLAZg8zSgU71Ga_lZj46MZVEPjuAVFkc0OHSCP7Apon0kWgMgptwGP75Us3F7F985cOKXtWPxRa23GG2u7d0QZ57AZFDt-PIta_09UxWa_LWVS2GOTJT_9Osy2GcvLBKv_kfIbETm7poRiRz4LLwqJkle0VHCZpsKgXFTdruWxMPFPc5LYxix8xxCn4bu7CbsmGbY_O0KoOO4lSzuxOmLRAbuZV7OfXMls_p-z88VB7BWkCMSOpBMq0v3ga95JTcocekPJr-b-gwXx1I9eMC-j1s67NlUD4yw4AflOL4jEi-AHnrULaMBPXU5OM3JggP01aTcXhRO5FNuK11WJUNYACf_YRMdmp6dSWmocABmLIcO1LNj55fRuoMMzY5Vs1jFlpKoE0daJO4KiqkKevJv7ID7v_G4KQpDu_zV2EYI2a4dsQ-CKrI5Eg29kmVJj1TgFkiibE7nkU8cG-H4BwuoXvqc8G16FiqYX8YgwD2Y4fUzZCm65-QDKAZq-dg1pijW_c1q2JWpv2-E9udROGcyhqcI4khquNG1tsu-9g%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fwcm.weborama-tech.ru%2Ffcgi-bin%2Fdispatch.fcgi%3Fa.A%3Dcl%26erid%3D%5BERID%5D%26a.ycp%3D%7Byclid%7D%26er%3D1%26a.si%3D9670%26a.te%3D840%26a.ra%3D%5BRANDOM%5D%26g.lu%3D",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "0 человек QA Engineer от 200 000 ₽ за месяц, на руки Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Удалённо Вы откликнулись Чат Мы NM Technologies – команда профессионалов, разрабатываем и поддерживаем ПО в рамках международного финтех проекта. Проект специализируется на предоставлении доступа к инструментам финансовых рынков для трейдинга и инвестиций. Активно развиваемся и пополняем количество рынков пр"
+  }
+ },
+ "140115336": {
+  "url": "https://tula.hh.ru/vacancy/140115336",
+  "title": "Вакансия Senior QA Engineer (back+AI) в Санкт-Петербурге, работа в компании iFuture",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 21.12.2026 · Сейчас смотрят 3 человека Senior QA Engineer (back+AI) уровень дохода не указан Где работать Санкт-Петербург · Липовая аллея, 9 Комендантский проспект и ещё 2 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт более 6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вы откликнулись Чат iFuture – это продуктовая IT-компания, которая разрабатывает собственный международный продукт с многомиллионной аудиторией в сфере спортивной аналитики и развлечений уже на протяжении 28 лет. Чем предстоит заниматься: ​​ Обеспечивать качество backend‑сервисов на всех этапах разработки: от анализа требований до мониторинга после релиза Тестировать адаптивный веб-интерфейс (~10–30%) в связке с backend Проектировать стратегию тестирования - определять объём, подходы, приоритезировать проверки Анализировать требования, выявлять пробелы и формировать тестовую документацию Активно взаимодействовать с командой разработки, аналитиками и DevOps — участвовать в ревью, уточнении требований, планировании Участвовать в развитии инфраструктуры тестирова",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=139942891&employerId=4295296&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140461535&employerId=2968394&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=7575071797971425951&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfvvdpFUk&esc=0&hash=0ce295f00d41b1bb&initial-engine-id=pqw&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkjftp&pr=lyenghm&puid1=92%3A2%3A1913%3A113%3A230%3A113%3A230%3A1913%3A92&puid10=profile_documents%3Acp_banner_v2_catalog_list%3Atrudvsem_serp%3Aportfolio_62308_test_exp%3Aapps_profile_tuning%3Ahhpro_autoresponse%3Ahhpro_resume_target_employer_b%3Aapplicant_vkid_auth_v2%3Aexperience_recommendations_v2%3Aan_negotiations_with_rating%3Acp_catalog_search_hidden%3Aresume_profile_completeness_b%3Aweb_hh_pro_cancellation_promo_b%3Ahhpro_lite_tariff_c%3Aportfolio_62663_anon_resume_hint%3Atech_marketplace_pre_sale_chat%3Aapplicant_blue_simplified_flow%3Aweb_hhpro_cjm_profile%3Anew_model_experience_duties_rec%3Acp_banner_v2_lk%3Asite_setka_add_contacts_c%3Apayment_assist_oldpage%3Amarketplace_filter_prices%3Adiscard_reasons_for_applicant%3Aweb_vacancy_favorite_magritte%3Aweb_applicant_career_banner%3Aadvice_in_profile_mvp2_d%3Acp_chat_list%3Aweb_hh_pro_lite_tariff%3Ahhpro_price_codes_five%3Amax_auth_code_warning%3Acareer-ru-personalization-v2%3Ahhpro_resume_renewal%3Avacancy_statistics_freemium%3Asite_setka_profile_icon%3Aweb_redesign_vacancy_contacts_b%3Aweb_portfolio_magritte%3Aweb_dsk_vacancy_header_c_v3%3Acp_banner_v2_catalog_top%3Aweb_hhpro_rte%3Acp_managers_courses_carousel%3Asetka_search_banner_exp%3Ahhpro_ai_cover_letter_v3%3Aweb_setka_good_resume%3Acp_promo_c%3Aapplicant_vacancy_contacts_qr%3Ahhpro_ai_cover_letter_v2%3Asetka_resume_respects_full%3Aweb_vacancy_response_magritte%3Anew_applicant_skills_test_result%3Aweb_vacancy_search_tabs_select%3Acp_ml_course_ranking%3Ahh_pro_cjm_negotiations_b%3Ahhpro_profile_entry_web_c%3Asetka_vacancies_banner_reg%3Amarketplace_main_redesign_2026%3Aweb_vacancy_status&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=100to150&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A231%3A2&puid24=komendantskiy_prospekt%3Astaraya_derevnya%3Achyornaya_rechka&puid25=1573351&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=124&puid31=moreThan6&puid36=27%3A11&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=23&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=bxwpqyr&rqs=Qsf32GlNlDvi3SprDwkEKfHsIEOD9biR&sj=dHZIa0Np3886ZFfpU-SWwF0gHjnDzMl5zHVsQkuyjl37Dt1Og9YL-7VSQG_3k5O7MSjj0pzZ1AQXqcrjGZHdQBwLoqKGc82rNMueUZSU0_wPyV7A96Bmpv0irRTGkh3hsMtmkZroVh6Q6Az2OSAYiinUFzRKfduNTVJWaehQ5CKltEJDyIQ4YKSakmiv_oz-bX7z4zdU9hHeZu00CisQNflNyAdQURXURWFtyAog_j4z6vgkHjGkA2goHmzoehVrruH9OJUhFsiboPysIB1PjiPGt5fBq8fPM4FKN481TwZ1tmCwDOPep2mmOiZZJA3n7e6FNozbFfTh17UBP2Nt9ZkBZRanTIVJbjOaeQbJubzv_j8GU2ZS3Sb93qWPU3l2neba3A-1-mck7S_yJukuDyiUNgEHZcE78BEiyepM56qLI8UzIVXCAkDDJ4KMeiFXDIu_ho8ouCYU78ui39l1jn2SUG0KoWxQ6RGckX_Qi4B6AQlYp2RfUv61yRGnu91VTi4AgjYnf1HamY-dR83HNPoqITVY-HFnNpQfHC4CIZn7bb2oZ9YVzdScr7tBEEHJP1wGCU5fyE9Lrx3yAj12MrrsKTQHH__g-a0B6TqNuxgql8gEJtWHVylq4yarGZHTvuUZsILfBjgpDv6JCWdtP2qnfNEFd4qyog_fWHp6PaA1YISNHZgLm6lkuFQJEQ5RAn0rA7oQD2ZOCzxMDl-72Zw42LjW05MhQyqt-7JOD0wn_jCubnEveFUy690ZRbHf9PwaOo_lN55jtY8amgMsu8RLWCvhX8NcstXM_jS3r9KDEzytkfDyA7xh92GkfXgmdYG9sqXmofthZzyOUqLK2Vkb83KFR7BaJh50sQ%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fwcm.weborama-tech.ru%2Ffcgi-bin%2Fdispatch.fcgi%3Fa.A%3Dcl%26erid%3D%5BERID%5D%26a.ycp%3D%7Byclid%7D%26er%3D1%26a.si%3D9670%26a.te%3D840%26a.ra%3D%5BRANDOM%5D%26g.lu%3D",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "ё 2 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт более 6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вы откликнулись Чат iFuture – это продуктовая IT-компания, которая разрабатывает собственный международный продукт с многомиллионной аудиторией в сфере спортивной аналитики и развлечений уже на протяжении 28 лет. Чем предстоит заниматься: ​​ Обеспечивать качество backend‑сервисов на всех этапах разр"
+  }
+ },
+ "139489026": {
+  "url": "https://tula.hh.ru/vacancy/139489026",
+  "title": "Вакансия Старший инженер по тестированию (Lead QA) в Москве, работа в компании edna",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 17.12.2026 · Сейчас смотрят 9 человек Старший инженер по тестированию (Lead QA) уровень дохода не указан Где работать Москва · улица Ленинская Слобода, 19 Автозаводская На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо, гибрид Вы откликнулись Чат edna — продуктовая ИТ-компания, которая превращает коммуникацию между вами и бизнесом в простой и надёжный диалог Сейчас мы ищем старшего инженера по тестированию на проект edna Pulse. edna Pulse - облачное программное обеспечение, которое позволяет бизнесу организовать единую систему коммуникаций со своими клиентами в разных цифровых каналах (push, SMS, мессенджеры и соц.сети). edna Pulse позволяет автоматизировать процесс информирования, проанализировать эффективность рассылок и работы с аудиторией. Основные задачи: Организовывать и координировать тестирование в команде QA (3 инженера ручного тестирования + 1 инженер автоматизации): планирование, распределение и приоритизация задач, контроль сроков и качества Проводить регулярные 1:1, развивать и наставлять команду, участвовать в найме и адапт",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "отать Москва · улица Ленинская Слобода, 19 Автозаводская На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Удалённо, гибрид Вы откликнулись Чат edna — продуктовая ИТ-компания, которая превращает коммуникацию между вами и бизнесом в простой и надёжный диалог Сейчас мы ищем старшего инженера по тестированию на проект edna Pulse. edna Pulse - облачное программное обеспечение, которое позволяет бизнесу организовать единую си"
+  }
+ },
+ "139849189": {
+  "url": "https://tula.hh.ru/vacancy/139849189",
+  "title": "Вакансия Senior QA-инженер в Санкт-Петербурге, работа в компании Норд Клан",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 17.12.2026 · Сейчас смотрят 3 человека Senior QA-инженер уровень дохода не указан Где работать Санкт-Петербург · Средний проспект Васильевского острова, 36/40 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Договор ГПХ с самозанятым, ИП, физлицом · Работа на месте работодателя, удалённо, гибрид Вы откликнулись Чат Nord Clan — компания по разработке ПО на заказ. Мы создаем высоконагруженные интеграционные проекты, системы дистанционного обслуживания для финтеха, производства и медицины — как полностью своей командой, так и в рамках партнерства с крупными интеграторами. Также создаем собственные продукты на основе машинного зрения и нейросетей. Нам доверяют Wildberries, Яндекс, Росатом, HeadHunter, Самолёт плюс, СберТех, Северсталь, Инвитро, ЦИАН, Банки.ру, Dostaевский и другие лидеры рынка. Входим в реестр аккредитованных МинЦифры организаций, осуществляющих деятельность в области информационных технологий. У нас два офиса: в Санкт-Петербурге и Ульяновске, и удаленные сотрудники почти во всех уголках России. Ищем Senior QA Engineer на проект по ",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140038128&employerId=1623367&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140461535&employerId=2968394&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": " Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Договор ГПХ с самозанятым, ИП, физлицом · Работа на месте работодателя, удалённо, гибрид Вы откликнулись Чат Nord Clan — компания по разработке ПО на заказ. Мы создаем высоконагруженные интеграционные проекты, системы дистанционного обслуживания для финтеха, производства и медицины — как полностью своей командой, так и в рамках партнерства с крупными интеграторами. Также создаем собстве"
+  }
+ },
+ "140045394": {
+  "url": "https://tula.hh.ru/vacancy/140045394",
+  "title": "Вакансия Старший инженер-тестировщик в Новосибирске, работа в компании Ваш инвестор",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 17.12.2026 · Сейчас смотрят 3 человека Старший инженер-тестировщик до 185 000 ₽ за месяц, на руки · Выплаты 2 раза в месяц Где работать Новосибирск · улица Шевченко, 15/1 Октябрьская и ещё 1 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вы откликнулись Связаться 18+ Привет! Меня зовут Алина, я HR Центра Финансовых Решений \"Ваш инвестор\". Более 10 лет мы предлагаем индивидуальные решения по финансированию для физических лиц и бизнеса по всей России. Мы ценим честность и открытость во взаимодействии с клиентами, партнерами, сотрудниками. Мы ищем Старшего инженера-тестировщика в команду «Обслуживание финансовых продуктов». Команда развивает системы, которые обеспечивают исполнение и изменение действующего договора займа: расчеты, начисления, платежи, досрочное погашение, изменение условий, закрытие договора и передачу сведений в кредитную историю. Наша цель — обеспечить корректное состояние договора и согласованную работу всех каналов обслуживания клиента и сотрудника компании. Вы",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "и ещё 1 На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Работа на месте работодателя, удалённо, гибрид Вы откликнулись Связаться 18+ Привет! Меня зовут Алина, я HR Центра Финансовых Решений \"Ваш инвестор\". Более 10 лет мы предлагаем индивидуальные решения по финансированию для физических лиц и бизнеса по всей России. Мы ценим честность и открытость во взаимодействии с клиентами, партнерами, сотрудник",
+   "Откликнуться": "сто по объему выданных микрозаймов и 21 место по общему размеру портфеля микрозаймов среди всех российских МФО ООО МФК «ЦФР ВИ» Ты все еще думаешь? Скорее жми «Откликнуться» Контакты Денисова Алина Связаться Где предстоит работать Сколько займёт дорога Новосибирск, Октябрьская Речной вокзал улица Шевченко, 15/1 Чат Пожаловаться на вакансию Dream Job Отзывы о компании Курсы по профессии «Тестировщик» Минус 5–15% на обучение — с промокодами от hh.ru Посмотре"
+  }
+ },
+ "138440212": {
+  "url": "https://tula.hh.ru/vacancy/138440212",
+  "title": "Вакансия Fullstack-тестировщик (Java) в Москве, работа в компании Перфоманс Лаб",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 16.12.2026 · Сейчас смотрят 6 человек Fullstack-тестировщик (Java) до 100 000 ₽ за месяц, на руки · Выплаты 2 раза в месяц Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо, гибрид Вам отказали Чат С опытом в автоматизации Java Приветствуем тебя, дорогой соискатель! :) Перфоманс Лаб – эксперт в области тестирования и обеспечения качества. На рынке с 2008. Тестируем IT-продукты и повышаем их качество. Занимаемся этим пятнадцать лет, очень любим свое дело! Всегда находимся в поиске –– идеальных решений, лучших методик и профессионалов, которые умеют стратегически мыслить и идти к общей цели. У нас ты можешь развиваться в разных направлениях, изучать новые инструменты и прокачивать свои навыки! В поисках кандидата с опытом ручного и автоматизированного тестирования на Java от 2-х лет ! Проект: Проект «Цифровой депозитарий» — сервис с большим объёмом пользовательских сценариев и сложной бизнес-логикой: веб-интерфейсы, ролевые модели, многошаговые сценарии, интеграции с внешними системами. Мы ищем Full Stack QA ",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140461535&employerId=2968394&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {}
+ },
+ "138704092": {
+  "url": "https://tula.hh.ru/vacancy/138704092",
+  "title": "Вакансия QA Automation Engineer / Инженер по автоматизации тестирования (Java) в Москве, работа в компании Morizo",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 18.12.2026 · Сейчас смотрят 3 человека QA Automation Engineer / Инженер по автоматизации тестирования (Java) до 130 000 ₽ за месяц, до вычета налогов · Выплаты 2 раза в месяц Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Удалённо Вам отказали Чат Morizo — аккредитованная ИТ-компания. Мы разработчик цифровых сервисов и услуг со специализацией в финансах, e-commerce и крупных внедрениях. Уже более 20 лет мы растём и развиваемся вместе с ведущими федеральными и международными брендами — среди наших клиентов Сбер, МТС, Ак Барс Банк, Абсолют Страхование, Synergetic, Huawei Honor Cup, Aeroflot, World Class, ХК ЦСКА и другие. На нашем счету — более 250 реализованных проектов. По итогам «Рейтинга Рунета» мы в числе лидеров по разработке финтех-сервисов и мобильных решений для спорта и здоровья. Мы ищем в нашу команду автотестировщика ПО с опытом ручного тестирования на проект крупного российского банка. Задачи в работе: Анализ и уточнение требований на доработку информационной системы Разработка тест-кейсов, подготовка тестовых данных и м",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140461535&employerId=2968394&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=730041797971463179&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfvvdpFhz&esc=0&hash=f2ca037903f78dad&initial-engine-id=pqw&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkjfut&pr=ghkdzgk&puid1=230%3A1%3A92%3A113%3A1913%3A113%3A230%3A1913%3A92&puid10=site_setka_profile_icon%3Aweb_portfolio_magritte%3Asetka_search_banner_exp%3Ahhpro_ai_cover_letter_v2%3Amarketplace_main_redesign_2026%3Ahhpro_resume_renewal%3Adiscard_reasons_for_applicant%3Ahhpro_resume_target_employer_b%3Anew_applicant_skills_test_result%3Aweb_hhpro_rte%3Asite_setka_add_contacts_c%3Acp_catalog_search_hidden%3Aapplicant_blue_simplified_flow%3Aprofile_documents%3Aweb_vacancy_status%3Acareer-ru-personalization-v2%3Aweb_vacancy_search_tabs_select%3Aweb_hhpro_cjm_profile%3Aweb_vacancy_favorite_magritte%3Aapplicant_vacancy_contacts_qr%3Acp_promo_c%3Aresume_profile_completeness_b%3Ahhpro_autoresponse%3Acp_banner_v2_catalog_top%3Aadvice_in_profile_mvp2_d%3Aweb_redesign_vacancy_contacts_b%3Aportfolio_62663_anon_resume_hint%3Asetka_vacancies_banner_reg%3Ahhpro_profile_entry_web_c%3Acp_banner_v2_lk%3Aapplicant_vkid_auth_v2%3Aweb_vacancy_response_magritte%3Asetka_resume_respects_full%3Aapps_profile_tuning%3Aportfolio_62308_test_exp%3Aweb_hh_pro_cancellation_promo_b%3Acp_managers_courses_carousel%3Amarketplace_filter_prices%3Atrudvsem_serp%3Ahh_pro_cjm_negotiations_b%3Acp_banner_v2_catalog_list%3Acp_chat_list%3Apayment_assist_oldpage%3Aexperience_recommendations_v2%3Ahhpro_price_codes_five%3Ahhpro_ai_cover_letter_v3%3Aweb_applicant_career_banner%3Avacancy_statistics_freemium%3Aweb_hh_pro_lite_tariff%3Anew_model_experience_duties_rec%3Aan_negotiations_with_rating%3Acp_ml_course_ranking%3Amax_auth_code_warning%3Aweb_setka_good_resume%3Atech_marketplace_pre_sale_chat%3Ahhpro_lite_tariff_c%3Aweb_dsk_vacancy_header_c_v3&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=100to150&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=null&puid25=1035255&puid26=null&puid27=130000&puid28=RUR&puid29=11&puid3=ru_RU&puid30=124&puid31=between1And3&puid32=QA%3AJava%3ASelenium%3AREST%20API%3AKafka%3AJenkins%3AJira%3APostgreSQL%3ASelenide%3AJUnit&puid36=27%3A11&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=23&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=horiaee&rqs=Qsf32GlNlDsH3iprXmWFw_agmGrHVCq9&sj=hf2_kmY2iFpANNRc584plWNvlWzzxNbPjidhOZAkT8bEE2O7Ja2G-Lo4rIwx5Z34IEpxhIq2vcB90beVaRwELAO9F4bbcT-pBTgkCp7NJ9uURaiIvgGqyYPKlBw9tsfCJM-LGarMgOOV04nsjF8PuLgbq39TLvDMCvRXqAw-JY03W9pMk4WDRkOe8TvfUVDO-CeaYZ0DW5IIkctyXoVIwkgAJFlRxXvR5y4LTEKsctkv_qLU7_AVyXgPpDuqq0ztCIvaLEjipANJzOjI5ojIo_QgGnfwnO-GH0FG9IgHC--l5j9lanOiN71FGI0jzGbQHj2fdudMhSOxNQS6lm7oBZQieWo6_WxWZubh76Hv1YmqDQD5-zBOf5oREfYGEeKb6m1MxGV7_y_X5CD347RrOFS6iTA1D5BCCUqvcnTq54mdOOn_seOLqim-gsQjT_ti1_zUNWAS4-CEXXe59t7cgxec-1jL8Z-cHfDUB6nN_Sqwp7HNjgPxIsFGUqlXrW1XhKJOLFsCfU5pGalyKeY5nDhc4l-4CMnRd7l66h02ua1lnFf8vW4kytcHQdWShpDXbsySs83gtuzAdhsptjjCuFobw4oeZ4Qi7nlTSJghAYrKeZq3Ki0kogvniYAVV8CpyteBd6Nzz0G-zFayGlDWmYCNY64De8fFa8KVq8666RzyxJfFH1-rZPlFPMNGHd3OQ5lzjJ7Oa_PUiNvI9gMh4EdHs64TwAPeowmkle5klhWixgbbRvPnv9hHWM7KELPJ9fw51yQ0dckl5d_ArH2U1EZtWijHXe6q-i0Y0BoTDCaM76hG5mirHiSymbKkTUGY8DpGGGOb1Q1XqLWjZ60MyfXH_qvUtoGBub1djw%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fwcm.weborama-tech.ru%2Ffcgi-bin%2Fdispatch.fcgi%3Fa.A%3Dcl%26erid%3D%5BERID%5D%26a.ycp%3D%7Byclid%7D%26er%3D1%26a.si%3D9670%26a.te%3D840%26a.ra%3D%5BRANDOM%5D%26g.lu%3D",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {}
+ },
+ "138749333": {
+  "url": "https://tula.hh.ru/vacancy/138749333",
+  "title": "Вакансия QA Fullstack (AT Java) в Москве, работа в компании Альфа-Банк. ИТ-специалисты",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 21.12.2026 QA Fullstack (AT Java) уровень дохода не указан Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо Вы откликнулись Чат ИННОВАЦИИ И ПРОРЫВНЫЕ РЕШЕНИЯ — НАША РАБОТА Присоединяйтесь к команде Трёхкратного лидера Рейтинга работодателей* * По версии HeadHunter за 2023-2025 годы Технологическое превосходство Мощно развивайте собственную разработку Легендарные продукты Создавайте передовые финтех-решения Лучший* цифровой банкинг Делайте продукты, которыми пользуются миллионы Престижный опыт Реализовывайте амбиции и растите вместе с крупнейшим** частным банком России * Согласно рейтингу Markswebb, 2024 г. ** По данным рейтинга топ-10 vbr.ru, январь 2024 Чем предстоит заниматься: Подготовка тестовой документации (сценарии, отчеты по тестированию) Проведение функционального тестирования Разработка автотестов Поддержка и развитие тестового фреймворка на Java Проведение code review автотестов Участие в анализе задач Участие в анализе выявленных ошибок и дефектов промсреды Наши ожидания от кандидата: Опыт тести",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "(AT Java) уровень дохода не указан Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо Вы откликнулись Чат ИННОВАЦИИ И ПРОРЫВНЫЕ РЕШЕНИЯ — НАША РАБОТА Присоединяйтесь к команде Трёхкратного лидера Рейтинга работодателей* * По версии HeadHunter за 2023-2025 годы Технологическое превосходство Мощно развивайте собственную разработку Легендарные продукты Создавайте передовые финтех-решени"
+  }
+ },
+ "139630829": {
+  "url": "https://tula.hh.ru/vacancy/139630829",
+  "title": "Вакансия QA Fullstack тестировщик (Java) в Москве, работа в компании Перфоманс Лаб",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 18.12.2026 · Сейчас смотрят 4 человека QA Fullstack тестировщик (Java) до 90 000 ₽ за месяц, на руки · Выплаты 2 раза в месяц Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо Вам отказали Чат Приветствуем тебя, дорогой соискатель! :) Перфоманс Лаб – эксперт в области тестирования и обеспечения качества. На рынке с 2008. Тестируем IT-продукты и повышаем их качество. Занимаемся этим пятнадцать лет, очень любим свое дело! Всегда находимся в поиске – идеальных решений, лучших методик и профессионалов, которые умеют стратегически мыслить и идти к общей цели. У нас ты можешь развиваться в разных направлениях, изучать новые инструменты и прокачивать свои навыки! Соотношение автоматизированного/ручного тестирования - в зависимости от команды Требования: Опыт работы в роли тестировщика от 1 года на проектах автоматизированного и ручного тестирования; Опыт тестирования REST API; Опыт написания автотестов на Java; Хорошие знания SQL, опыт написания сложных запросов (индексы, вложенные запросы, JOIN); Знание техник те",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140620006&employerId=13133686&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140461535&employerId=2968394&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {}
+ },
+ "140570387": {
+  "url": "https://tula.hh.ru/vacancy/140570387",
+  "title": "Вакансия Инженер по тестированию (Fullstack QA / Automation Java) в Москве, работа в компании Азиатско-Тихоокеанский Банк",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 16.12.2026 · Сейчас смотрят 2 человека Инженер по тестированию (Fullstack QA / Automation Java) до 165 000 ₽ за месяц, до вычета налогов Где работать Москва На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо, гибрид Откликнуться Для усиления Отдела системного тестирования и повышения качества проверки ключевых сервисов ДБО ФЛ мы ищем Инженера по тестированию (Fullstack QA / Automation Java) Обязанности: Проведение функционального, интеграционного, регрессионного и, что критично важно, исследовательского (exploratory) тестирования для поиска сложных и неочевидных дефектов. Тестирование АРІ: Активная работа с АРІ через Postman/Swagger (на уровне составления и выполнения запросов, анализа ответов и статус-кодов) для тестирования бэкенд-логики. Работа с данными: Самостоятельная подготовка тестовых данных через API и написание сложных SQL-запросов (JOIN, вложенные подзапросы) для валидации данных в БД. Разработка и поддержка автотестов для мобильных приложений, WEB, API. Развитие тестового фреймворка на Java. Автоматизация ",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140570387&employerId=176941&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140570387&employerId=176941&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140570387&employerId=176941&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140461535&employerId=2968394&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=4526811797971485347&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=58bfcf0a4666a8c7&initial-engine-id=pqw&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=nwqhytw&puid1=113%3A1913%3A92%3A1%3A230%3A113%3A230%3A1913%3A92&puid10=cp_banner_v2_catalog_list%3Aweb_redesign_vacancy_contacts_b%3Acp_chat_list%3Ahhpro_resume_target_employer_b%3Acp_banner_v2_lk%3Aweb_vacancy_search_tabs_select%3Aan_negotiations_with_rating%3Acp_catalog_search_hidden%3Aweb_vacancy_status%3Aapplicant_vkid_auth_v2%3Aweb_hhpro_cjm_profile%3Atrudvsem_serp%3Aapps_profile_tuning%3Acareer-ru-personalization-v2%3Amarketplace_filter_prices%3Aapplicant_blue_simplified_flow%3Asetka_vacancies_banner_reg%3Aweb_vacancy_response_magritte%3Aweb_portfolio_magritte%3Aweb_dsk_vacancy_header_c_v3%3Aadvice_in_profile_mvp2_d%3Asite_setka_add_contacts_c%3Aweb_hh_pro_cancellation_promo_b%3Ahhpro_ai_cover_letter_v3%3Aportfolio_62663_anon_resume_hint%3Aapplicant_vacancy_contacts_qr%3Acp_ml_course_ranking%3Acp_promo_c%3Amax_auth_code_warning%3Atech_marketplace_pre_sale_chat%3Ahhpro_lite_tariff_c%3Anew_model_experience_duties_rec%3Avacancy_statistics_freemium%3Aportfolio_62308_test_exp%3Ahhpro_autoresponse%3Ahhpro_price_codes_five%3Aweb_hh_pro_lite_tariff%3Asite_setka_profile_icon%3Asetka_search_banner_exp%3Anew_applicant_skills_test_result%3Aweb_vacancy_favorite_magritte%3Ahhpro_resume_renewal%3Aresume_profile_completeness_b%3Aweb_applicant_career_banner%3Adiscard_reasons_for_applicant%3Ahhpro_ai_cover_letter_v2%3Aweb_setka_good_resume%3Ahh_pro_cjm_negotiations_b%3Aprofile_documents%3Aweb_hhpro_rte%3Asetka_resume_respects_full%3Ahhpro_profile_entry_web_c%3Apayment_assist_oldpage%3Amarketplace_main_redesign_2026%3Acp_banner_v2_catalog_top%3Acp_managers_courses_carousel%3Aexperience_recommendations_v2&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=100to150&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A232%3A1&puid24=null&puid25=176941&puid26=null&puid27=165000&puid28=RUR&puid29=11&puid3=ru_RU&puid30=124&puid31=between1And3&puid32=%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%9F%D0%9E%3AJava%3AJUnit%3APostman%3ASelenium%3ACucumber%3AAppium%3AAgile%3ACI%2FCD%3AApache%20JMeter%3ADocker%3AKibana%3AGrafana%3AGit&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=23&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=hgghwep&rqs=Qsf32GlNlDsd3iprl9bZAl_6zn1y2gD8&sj=z6vLmWDpkF92lirjPYD6-Tn2JmOD3-YLHFTeYnfJlqxYTQTzPHGgdQfVvObma7Lu7gAUl6diLkmOnPGaueH-dYWyD9vUIMdd_FzML9gHNmdfUbPHXfW_u8pmMfHiCPoRWEm2fmhd5r35iE5EQhWYEXYVvopaQwOw_jORnGz9G9H9PtbsaTldf4QmC3rbOF5ymb5OIlTHbt4ogvAN0gZLrZhIzFWWsi9rmgAVPsBeK5YFgmng2JIEy9aKoDAPQ-P50S3-lLPIfzoxaPYkdbg2X7lmc59zQSXXBl8QdutDylaYG9QEDua7MsiENXsbGJHp4cncavD4GNyLJvzhNp_cOEUaW2rULkwVLkqrpytWak8ra8Uw1fniSBHZwikpGuAD0gnhz4ESSAhAd0nCjA7jivMN_KydSzcsRySkb9R0TxRwR5TY_iWSuMxKRKnJHWj9Rz3i0fJm-EnaeruFFxeaBoaRHkrIK-C-p8DDQknW56mpgXpDtKgN8fySpT24cQ6ujhRX10yZF_5upVe6zdFY63CQpgJ59tXt0_uzPJGSRuDgnzEcIAVcHZ3fZVHy3Ufoz5a1VM2M628Zon86OEe4VPFN5Qh0fg_XfYpIOLAsznx43SHPU2oioA7ekYL4-e_111iomNUrw1DmXrcOXNvIylu9ev0H4aMm0-B4LL6df3qVIfuaWcZ7tQzdveC41ekxBGtH-OxOQ5fMeuTRHR1PdDZtAx60A3jz68QVG6UEghFfP6XGTLxOG-tZyKNYZWkhELrvx7gh6Wmuwys15Y1NnMnKl8de7JPFHx54wI5Vl1G1HrkHpRaCtbftViAmIVyPiB-9xG7IcG_CAitjn-31saFwmB7Hw6MSCdEXpQ%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "о вычета налогов Где работать Москва На карте График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Трудовой договор · Удалённо, гибрид Откликнуться Для усиления Отдела системного тестирования и повышения качества проверки ключевых сервисов ДБО ФЛ мы ищем Инженера по тестированию (Fullstack QA / Automation Java) Обязанности: Проведение функционального, интеграционного, регрессионного и, что критично важно, исследовательского (explor"
+  }
+ },
+ "140049798": {
+  "url": "https://tula.hh.ru/vacancy/140049798",
+  "title": "Вакансия Manual QA Specialist (Middle/Middle+) в Сербии, работа в компании ЧК TECH LAB LTD.",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрят 7 человек Manual QA Specialist (Middle/Middle+) уровень дохода не указан Где работать Сербия График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Удалённо Вы откликнулись Чат Обязанности: Тестировать мобильные приложения (iOS, Android), веб (кроссбраузерно) и бэкенд. Проводить функциональные, интеграционные, регрессионные и смоук-проверки на dev и prod. Проверять платёжные сценарии и интеграции с бэкендом: запросы к API, логи, данные в БД. Анализировать требования и макеты, участвовать в грумингах и находить пробелы до начала разработки. Создавать и поддерживать тестовую документацию. Проводить релизный регресс в согласованные сроки. Заводить дефекты в Jira и вести их до закрытия. Участвовать в автоматизации: поддерживать тест-кейсы в актуальном состоянии и следить за покрытием, помогать разбирать отчёты, когда падают автотесты. Помогать второй линии поддержки разбирать инциденты. Требования: Высшее образование, желательно техническое. От 2 лет ручного тестирования мобильных приложений (iOS и Android) на реальных устройствах и эм",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140461535&employerId=2968394&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140235411&employerId=10574557&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=4347421797971492432&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSqPusBn&esc=0&hash=1c4a4312b169cb8b&initial-engine-id=pqw&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkhvxh&pr=jazywla&puid1=146%3A113%3A1913%3A92%3A230%3A113%3A230%3A1913%3A92&puid10=web_redesign_vacancy_contacts_b%3Asite_setka_profile_icon%3Avacancy_statistics_freemium%3Ahhpro_profile_entry_web_c%3Acp_banner_v2_lk%3Aweb_hh_pro_cancellation_promo_b%3Aweb_hhpro_rte%3Amarketplace_main_redesign_2026%3Aweb_vacancy_favorite_magritte%3Acp_banner_v2_catalog_top%3Aapplicant_blue_simplified_flow%3Acp_chat_list%3Ahhpro_ai_cover_letter_v3%3Acareer-ru-personalization-v2%3Asetka_search_banner_exp%3Asite_setka_add_contacts_c%3Asetka_resume_respects_full%3Aapps_profile_tuning%3Acp_managers_courses_carousel%3Aapplicant_vkid_auth_v2%3Ahh_pro_cjm_negotiations_b%3Amax_auth_code_warning%3Apayment_assist_oldpage%3Adiscard_reasons_for_applicant%3Aweb_vacancy_status%3Aweb_hhpro_cjm_profile%3Ahhpro_resume_target_employer_b%3Anew_model_experience_duties_rec%3Aweb_hh_pro_lite_tariff%3Acp_banner_v2_catalog_list%3Aresume_profile_completeness_b%3Aweb_dsk_vacancy_header_c_v3%3Amarketplace_filter_prices%3Aportfolio_62308_test_exp%3Aweb_applicant_career_banner%3Ahhpro_autoresponse%3Aan_negotiations_with_rating%3Aweb_portfolio_magritte%3Ahhpro_ai_cover_letter_v2%3Acp_promo_c%3Ahhpro_lite_tariff_c%3Aadvice_in_profile_mvp2_d%3Atrudvsem_serp%3Ahhpro_price_codes_five%3Ahhpro_resume_renewal%3Aportfolio_62663_anon_resume_hint%3Asetka_vacancies_banner_reg%3Atech_marketplace_pre_sale_chat%3Acp_ml_course_ranking%3Acp_catalog_search_hidden%3Aweb_vacancy_response_magritte%3Aweb_setka_good_resume%3Aprofile_documents%3Aexperience_recommendations_v2%3Anew_applicant_skills_test_result%3Aweb_vacancy_search_tabs_select%3Aapplicant_vacancy_contacts_qr&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=100to150&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=1001%3A146&puid24=null&puid25=13006888&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=124&puid31=between1And3&puid32=REST%20API%3APostman%3ASwagger%3ASQL%3ADBeaver%3A%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20ios%3A%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20Android&puid36=11%3A27&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=23&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=mnegopn&rqs=Qsf32GlNlDsk3iprsK7d7yx37LB-noDp&sj=W3wJnPEMrApUkUe1QNH2SvoJVe94QnrGPNqbGLgBgQ9EhDB70VINmSTNIHqRwaP54HXZZrUvw7weMis5lyo9plOYcWOYhH2R3dKsgN1wjOU-Kvxk1sBYYeHyySKjSMBzRuaoEGPej6O27uyGBgVok-UHLpPsiOj-VZ7eWL05y2GwGmYzNnDos8jE5AxBoeDqtiAvi5nTojWsJfw-GgrjZxBPeGAn5TcUoeXDY6r7VoCwjQOftUy3bPWHhTBnCTJeHuwJw_B8ZxBTyQq71aJhdtekNUaX6dRlap-3xTkfO-7z9wnS3f74OaeBg8r7phCA7vhFH5mQJzZ78Pm_9ZAHioDF5i3W88Nw5Y0rDHitlNS_MO26G45r54LMxfsWDTdRK-Ow98Og32xI9-_P3KnMFzuTNdAoDM_H3iaIVgTov2GazTmMmUffZ5ATmQu0BjwnpjanyAEaUWHYeTMR2VqmcmlR284iO0o1ysRQiRbuZY6fqcT4UCX6G_wKLEDUuTPJ3MGRtMSnrfk3gSp88ZrPBrQ1Gc5MQUZlx7YAVe46kkQiUqApUnADHGcdXHS2E2inodn7QeyxjTo9d9h88Qj0r_csO2p5ITew6yHlkzFYkckWOmMnmYbfsQb1Ato3x2Wn4GWPjJBgU2v9thuPXhiAv1f92rCEW-dfqS9ZmphPB22xyMs6vEYLzxli9JWsqVGb06-p5GDCA1Ewcv5xv3jfQH6S8Hxk0cn68sQN6ftJqci9sV4pZYwL_uieE25ixRS2HWGT8UESY6cutztWznThfUvqOYmllqqaMk_GRu5JF4tjpTme57zmLMJvOQSvLx7ASacEj43Gir0eG386QD4wf9foqFC7-96TzumjWw%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fhh.ru%2Farticle%2F34537%3Futm_source%3Dheadhunter%26utm_medium%3Dbanner%26utm_campaign%3Dadtech_pyaterechka_banner-450x375-vac%26utm_content%3Dcreative1",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "Specialist (Middle/Middle+) уровень дохода не указан Где работать Сербия График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 1–3 года · Удалённо Вы откликнулись Чат Обязанности: Тестировать мобильные приложения (iOS, Android), веб (кроссбраузерно) и бэкенд. Проводить функциональные, интеграционные, регрессионные и смоук-проверки на dev и prod. Проверять платёжные сценарии и интеграции с бэкендом: запросы к API, логи, данные в БД. Анализирова"
+  }
+ },
+ "139544685": {
+  "url": "https://tula.hh.ru/vacancy/139544685",
+  "title": "Вакансия Инженер по ручному тестированию в Москве, работа в компании Лоция",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 16.12.2026 · Сейчас смотрят 5 человек Инженер по ручному тестированию уровень дохода не указан Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо Вы откликнулись Чат ИТ делают многие, но с нами интереснее Аккредитованная ИТ-компания ИТ-решения для всех сфер экономики Сохраняем гибкость и дух стартапа Сами решаем какой будет «Лоция» завтра Работаем из 47 городов и нам нравится 600+ сотрудников Чем предстоит заниматься: выполнением ручного тестирования (регрессионное, функциональное, интеграционное, дымовое); разработкой и актуализацией тестовой документации (тест-кейсы, чек-листы, сценарии, стратегии); работой с дефектами (регистрация, анализ, приоритизация, ре-тест, управление жизненным циклом); подготовкой тестовых данных и сред (создание данных, настройка окружения, восстановление после сбоев); валидацией документации и аналитикой результатов (проверка требований, анализ метрик качества, отчетность); участием в рабочих совещаниях по вопросам, касающимся профессиональной деятельности (оценка задач, участие в",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "тированию уровень дохода не указан Где работать Москва График Полная занятость · График 5/2 · Рабочие часы 8 Условия Опыт 3–6 лет · Трудовой договор · Удалённо Вы откликнулись Чат ИТ делают многие, но с нами интереснее Аккредитованная ИТ-компания ИТ-решения для всех сфер экономики Сохраняем гибкость и дух стартапа Сами решаем какой будет «Лоция» завтра Работаем из 47 городов и нам нравится 600+ сотрудников Чем предстоит заниматься: выполнением ручного тест"
+  }
+ },
+ "140862276": {
+  "url": "https://tula.hh.ru/vacancy/140862276",
+  "title": "Вакансия Middle бизнес-аналитик / QA Engineer (AI-assisted) в Астане, работа в компании Operation Mastery",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 21.12.2026 · Сейчас смотрят 6 человек Middle бизнес-аналитик / QA Engineer (AI-assisted) 200 000 – 500 000 ₸ за месяц, на руки · Выплаты раз в месяц Где работать Астана График Частичная занятость · График 5/2 или 1/2 · Рабочие часы 4 Условия Опыт 1–3 года · Договор ГПХ с физлицом · Удалённо Откликнуться Связаться Middle бизнес-аналитик / QA Engineer (AI-assisted) Компания: Operation Mastery (OM Platform) Формат: удалённо, частичная занятость Доход: 200 000–500 000 ₸ с возможностью роста. О компании OM Platform — отраслевая ERP-платформа для автоматизации швейных производств: управление заказами, производством, складом, персоналом и финансами. Обязанности Бизнес-анализ Проектирование новых модулей и доработка существующего функционала. Проработка бизнес-логики, подготовка ТЗ, взаимодействие с разработчиками и выполнение текущих задач. Тестирование Ручное тестирование, разработка тестовых сценариев и автоматизация тестирования с помощью AI (Claude). Выявление ошибок, контроль их устранения и приёмка функционала. Внедрение и сопровождение Настройка платформы, обучение сотрудников клие",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140862276&employerId=10613285&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140862276&employerId=10613285&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140862276&employerId=10613285&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140620006&employerId=13133686&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140461535&employerId=2968394&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=8395871797971507285&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=8701b8ba1294a20b&initial-engine-id=pqw&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=kuangvu&puid1=113%3A230%3A159%3A92%3A1913%3A113%3A230%3A1913%3A92&puid10=web_vacancy_favorite_magritte%3Apayment_assist_oldpage%3Asetka_vacancies_banner_reg%3Aweb_applicant_career_banner%3Ahh_pro_cjm_negotiations_b%3Aweb_vacancy_status%3Acp_banner_v2_catalog_list%3Ahhpro_resume_renewal%3Aresume_profile_completeness_b%3Acp_catalog_search_hidden%3Amarketplace_filter_prices%3Acp_banner_v2_lk%3Ahhpro_ai_cover_letter_v2%3Atech_marketplace_pre_sale_chat%3Ahhpro_profile_entry_web_c%3Aweb_redesign_vacancy_contacts_b%3Aweb_vacancy_search_tabs_select%3Aweb_dsk_vacancy_header_c_v3%3Ahhpro_resume_target_employer_b%3Aapplicant_blue_simplified_flow%3Aweb_hh_pro_lite_tariff%3Acareer-ru-personalization-v2%3Amax_auth_code_warning%3Anew_applicant_skills_test_result%3Aweb_portfolio_magritte%3Avacancy_statistics_freemium%3Amarketplace_main_redesign_2026%3Aweb_setka_good_resume%3Acp_chat_list%3Asetka_resume_respects_full%3Aweb_hhpro_rte%3Aweb_vacancy_response_magritte%3Aweb_hh_pro_cancellation_promo_b%3Aapplicant_vacancy_contacts_qr%3Anew_model_experience_duties_rec%3Atrudvsem_serp%3Acp_managers_courses_carousel%3Acp_banner_v2_catalog_top%3Aan_negotiations_with_rating%3Asetka_search_banner_exp%3Aapplicant_vkid_auth_v2%3Ahhpro_price_codes_five%3Aexperience_recommendations_v2%3Aweb_hhpro_cjm_profile%3Aportfolio_62308_test_exp%3Aportfolio_62663_anon_resume_hint%3Aapps_profile_tuning%3Asite_setka_profile_icon%3Aadvice_in_profile_mvp2_d%3Aprofile_documents%3Acp_promo_c%3Ahhpro_autoresponse%3Adiscard_reasons_for_applicant%3Asite_setka_add_contacts_c%3Ahhpro_ai_cover_letter_v3%3Ahhpro_lite_tariff_c%3Acp_ml_course_ranking&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=100to150&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=40%3A159&puid24=null&puid25=10613285&puid26=200000&puid27=500000&puid28=KZT&puid29=6%3A4%3A11%3A1&puid3=ru_RU&puid30=10&puid31=between1And3&puid36=27%3A11&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=23&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=joulnbp&rqs=Qsf32GlNlDsz3ipr-aSEPa9UNEj64Wl0&sj=Uf_WIxuAkNpZHowUkcN4tSQEV_EsClsZyNbEvUmgzOXNu127_OyMEWQ5YweXABvNxNqkb6Z6XjEsPxzxmXeLwp0g4RR-d1cbeRw95cxloqCLE2PPIHd28lE0dyygvse9wAWBKp9DMybwhaS00Q1x_Q33MGnfzm4MMZXxokUximpEek8rEuQLd6zOa-VdpufPdheHNBs0Qk3zyxxLchGKtzWfFKIJcmrzLnNL0kcSz1FfNrTgMx51chsGFaOzsmKC_Qx3YSRT_xzM7AKNfay3HMPwv8CPsbGeF_1XbkwvuKI9vpGVJ6fIScSrj-t3sC2uu5QclIuCC2yDKJq1wEL_CO7mKX5mDALC7Gj92vB-V7beC2KLty6w2ONtABSjldgqRRUkoYFP98oI2Nbg6q9j79MNJerKKpShiH95mFfViPw7ROIHpF2OG-ULNx0hNaO6Rp-Jdz9S_sj7Pwc6pp0Qsem3ENNEmeiDNVUmqlVXj-aEPWJvvXvY4km6XtcSCCIx7HnoSh90mo5a042g8AlNVoYgNLi0qSzsZRVFOumuGESFqNJx1qPQdeZLzdj0UzBFO9WmSnT37KlWJZKvIYwdoC2J-es7iC9AGndbEXsZaj8IbIYThuNVXhfG2agVB7XvsMLAc6ygpdh4lqHU1mkRVOO8R_GYCxnS0O2HEaVs7sD6mZOprsnVJ_baQCqfabQleIrVXU_9YaJ9DWoPUDCAWlC_1Wb4exkBx3PUbiChQocuvKmxW2-qdtRiqRzi79XA4Ba6QLi8T8muswbEvDP6_n2c2WNKMmGmOX6Xhy4XgSn03rkLe9t-uozT2WjpBVFx5BKnpKGOJlAg_DTbOhXxVab45LA50t_ifNM3Vg%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "латы раз в месяц Где работать Астана График Частичная занятость · График 5/2 или 1/2 · Рабочие часы 4 Условия Опыт 1–3 года · Договор ГПХ с физлицом · Удалённо Откликнуться Связаться Middle бизнес-аналитик / QA Engineer (AI-assisted) Компания: Operation Mastery (OM Platform) Формат: удалённо, частичная занятость Доход: 200 000–500 000 ₸ с возможностью роста. О компании OM Platform — отраслевая ERP-платформа для автоматизации швейных производств: управление"
+  }
+ },
+ "140973639": {
+  "url": "https://tula.hh.ru/vacancy/140973639",
+  "title": "Вакансия QA / Специалист по тестированию в Санкт-Петербурге, работа в компании TRACE studio",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 22.12.2026 · Сейчас смотрит 31 человек QA / Специалист по тестированию уровень дохода не указан Где работать Санкт-Петербург График Частичная занятость · Рабочие часы по договорённости Условия Опыт 1–3 года · Удалённо Откликнуться TRACE studio – арт-студия, создающая арт-контент для всемирно известных игр. Мы фокусируемся на создании 2D, 3D контента, level art’a, анимации и VFX. Больше 12-ти лет мы помогаем крупнейшим разработчикам видеоигр создавать графический контент: от пропсов и персонажей до огромных локаций. Call of Duty от Activision Blizzard, Baldur's Gate 3 от Larian Studios, Ghost of Tsushima от Sucker Punch Productions, Destiny 2 от Bungie, Kings Bounty II от 1С – эти и другие проекты вы можете найти в нашем портфолио. Мы постоянно растём, развиваемся и обрастаем новыми проектами. В данный момент у нас есть ряд задач на внутренние (неигровые) проекты, которые требуют внимания со стороны QA, в формате частичной занятости. Что предстоит делать: Мануальное тестирование веб-приложений (функциональное, регрессионное, UI/UX). Тестирование REST API (Postman, аналогичные инстру",
+  "already": false,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140973639&employerId=1824647&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140973639&employerId=1824647&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Откликнуться",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140973639&employerId=1824647&hhtmFrom=vacancy",
+    "qa": "vacancy-response-link-top",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140620006&employerId=13133686&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140857330&employerId=872178&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140604061&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140461535&employerId=2968394&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140277274&employerId=5832566&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://tula.hh.ru/applicant/vacancy_response?vacancyId=140246269&employerId=895945&hhtmFrom=vacancy",
+    "qa": "vacancy-serp__vacancy_response",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "РЕКЛАМА",
+    "href": "https://yandex.ru/adfox/400505/clickURL?ad-session-id=408261797971514643&adfox-version=1&duid=1797947202926007964&efc=1&erid=F7NfYUJCUneVfSwuw2Za&esc=0&hash=05dd7f7b4dba7115&initial-engine-id=pqw&laas_region_id=p&p1=didmi&p2=jmyv&p5=bkiilr&pr=btpkaur&puid1=1913%3A113%3A2%3A230%3A92%3A113%3A230%3A1913%3A92&puid10=web_applicant_career_banner%3Ahh_pro_cjm_negotiations_b%3Ahhpro_profile_entry_web_c%3Ahhpro_resume_renewal%3Aweb_vacancy_response_magritte%3Aweb_vacancy_status%3Asite_setka_add_contacts_c%3Asetka_vacancies_banner_reg%3Acp_catalog_search_hidden%3Aweb_hhpro_cjm_profile%3Apayment_assist_oldpage%3Asite_setka_profile_icon%3Anew_applicant_skills_test_result%3Acp_banner_v2_catalog_list%3Ahhpro_ai_cover_letter_v2%3Ahhpro_autoresponse%3Aprofile_documents%3Ahhpro_ai_cover_letter_v3%3Acp_banner_v2_lk%3Amarketplace_filter_prices%3Amarketplace_main_redesign_2026%3Aportfolio_62308_test_exp%3Amax_auth_code_warning%3Acp_managers_courses_carousel%3Anew_model_experience_duties_rec%3Aan_negotiations_with_rating%3Aweb_vacancy_search_tabs_select%3Acp_chat_list%3Adiscard_reasons_for_applicant%3Ahhpro_lite_tariff_c%3Acp_promo_c%3Aapplicant_vacancy_contacts_qr%3Aweb_hh_pro_lite_tariff%3Aapps_profile_tuning%3Atrudvsem_serp%3Aweb_setka_good_resume%3Ahhpro_resume_target_employer_b%3Acp_ml_course_ranking%3Asetka_resume_respects_full%3Aweb_redesign_vacancy_contacts_b%3Aportfolio_62663_anon_resume_hint%3Asetka_search_banner_exp%3Atech_marketplace_pre_sale_chat%3Ahhpro_price_codes_five%3Aweb_portfolio_magritte%3Aweb_hhpro_rte%3Acp_banner_v2_catalog_top%3Avacancy_statistics_freemium%3Aadvice_in_profile_mvp2_d%3Aapplicant_blue_simplified_flow%3Aapplicant_vkid_auth_v2%3Aweb_dsk_vacancy_header_c_v3%3Aresume_profile_completeness_b%3Acareer-ru-personalization-v2%3Aweb_vacancy_favorite_magritte%3Aweb_hh_pro_cancellation_promo_b%3Aexperience_recommendations_v2&puid11=113&puid12=230&puid13=1913&puid14=null&puid15=100to150&puid16=25to34&puid17=25to34&puid18=755&puid19=96%3A40%3A124&puid2=Bw0Yr3XuYhxtFmsqfncl0Q--&puid21=124&puid22=11&puid23=113%3A231%3A2&puid24=null&puid25=1824647&puid26=null&puid27=null&puid28=null&puid29=11&puid3=ru_RU&puid30=124&puid31=between1And3&puid32=QA%3AHTML%2FCSS%3ABitrix%3A%D0%A0%D1%83%D1%87%D0%BD%D0%BE%D0%B5%20%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3AMySQL%3APHP%3ABitrix24%3AREST%20API&puid36=27%3A11&puid37=MALE&puid38=MALE&puid4=2&puid40=11&puid41=MALE&puid42=26&puid43=113%3A230%3A1913%3A92&puid44=higher&puid45=null&puid46=124&puid47=rus%3Aeng&puid48=64&puid49=25&puid5=23&puid50=null&puid51=remote&puid52=full&puid53=null&puid54=0-0&puid55=90000-100000&puid56=null&puid57=null&puid58=null&puid6=applicant&puid63=null&puid7=tula.hh.ru&puid8=92&puid9=0&rand=nckatms&rqs=Qsf32GlNlDs63ipr27LgvRPmo9-AtIeS&sj=Bg-kaTxsGx0Dv57DJhBupWSFREJEjUZgdG0TgSOfTbF6NdC3MjE8dJEiZ1ASo7fWD0A4OylcUtwEEx8tNCcjuS2qJtXi5p7U7mAwv10qn-FVSXQAYljn7_LHZviSBl-_q7EPDRrJTfFZO1h9ktiultx2Cwj7Kameqhu7ZuKm2K58mv39tHekPbkx-1iUb2HtkbDE91R2oeaUiX_wCksgPg8M-yeS3xBh98eZ2efCi1c4CSVCHbJSpaPdLSVIjLe6gWrVf2RmUaqVKnUjvwQ20tnCFh7BhZZ3T_9XsqZRW2HtiV9xUnJI8M_Ay3JHJiA0ZgRRSWqLt-7Ylt3F42Ng8kxs0_JPq5v5ms1Xv-rqfoyP7YTXDtzuF3jzegH2SbU6xg-yp9fpqC2HR0ScU1UwS7dn2lxLeDxA9n6meff6vjBtNaJAZMIrZJ9s-LH2XpbXXsJa71I1xVLrkReOXORY1y6BOeWc76d80FmdyFVhH-PUSasHZa8QHQuaSoQ47SH9CtldHPw8pNxFxqERmM0iG2QK69EY1XyOs7kbsNKucaB2ucl2X7VHAIPP-rF61n_uubPItM-_CBVcfOzRuZIswCzFfyDfO8HbGuGJwAKKy0GIdmEMSFMdehE_dUbNCTawF3CUsq8AYArWJFJsSA_NldBDCQhnSHnI0BfqlVfBpdF6GGWucpKKLT1ffB6Y1NNHmcn456LyGv3a2z3dJ0uykMH8cE08tyeCGf_0yASYNbUhLw6b_As3rprUt9hjSNHP1hyzZ_YnTC2WTeQaDwdV8QHsyUZXm2_Suye_g6mrwrAxOIf5aNb6aESMo_NU5I47p5C9whV4wbXsBUaietIwOp9YDSUw9doVzokhKw%3D%3D&ybv=0.1307753&ylv=0.1307753&ytt=57724360458245&pf=https%3A%2F%2Fai-tasks.ya.ru%2Fuser%3Futm_source%3Dhh_promo%26utm_medium%3Dbanner_clickout%26utm_campaign%3Dexpert-platform-december",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Откликнуться": "тестированию уровень дохода не указан Где работать Санкт-Петербург График Частичная занятость · Рабочие часы по договорённости Условия Опыт 1–3 года · Удалённо Откликнуться TRACE studio – арт-студия, создающая арт-контент для всемирно известных игр. Мы фокусируемся на создании 2D, 3D контента, level art’a, анимации и VFX. Больше 12-ти лет мы помогаем крупнейшим разработчикам видеоигр создавать графический контент: от пропсов и персонажей до огромных локаци"
+  }
+ },
+ "139874516": {
+  "url": "https://tula.hh.ru/vacancy/139874516",
+  "title": "Вакансия Тестировщик (проектная работа) в Москве, работа в компании Convergent",
+  "bodyStart": "Резюме и профиль 99+ Отклики Подработка Сервисы Карьера Помощь Поиск Тула Создать резюме Опубликована 20.12.2026 · Сейчас смотрят 8 человек Тестировщик (проектная работа) уровень дохода не указан Где работать Москва График Проект или разовое задание · Подработка · Рабочие часы по договорённости Условия Опыт 3–6 лет · Договор ГПХ с самозанятым, ИП, физлицом · Удалённо Вы откликнулись Чат Привет! Мы digital-агентство Convergent, аккредитованная IT-компания. Уже 25 лет занимаемся стратегией, креативом и web-продакшеном, работаем с лидерами индустрий: FMCG, Beauty, Pharma и другими. Ищем тестировщика для долгосрочного сотрудничества на проекты (ГПХ) с гибкой загрузкой до 20 часов в неделю в зависимости от объёма задач, который умеет разбираться в сложном функционале сайтов, видеть взаимосвязи между модулями и проверять пользовательские сценарии за пределами основного пути. Нам важно, чтобы ты самостоятельно погружался в логику проекта: мог настроить функционал через админку, проверить результат на фронтенде, воспроизвести неочевидную ошибку и убедиться, что исправление решило проблему. Что предстоит делать: Планировать тестирование на основе документации, особенностей проекта и возможн",
+  "already": true,
+  "archived": false,
+  "controls": [
+   {
+    "tag": "A",
+    "text": "Отклики",
+    "href": "https://tula.hh.ru/applicant/negotiations",
+    "qa": "vacancyResponses-button",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Чат",
+    "href": "",
+    "qa": "vacancy-response-link-view-topic",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/vk?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/telegram?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "href": "https://chatbot.hh.ru/hh-bot/viber?utm_source=hhru&utm_medium=referral&utm_campaign=response_page_recommend_vacancy_bot&command=recommend_vacancy&resume_id=be85e523ff0f84f85d0039ed1f6f5238573166",
+    "qa": "",
+    "disabled": false,
+    "visible": true
+   }
+  ],
+  "snippets": {
+   "Вы откликнулись": "осква График Проект или разовое задание · Подработка · Рабочие часы по договорённости Условия Опыт 3–6 лет · Договор ГПХ с самозанятым, ИП, физлицом · Удалённо Вы откликнулись Чат Привет! Мы digital-агентство Convergent, аккредитованная IT-компания. Уже 25 лет занимаемся стратегией, креативом и web-продакшеном, работаем с лидерами индустрий: FMCG, Beauty, Pharma и другими. Ищем тестировщика для долгосрочного сотрудничества на проекты (ГПХ) с гибкой загрузк"
+  }
+ }
+}
